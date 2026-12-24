@@ -1030,7 +1030,7 @@ input[type="text"]::placeholder { color: var(--muted); opacity: .75; }
     current = {
       input: inp, name: name, solar: solar, lunar: lunar, ct: ct,
       solarKey: solar.y + '-' + solar.m + '-' + solar.d + '-' + inp.hourIdx + '-' + (inp.night ? 1 : 0),
-      pillarsShort: pillarsShort, dateLine: dateLine, hourLabel: hourLabel, genderStr: genderStr,
+      pillarsShort: pillarsShort, pillarsLine: pillarsLine, dateLine: dateLine, hourLabel: hourLabel, genderStr: genderStr,
       dayStem: dayStem, elCounts: elCounts, siCounts: siCounts, strongIdx: strongIdx, weakIdx: weakIdx,
       topSi: topSi
     };
@@ -1539,7 +1539,7 @@ input[type="text"]::placeholder { color: var(--muted); opacity: .75; }
       '일간 포인트': dg.point,
       '추천 접근 순서': dg.steps.map(function (s, i) { return (i + 1) + '. ' + s; }).join('\n'),
       '추천 멘트': '첫 상담 멘트: ' + dg.ment1 + '\n\n체험 제안 멘트: ' + dg.ment2,
-      '피해야 할 접근': dg.avoids.map(function (x) { return '· ' + x; }).join('\n'),
+      '피해야 할 접근': dg.avoids.join(', '),
       '제품·웰니스 케어 방향': '강한 ' + dg.elStrong.name + '(' + dg.elStrong.hanja + ') 기운 — ' + dg.elStrong.care + '. 부족한 ' + dg.elWeak.name + '(' + dg.elWeak.hanja + ') 기운 — ' + dg.elWeak.care + '. 센터의 점핑·찜질·힐링기구 체험으로 이어 주세요.',
       '제품·체험 전달 방향': dg.si.pitch,
       '비즈니스 코치 제안': dg.si.biz + ' (일간 ' + CHEONGAN_KO[cur.dayStem] + EL_NAME[Math.floor(cur.dayStem / 2)] + '의 ' + dg.d.tags[0] + ' 성향을 칭찬과 기회로 연결해 주세요.)'
