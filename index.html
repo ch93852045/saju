@@ -1,1653 +1,2087 @@
 <!DOCTYPE html>
 <html lang="ko" data-wide>
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#FFF7F1">
-<meta name="description" content="윤희코치 · 양산점핑&찜질다이어트 사주 성향 리포트. 생년월일과 태어난 시로 사주팔자와 오행 밸런스, 타고난 기질과 건강·에너지 케어 포인트를 읽어드려요.">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="윤희코치 · 양산점핑&찜질다이어트">
-<meta property="og:title" content="윤희코치 사주 성향 리포트">
-<meta property="og:description" content="태어난 날과 시의 여덟 글자로 타고난 기질과 기운의 균형을 읽어드려요. 조회하시면 윤희코치가 맞춤 상담을 준비해 드려요.">
-<meta property="og:url" content="https://ch93852045.github.io/saju/">
-<title>윤희코치 사주 성향 리포트</title>
+<title>사주 성향 리포트</title>
+<meta name="description" content="이름과 생년월일, 태어난 시로 보는 사주 성향 리포트 — 사주팔자, 오행 밸런스, 타고난 기질과 건강·에너지 케어 포인트">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🔮%3C/text%3E%3C/svg%3E">
 <style>
-/*
-  이 페이지가 될 수 있는 것 셋:
-  1) 한지에 먹과 붉은 인주로 눌러 쓴 사주 단자 — 크림빛 한지, 붉은 도장, 단정한 격자.
-  2) 웰니스 라운지의 핑크빛 안내 카드 — 핑크·크림, 둥근 곡선, 부드러운 그림자.
-  3) 밤하늘 천문 관측 차트 — 짙은 남색 바탕에 별과 궤도, 오행 별자리.
-  고른 것: 1)+2) '크림빛 한지 위에 핑크 잉크로 풀어 쓴 사주 카드'.
-  바탕은 크림(#FFF7F1)에 옅은 핑크 번짐, 카드는 흰 한지처럼 얹고 테두리는 핑크 실선.
-  만세력 표(사주팔자)는 단자처럼 4칸 격자로, 오행은 다섯 빛깔 배지·막대로,
-  제목은 명조 계열(Hahmlet), 본문은 Pretendard. 다크 모드는 밤하늘 남색 위에 같은 단자를 얹은 '밤의 단자'.
-  코치 전용 리포트만 어두운 네이비 카드로 갈라 놓아 고객 화면과 섞이지 않게 한다.
-*/
-:root {
-  color-scheme: light dark;
-  --bg: #FFF7F1;
-  --bg-glow1: #FFE3EE;
-  --bg-glow2: #FFF0DA;
-  --card: #FFFFFF;
-  --card-border: #F2C8D8;
-  --card-shadow: 0 8px 24px rgba(196, 24, 91, .07);
-  --ink: #2A1822;
-  --muted: #6B5360;
-  --line: #F3D3DF;
-  --pink: #D81B60;
-  --pink-deep: #B0134B;
-  --pink-soft: #FFE7F0;
-  --pink-ink: #A81147;
-  --seg-bg: #FBEAF1;
-  --seg-on-bg: #B0134B;
-  --seg-on-fg: #FFFFFF;
-  --on-deep: #FFFFFF;
-  --field-bg: #FFFDFB;
-  --field-border: #E9C3D3;
-  --chip-bg: #FFE9F1;
-  --chip-fg: #A81147;
-  --track: #F7E4EC;
-  --c-mok: #3E9E63; --c-hwa: #E5624F; --c-to: #D99A2B; --c-geum: #8C9BB0; --c-su: #4B8AD9;
-  --el-mok-bg: #DFF3E5; --el-mok-fg: #155E37;
-  --el-hwa-bg: #FFE4E0; --el-hwa-fg: #A3241B;
-  --el-to-bg: #FCEFD2; --el-to-fg: #7D5200;
-  --el-geum-bg: #ECEFF4; --el-geum-fg: #46536A;
-  --el-su-bg: #E0EDFF; --el-su-fg: #17498F;
-  --sel-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23B0134B' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
-}
-@media (prefers-color-scheme: dark) {
   :root {
-    --bg: #171019;
-    --bg-glow1: #2C1624;
-    --bg-glow2: #1E1713;
-    --card: #221920;
-    --card-border: #5B3448;
-    --card-shadow: 0 8px 24px rgba(0, 0, 0, .35);
-    --ink: #F8EAF0;
-    --muted: #CDB4C0;
-    --line: #4A2C3C;
-    --pink: #FF8FB5;
-    --pink-deep: #FFA6C4;
-    --pink-soft: #3C2432;
-    --pink-ink: #FFB3CC;
-    --seg-bg: #33222D;
-    --seg-on-bg: #FF9DBE;
-    --seg-on-fg: #2A0B17;
-    --on-deep: #2A0B17;
-    --field-bg: #1B1319;
-    --field-border: #5B3448;
-    --chip-bg: #3E2534;
-    --chip-fg: #FFB9D0;
-    --track: #33222D;
-    --c-mok: #5DC184; --c-hwa: #FF7A6B; --c-to: #F0B24A; --c-geum: #A9B6C9; --c-su: #6AA5F0;
-    --el-mok-bg: #1D3B2A; --el-mok-fg: #96E3AF;
-    --el-hwa-bg: #47211E; --el-hwa-fg: #FFA198;
-    --el-to-bg: #43331A; --el-to-fg: #FFD27F;
-    --el-geum-bg: #2D3340; --el-geum-fg: #C6D0DF;
-    --el-su-bg: #1B3357; --el-su-fg: #9AC4FF;
-    --sel-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23FFA6C4' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    --ground: #FAF7F2;
+    --card: #FFFDF8;
+    --fill: #F3EDE3;
+    --fill-2: #ECE4D6;
+    --text: #1E2433;
+    --quiet: #6A6558;
+    --faint: #9A9384;
+    --key: #1E2433;
+    --on-key: #FAF7F2;
+    --gold: #B68642;
+    --gold-text: #8A5F22;
+    --gold-soft: #F3E7CF;
+    --terra: #C85A32;
+    --cta: #B24A20;
+    --on-cta: #FFFFFF;
+    --err: #B3261E;
+    --el-mok: #2E6B3F;
+    --el-hwa: #A63C1B;
+    --el-to: #7E5A1C;
+    --el-geum: #4A5568;
+    --el-su: #1E4F7A;
+    --bar-mok: #5A9870;
+    --bar-hwa: #D26E4C;
+    --bar-to: #BE9350;
+    --bar-geum: #8D97A6;
+    --bar-su: #5286BA;
+    --badge-mok-bg: #E7F0E4;
+    --badge-hwa-bg: #FBE6DD;
+    --badge-to-bg: #F5EAD3;
+    --badge-geum-bg: #E9ECF2;
+    --badge-su-bg: #E0EAF5;
+    --ink: #1E2433;
+    --ink-text: #F1EADC;
+    --ink-quiet: #C9BFAF;
+    --ink-gold: #D9AC63;
+    --ink-fill: rgba(255, 255, 255, .08);
+    --sheet-shadow: 0 8px 28px rgb(30 24 12 / .2);
   }
-}
-* { box-sizing: border-box; }
-[hidden] { display: none !important; }
-html { -webkit-text-size-adjust: 100%; }
-body {
-  margin: 0;
-  color: var(--ink);
-  font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
-  font-size: 16px;
-  line-height: 1.55;
-  word-break: keep-all;
-  overflow-wrap: anywhere;
-  background:
-    radial-gradient(900px 480px at 100% -8%, var(--bg-glow1), transparent 62%),
-    radial-gradient(760px 420px at -12% 34%, var(--bg-glow2), transparent 58%),
-    var(--bg);
-  background-attachment: fixed;
-  -webkit-tap-highlight-color: transparent;
-}
-button, input, select { font: inherit; color: inherit; }
-button { -webkit-tap-highlight-color: transparent; }
-:focus-visible { outline: 2.5px solid var(--pink); outline-offset: 2px; }
-.wrap { max-width: 760px; margin: 0 auto; padding: 14px 14px calc(34px + env(safe-area-inset-bottom)); }
-.display { font-family: Hahmlet, "Nanum Myeongjo", "Noto Serif KR", serif; }
-.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #15130F;
+      --card: #201C16;
+      --fill: rgba(255, 255, 255, .07);
+      --fill-2: rgba(255, 255, 255, .11);
+      --text: #F4EEE4;
+      --quiet: #C0B8A9;
+      --faint: #8D8577;
+      --key: #F4EEE4;
+      --on-key: #15130F;
+      --gold: #D9AC63;
+      --gold-text: #E4C078;
+      --gold-soft: #3A2F1C;
+      --terra: #E0784F;
+      --cta: #E0784F;
+      --on-cta: #1A130E;
+      --err: #F27B72;
+      --el-mok: #A8D9B0;
+      --el-hwa: #F2A184;
+      --el-to: #E4C078;
+      --el-geum: #C9D2DE;
+      --el-su: #93C2EB;
+      --bar-mok: #7FBF8E;
+      --bar-hwa: #E88C6B;
+      --bar-to: #D9AC63;
+      --bar-geum: #A9B4C3;
+      --bar-su: #74A8D8;
+      --badge-mok-bg: #22352A;
+      --badge-hwa-bg: #34201A;
+      --badge-to-bg: #312816;
+      --badge-geum-bg: #262A31;
+      --badge-su-bg: #182634;
+      --sheet-shadow: 0 8px 28px rgb(0 0 0 / .5);
+    }
+  }
 
-/* ---------- top bar ---------- */
-.top { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 4px 2px 8px; }
-.brand { display: flex; align-items: center; gap: 7px; font-size: 12.5px; font-weight: 700; color: var(--muted); letter-spacing: -.01em; min-width: 0; }
-.brand-dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--pink); }
-.coach-toggle {
-  flex: none; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 13px;
-  border-radius: 999px; border: 1.5px solid var(--card-border); background: var(--card); color: var(--pink-ink);
-  font-weight: 800; font-size: 13px; cursor: pointer; box-shadow: var(--card-shadow);
-}
-.coach-toggle:active { transform: scale(.97); }
-.coach-toggle svg { width: 13px; height: 15px; }
-.pin-panel { background: var(--card); border: 1.5px solid var(--card-border); border-radius: 18px; padding: 13px 14px; margin: 2px 0 8px; box-shadow: var(--card-shadow); }
-.pin-panel label { display: block; font-size: 13px; font-weight: 800; color: var(--muted); margin-bottom: 7px; }
-.pin-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
-.pin-row input {
-  width: 118px; min-height: 46px; border-radius: 12px; border: 1.5px solid var(--field-border); background: var(--field-bg);
-  text-align: center; font-size: 22px; font-weight: 800; letter-spacing: 8px; padding: 0 6px 0 14px;
-}
-.pin-row button { min-height: 46px; padding: 0 16px; border-radius: 12px; border: 0; font-weight: 800; font-size: 14.5px; cursor: pointer; }
-#pinGo { background: var(--pink-deep); color: var(--on-deep); }
-#pinCancel { background: transparent; border: 1.5px solid var(--field-border); color: var(--muted); }
-.pin-row button:active { transform: scale(.97); }
-.pin-msg { margin: 8px 2px 0; font-size: 13px; font-weight: 700; color: var(--pink-ink); min-height: 1em; }
-.pin-panel.shake { animation: shake .32s; }
-@keyframes shake { 0%,100%{transform:translateX(0)} 25%{transform:translateX(-5px)} 75%{transform:translateX(5px)} }
+  *, *::before, *::after { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  html, body { margin: 0; padding: 0; }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+  body {
+    background: var(--ground);
+    color: var(--text);
+    font-family: Pretendard, system-ui, -apple-system, sans-serif;
+    font-size: 15px;
+    line-height: 1.55;
+    font-variant-numeric: tabular-nums;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-tap-highlight-color: transparent;
+  }
+  button, input, select { font-family: inherit; font-size: inherit; color: inherit; }
+  button { appearance: none; -webkit-appearance: none; border: none; background: none; padding: 0; margin: 0; cursor: pointer; }
+  select, input { appearance: none; -webkit-appearance: none; }
+  .glyph { width: 18px; height: 18px; display: inline-block; vertical-align: -3px; flex: none; }
 
-/* ---------- hero ---------- */
-.hero { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 4px 16px; }
-.hero h1 { margin: 0; font-size: 31px; line-height: 1.18; letter-spacing: -.03em; font-weight: 700; color: var(--ink); }
-.hero-sub { margin: 9px 0 0; font-size: 14px; line-height: 1.55; color: var(--muted); font-weight: 500; }
-.hero-emblem { flex: none; width: 86px; height: 86px; }
-.hero-emblem svg { width: 100%; height: 100%; display: block; }
-@media (max-width: 359px) { .hero h1 { font-size: 27px; } .hero-emblem { width: 70px; height: 70px; } }
+  .wrap {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: calc(18px + env(safe-area-inset-top)) 16px calc(44px + env(safe-area-inset-bottom));
+  }
+  @media (min-width: 760px) {
+    .wrap { max-width: 860px; padding-left: 24px; padding-right: 24px; }
+    .br-wide { display: none; }
+  }
 
-/* ---------- cards & form ---------- */
-.card { background: var(--card); border: 1px solid var(--card-border); border-radius: 22px; box-shadow: var(--card-shadow); padding: 18px 16px; margin-top: 14px; }
-.sec-title { margin: 0 0 4px; font-size: 16.5px; font-weight: 800; letter-spacing: -.02em; }
-.sec-sub { margin: 0 0 12px; font-size: 12.5px; color: var(--muted); }
-.field { margin-top: 13px; min-width: 0; }
-.form-card > .field:first-of-type { margin-top: 10px; }
-.lab { display: block; font-size: 13px; font-weight: 800; color: var(--muted); margin-bottom: 6px; letter-spacing: -.01em; }
-input[type="text"], select {
-  width: 100%; min-height: 46px; border-radius: 12px; border: 1.5px solid var(--field-border); background: var(--field-bg);
-  color: var(--ink); font-size: 16px; padding: 0 12px; appearance: none; -webkit-appearance: none;
-}
-select {
-  background-image: var(--sel-arrow); background-repeat: no-repeat; background-position: right 10px center; padding-right: 28px; cursor: pointer;
-}
-input[type="text"]::placeholder { color: var(--muted); opacity: .75; }
-.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.grid2 .field { margin-top: 13px; }
-.seg { display: flex; background: var(--seg-bg); border-radius: 12px; padding: 3px; gap: 3px; min-height: 46px; }
-.seg-btn { flex: 1; min-height: 44px; border: 0; background: transparent; color: var(--muted); font-weight: 800; font-size: 15px; border-radius: 9px; cursor: pointer; padding: 0 4px; }
-.seg-btn.on { background: var(--seg-on-bg); color: var(--seg-on-fg); box-shadow: 0 2px 6px rgba(0, 0, 0, .14); }
-.seg-btn:active { transform: scale(.97); }
-.date-row { display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 8px; }
-.date-row select { padding-left: 10px; padding-right: 26px; font-weight: 600; }
-.check { display: inline-flex; align-items: center; gap: 9px; min-height: 44px; margin-top: 5px; font-size: 13.5px; color: var(--muted); font-weight: 600; cursor: pointer; line-height: 1.45; }
-.check input { flex: none; width: 21px; height: 21px; accent-color: var(--pink); margin: 0; }
-.hint { margin: 12px 2px 0; font-size: 12.5px; color: var(--muted); line-height: 1.55; }
-.empty-card { text-align: center; padding: 24px 18px; }
-.empty-title { margin: 0; font-size: 16px; font-weight: 800; }
-.empty-sub { margin: 6px 0 0; font-size: 13.5px; color: var(--muted); line-height: 1.6; }
-.empty-dots { display: flex; justify-content: center; gap: 7px; margin-bottom: 12px; }
-.empty-dots i { width: 11px; height: 11px; border-radius: 50%; display: block; }
+  /* ---------- Hero ---------- */
+  .hero { padding: 4px 4px 18px; }
+  .hero h1 {
+    font-family: Hahmlet, Pretendard, serif;
+    font-size: 30px;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    margin: 0 0 10px;
+    text-wrap: balance;
+  }
+  .hero .lead { margin: 0; color: var(--quiet); font-size: 14.5px; line-height: 1.65; }
 
-/* ---------- result hero ---------- */
-#result { margin-top: 0; }
-.result-hero { position: relative; overflow: hidden; background: linear-gradient(155deg, var(--card) 30%, var(--pink-soft) 140%); }
-.rh-name { margin: 0; font-size: 14.5px; font-weight: 800; color: var(--pink-ink); letter-spacing: -.01em; }
-.rh-main { display: flex; align-items: center; gap: 14px; margin-top: 8px; }
-.rh-day {
-  flex: none; width: 86px; height: 86px; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center;
-  background: var(--card); border: 2px solid var(--card-border); box-shadow: inset 0 0 0 4px var(--card);
-}
-.rh-hanja { font-family: Hahmlet, "Nanum Myeongjo", "Noto Serif KR", serif; font-size: 42px; line-height: 1; font-weight: 700; }
-.rh-ko { font-size: 11.5px; font-weight: 800; color: var(--muted); margin-top: 2px; letter-spacing: .01em; }
-.rh-metaphor { margin: 0; font-size: 18.5px; font-weight: 800; line-height: 1.42; letter-spacing: -.02em; min-width: 0; }
-.rh-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
-.rh-pillars { margin: 14px 0 0; font-size: 15.5px; font-weight: 800; letter-spacing: .01em; line-height: 1.5; }
-.rh-meta { margin: 5px 0 0; font-size: 12.5px; color: var(--muted); line-height: 1.55; }
-.term-note { margin: 10px 0 0; padding: 9px 11px; border-radius: 11px; background: var(--chip-bg); color: var(--chip-fg); font-size: 12.5px; font-weight: 600; line-height: 1.5; }
+  /* ---------- Cards ---------- */
+  .card {
+    background: var(--card);
+    border-radius: 20px;
+    padding: 20px 18px;
+    margin-bottom: 14px;
+  }
+  .sec-title {
+    font-family: Hahmlet, Pretendard, serif;
+    font-size: 20px;
+    line-height: 1.35;
+    letter-spacing: -0.01em;
+    margin: 0 0 4px;
+    text-wrap: balance;
+  }
+  .sec-sub { margin: 0 0 14px; font-size: 13px; color: var(--quiet); line-height: 1.55; }
+  .sec-sub.tight { margin-bottom: 8px; }
+  .card h3 {
+    font-family: Hahmlet, Pretendard, serif;
+    font-size: 16px;
+    margin: 20px 0 8px;
+    line-height: 1.4;
+  }
 
-/* ---------- element tokens ---------- */
-.el { display: inline-flex; align-items: center; gap: 3px; font-size: 11px; font-weight: 800; border-radius: 999px; padding: 2px 8px; line-height: 1.45; white-space: nowrap; }
-.el-mok { background: var(--el-mok-bg); color: var(--el-mok-fg); }
-.el-hwa { background: var(--el-hwa-bg); color: var(--el-hwa-fg); }
-.el-to { background: var(--el-to-bg); color: var(--el-to-fg); }
-.el-geum { background: var(--el-geum-bg); color: var(--el-geum-fg); }
-.el-su { background: var(--el-su-bg); color: var(--el-su-fg); }
-.el-more { font-size: 13px; padding: 4px 11px; }
-.el-day { background: var(--chip-bg); color: var(--chip-fg); }
-.el-day { font-size: 12px; padding: 3px 9px; }
-.fg-mok { color: var(--el-mok-fg); } .fg-hwa { color: var(--el-hwa-fg); } .fg-to { color: var(--el-to-fg); } .fg-geum { color: var(--el-geum-fg); } .fg-su { color: var(--el-su-fg); }
+  /* ---------- Form ---------- */
+  .form-card h2 {
+    font-family: Hahmlet, Pretendard, serif;
+    font-size: 20px;
+    margin: 0 0 16px;
+    letter-spacing: -0.01em;
+  }
+  .field { margin-bottom: 16px; }
+  .field-label {
+    display: block;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--quiet);
+    margin-bottom: 7px;
+  }
+  .input {
+    display: block;
+    width: 100%;
+    height: 48px;
+    background: var(--fill);
+    border-radius: 12px;
+    padding: 0 14px;
+    font-size: 16px;
+    font-weight: 500;
+    border: none;
+    outline: none;
+  }
+  .input::placeholder { color: var(--quiet); opacity: .75; font-weight: 400; }
+  .input:focus, .select:focus { box-shadow: 0 0 0 2px var(--gold); }
 
-/* ---------- four pillars ---------- */
-.pillars { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 7px; }
-.pillar {
-  border: 1.5px solid var(--line); border-radius: 16px; padding: 10px 3px 11px; text-align: center; background: var(--field-bg);
-  display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 0;
-}
-.pillar.is-day { border-color: var(--pink); background: var(--pink-soft); }
-.pillar-head { font-size: 12px; font-weight: 800; color: var(--muted); letter-spacing: .02em; }
-.pillar.is-day .pillar-head { color: var(--pink-ink); }
-.pg-god { font-size: 11px; font-weight: 800; border-radius: 999px; padding: 2px 7px; background: var(--chip-bg); color: var(--chip-fg); line-height: 1.45; white-space: nowrap; }
-.pillar.is-day .pg-god { background: var(--pink-deep); color: var(--on-deep); }
-.pg-char { display: flex; align-items: baseline; gap: 2px; line-height: 1.05; }
-.pg-char .hz { font-family: Hahmlet, "Nanum Myeongjo", "Noto Serif KR", serif; font-size: 29px; font-weight: 700; }
-.pg-char .ko { font-size: 11.5px; font-weight: 800; color: var(--muted); }
-.pg-div { width: 58%; height: 1px; background: var(--line); margin: 3px 0; }
-.pillar.is-day .pg-div { background: var(--card-border); }
-.pg-bgod { font-size: 11px; font-weight: 700; color: var(--muted); }
-.pg-empty { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 104px; font-size: 12.5px; font-weight: 700; color: var(--muted); line-height: 1.55; text-align: center; }
-.pillar.is-empty { border-style: dashed; }
-.foot { margin: 11px 0 0; font-size: 12px; color: var(--muted); line-height: 1.5; }
+  .select-wrap { position: relative; min-width: 0; }
+  .select {
+    display: block;
+    width: 100%;
+    height: 48px;
+    background: var(--fill);
+    border-radius: 12px;
+    padding: 0 32px 0 12px;
+    font-size: 15.5px;
+    font-weight: 500;
+    border: none;
+    outline: none;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .sel-chev {
+    position: absolute;
+    right: 9px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--quiet);
+    pointer-events: none;
+    width: 18px;
+    height: 18px;
+  }
 
-/* ---------- ohaeng bars ---------- */
-.el-row { display: grid; grid-template-columns: 62px minmax(0, 1fr) 76px; align-items: center; gap: 9px; margin-top: 10px; }
-.el-row:first-of-type { margin-top: 0; }
-.bar { height: 12px; border-radius: 999px; background: var(--track); overflow: hidden; }
-.bar i { display: block; height: 100%; border-radius: 999px; transition: width .45s ease; }
-.bar-mok { background: var(--c-mok); } .bar-hwa { background: var(--c-hwa); } .bar-to { background: var(--c-to); } .bar-geum { background: var(--c-geum); } .bar-su { background: var(--c-su); }
-.bar-cnt { font-size: 12.5px; color: var(--muted); text-align: right; white-space: nowrap; font-weight: 600; }
-.bar-cnt b { font-size: 15px; color: var(--ink); font-weight: 800; }
-.bar-cnt em { font-style: normal; font-size: 11.5px; }
-.el-summary { margin-top: 13px; padding-top: 12px; border-top: 1px dashed var(--line); display: grid; gap: 5px; font-size: 13.5px; color: var(--muted); }
-.el-summary b { color: var(--ink); font-weight: 800; }
+  .seg {
+    display: flex;
+    background: var(--fill);
+    border-radius: 12px;
+    padding: 3px;
+    gap: 3px;
+  }
+  .seg button {
+    flex: 1;
+    min-height: 42px;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--quiet);
+    transition: transform .12s ease-out, background-color .15s ease-out, color .15s ease-out;
+  }
+  .seg button[aria-pressed="true"] { background: var(--key); color: var(--on-key); }
+  .seg button:active { transform: scale(.97); }
 
-/* ---------- sipsung ---------- */
-.si-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px; }
-.si-tile { border: 1.5px solid var(--line); border-radius: 14px; padding: 10px 1px 9px; text-align: center; background: var(--field-bg); min-width: 0; }
-.si-tile.is-top { border-color: var(--pink); background: var(--pink-soft); }
-.si-name { font-size: 12.5px; font-weight: 800; color: var(--muted); }
-.si-tile.is-top .si-name { color: var(--pink-ink); }
-.si-cnt { font-size: 22px; font-weight: 800; line-height: 1.2; margin-top: 1px; }
-.si-cnt small { font-size: 11px; font-weight: 700; color: var(--muted); margin-left: 1px; }
-.si-tile.is-top .si-cnt { color: var(--pink-ink); }
+  .date-row { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 8px; }
 
-/* ---------- persona & care ---------- */
-.persona p, .care-block p { margin: 0 0 8px; font-size: 15px; line-height: 1.72; }
-.persona p:last-child { margin-bottom: 0; }
-.persona b { font-weight: 800; }
-.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
-.tag { background: var(--chip-bg); color: var(--chip-fg); font-size: 13px; font-weight: 800; border-radius: 999px; padding: 5px 12px; }
-.care-block { padding: 12px 14px; border-radius: 14px; background: var(--field-bg); border: 1px solid var(--line); margin-top: 9px; }
-.care-block:first-of-type { margin-top: 0; }
-.care-h { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 5px !important; font-size: 13.5px !important; font-weight: 800; line-height: 1.5 !important; }
-.care-h .eh { font-size: 12px; font-weight: 600; color: var(--muted); }
-.note { margin: 11px 0 0; font-size: 12px; color: var(--muted); line-height: 1.55; }
+  .leap-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    margin: -6px 0 14px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+  .leap-wrap input {
+    width: 22px;
+    height: 22px;
+    flex: none;
+    border: 1.5px solid var(--quiet);
+    border-radius: 6px;
+    background: transparent;
+    position: relative;
+  }
+  .leap-wrap input:checked { background: var(--gold); border-color: var(--gold); }
+  .leap-wrap input:checked::after {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 2px;
+    width: 6px;
+    height: 11px;
+    border: solid #FFFDF8;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+  }
 
-/* ---------- CTA ---------- */
-.actions { margin-top: 16px; display: grid; gap: 10px; }
-.cta {
-  display: flex; align-items: center; justify-content: center; text-align: center; min-height: 56px; padding: 9px 14px;
-  border-radius: 16px; font-weight: 800; font-size: 15.5px; text-decoration: none; line-height: 1.35; letter-spacing: -.01em;
-}
-.cta:active { transform: scale(.985); }
-.cta-call { background-color: #B0134B; background-image: linear-gradient(135deg, #C2185B, #A81147); color: #fff; box-shadow: 0 6px 16px rgba(176, 19, 75, .26); }
-.cta-second { background: var(--card); border: 1.5px solid var(--pink); color: var(--pink-ink); }
+  .form-note { margin: 0 2px 12px; font-size: 12.5px; color: var(--quiet); line-height: 1.6; }
+  .form-error { margin: 0 2px 12px; font-size: 13.5px; color: var(--err); font-weight: 600; }
 
-/* ---------- coach report (dark navy card) ---------- */
-.coach {
-  margin-top: 18px; border-radius: 24px; padding: 20px 16px 18px; color: #E9EFFB;
-  background-color: #0E1832;
-  background-image: linear-gradient(165deg, #172442 0%, #0E1832 55%, #0A1124 100%);
-  border: 1px solid rgba(150, 180, 255, .2); box-shadow: 0 12px 30px rgba(10, 20, 50, .3);
-}
-.coach-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
-.coach-kicker { margin: 0 0 2px; font-size: 12px; font-weight: 800; color: #9CB8FF; letter-spacing: .02em; }
-.coach h2 { margin: 0; font-size: 19.5px; font-weight: 800; letter-spacing: -.02em; color: #FFFFFF; }
-.coach-lock { flex: none; min-height: 44px; padding: 0 13px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, .26); background: rgba(255, 255, 255, .07); color: #E9EFFB; font-weight: 800; font-size: 13px; cursor: pointer; }
-.coach-lock:active { transform: scale(.97); }
-.coach-name { margin: 10px 0 0; font-size: 13px; color: #A8BBDB; font-weight: 600; }
-.coach-summary { margin: 8px 0 0; padding: 12px 14px; border-radius: 14px; background: rgba(120, 160, 255, .13); border: 1px solid rgba(140, 175, 255, .28); font-size: 15.5px; font-weight: 800; line-height: 1.55; color: #FFFFFF; }
-.coach-grid { display: grid; grid-template-columns: 1fr; gap: 8px; margin-top: 10px; }
-.coach-box { background: rgba(255, 255, 255, .055); border: 1px solid rgba(255, 255, 255, .11); border-radius: 14px; padding: 11px 13px; min-width: 0; }
-.coach-box h4 { margin: 0 0 3px; font-size: 12.5px; font-weight: 800; color: #9CB8FF; letter-spacing: .01em; }
-.coach-box p { margin: 0; font-size: 14px; line-height: 1.6; color: #E4EBF8; }
-.coach h3 { margin: 19px 0 8px; font-size: 14.5px; font-weight: 800; color: #FFFFFF; letter-spacing: -.01em; }
-.c-steps { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; counter-reset: st; }
-.c-steps li { counter-increment: st; display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 10px; font-size: 14.5px; line-height: 1.58; color: #E4EBF8; align-items: start; }
-.c-steps li::before {
-  content: counter(st); width: 26px; height: 26px; border-radius: 50%; background: #FF8FB5; color: #2A0B17;
-  font-weight: 800; font-size: 13px; display: flex; align-items: center; justify-content: center; margin-top: 1px;
-}
-.ment { background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .13); border-radius: 14px; padding: 12px 13px; margin-top: 8px; }
-.ment:first-of-type { margin-top: 0; }
-.ment-label { margin: 0 0 5px; font-size: 12px; font-weight: 800; color: #9CB8FF; }
-.ment-text { margin: 0; font-size: 14.5px; line-height: 1.68; color: #FFFFFF; white-space: pre-wrap; -webkit-user-select: text; user-select: text; }
-.copy-btn {
-  margin-top: 10px; min-height: 44px; padding: 0 15px; border-radius: 12px; border: 0; background: #FF9DBE; color: #2A0B17;
-  font-weight: 800; font-size: 14px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
-}
-.copy-btn:active { transform: scale(.97); }
-.copy-btn.copied { background: #8FE3B0; }
-.avoid-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
-.avoid-list li { position: relative; padding-left: 21px; font-size: 14.5px; line-height: 1.55; color: #FFDDE7; }
-.avoid-list li::before { content: "✕"; position: absolute; left: 1px; top: 0; color: #FF7B9E; font-weight: 800; font-size: 12px; }
-.pitch-block { background: rgba(255, 255, 255, .055); border: 1px solid rgba(255, 255, 255, .11); border-radius: 14px; padding: 11px 13px; margin-top: 8px; }
-.pitch-block:first-of-type { margin-top: 0; }
-.pitch-block h4 { margin: 0 0 3px; font-size: 12.5px; font-weight: 800; color: #9CB8FF; }
-.pitch-block p { margin: 0; font-size: 14px; line-height: 1.62; color: #E4EBF8; }
-.coach-div { height: 1px; background: rgba(255, 255, 255, .12); margin: 20px 0 0; }
-.coach-empty-note { margin: 12px 0 0; font-size: 14px; line-height: 1.6; color: #C9D6EE; }
-.hist-list { display: grid; gap: 6px; }
-.hist-item {
-  display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; text-align: left;
-  min-height: 50px; padding: 8px 12px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, .13);
-  background: rgba(255, 255, 255, .05); color: #E9EFFB; cursor: pointer;
-}
-.hist-item:active { transform: scale(.99); }
-.hist-main { min-width: 0; }
-.hist-name { display: block; font-weight: 800; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.hist-sub { display: block; font-size: 12px; color: #A8BBDB; margin-top: 1px; }
-.hist-p { flex: none; font-size: 12px; font-weight: 700; color: #FFC6DA; white-space: nowrap; }
-.hist-empty { margin: 0; font-size: 13.5px; color: #A8BBDB; }
-.hist-clear { min-height: 44px; margin-top: 9px; padding: 0 13px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, .22); background: transparent; color: #C9D6EE; font-weight: 800; font-size: 13px; cursor: pointer; }
+  .btn-go {
+    display: block;
+    width: 100%;
+    min-height: 54px;
+    border-radius: 14px;
+    background: var(--key);
+    color: var(--on-key);
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    transition: transform .12s ease-out, opacity .15s ease-out;
+  }
+  .btn-go:active { transform: scale(.98); opacity: .92; }
 
-.foot-note { margin: 18px 4px 0; font-size: 12px; color: var(--muted); line-height: 1.6; text-align: center; }
-.toast {
-  position: fixed; left: 50%; bottom: calc(22px + env(safe-area-inset-bottom)); transform: translate(-50%, 16px);
-  background: #2A1822; color: #fff; padding: 11px 16px; border-radius: 999px; font-size: 13.5px; font-weight: 700;
-  opacity: 0; pointer-events: none; transition: opacity .22s, transform .22s; z-index: 50; max-width: calc(100vw - 28px); text-align: center;
-}
-.toast.show { opacity: 1; transform: translate(-50%, 0); }
+  /* ---------- Result head ---------- */
+  .result-head { padding: 22px 18px 18px; scroll-margin-top: 12px; }
+  .res-title {
+    font-family: Hahmlet, Pretendard, serif;
+    font-size: 24px;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    margin: 0 0 6px;
+    text-wrap: balance;
+  }
+  .res-meta { margin: 0 0 14px; font-size: 13px; color: var(--quiet); }
+  .res-one {
+    margin: 0;
+    background: var(--fill);
+    border-radius: 12px;
+    padding: 12px 14px;
+    font-size: 14.5px;
+    line-height: 1.6;
+  }
+  .res-one .one-label { color: var(--gold-text); font-weight: 700; font-size: 13px; margin-right: 4px; }
+  .res-one strong { font-family: Hahmlet, Pretendard, serif; font-size: 16.5px; font-weight: 700; }
 
-@media (min-width: 600px) {
-  .wrap { padding: 22px 22px calc(40px + env(safe-area-inset-bottom)); }
-  .card { padding: 22px 22px; }
-  .coach { padding: 24px 24px 22px; }
-  .coach-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .hero h1 { font-size: 36px; }
-  .hero-emblem { width: 104px; height: 104px; }
-  .pillars { gap: 10px; }
-  .pg-char .hz { font-size: 34px; }
-  .actions { grid-template-columns: 1fr 1fr; }
-}
-@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+  .grid2 { display: grid; gap: 14px; margin-bottom: 14px; }
+  .grid2 .card { margin-bottom: 0; }
+  @media (min-width: 760px) {
+    .grid2 { grid-template-columns: 1fr 1fr; align-items: start; }
+  }
+
+  /* ---------- Pillars ---------- */
+  .pillars { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .pillar {
+    background: var(--fill);
+    border-radius: 14px;
+    padding: 8px 3px 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    min-width: 0;
+  }
+  .pillar.is-day { background: var(--gold-soft); }
+  .p-label { margin: 2px 0 3px; font-size: 12.5px; font-weight: 700; color: var(--quiet); letter-spacing: 0.02em; }
+  .pillar.is-day .p-label { color: var(--gold-text); }
+  .p-charblock { display: flex; flex-direction: column; align-items: center; gap: 1px; }
+  .p-char { font-family: Hahmlet, Pretendard, serif; font-size: 29px; font-weight: 700; line-height: 1.18; }
+  .p-sub { margin: 0; display: flex; align-items: center; gap: 3px; font-size: 12px; line-height: 1.35; color: var(--quiet); white-space: nowrap; letter-spacing: -0.02em; }
+  .p-sub .ss { font-weight: 600; }
+  .el-badge { display: inline-block; padding: 1px 5px; border-radius: 6px; font-size: 11.5px; font-weight: 700; line-height: 1.3; }
+  .b-mok { background: var(--badge-mok-bg); }
+  .b-hwa { background: var(--badge-hwa-bg); }
+  .b-to { background: var(--badge-to-bg); }
+  .b-geum { background: var(--badge-geum-bg); }
+  .b-su { background: var(--badge-su-bg); }
+  .p-empty {
+    width: 100%;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 12px;
+    color: var(--quiet);
+    line-height: 1.45;
+    padding: 6px 0;
+  }
+  .c-mok { color: var(--el-mok); }
+  .c-hwa { color: var(--el-hwa); }
+  .c-to { color: var(--el-to); }
+  .c-geum { color: var(--el-geum); }
+  .c-su { color: var(--el-su); }
+
+  .pillar-notes { margin-top: 12px; display: flex; flex-direction: column; gap: 4px; }
+  .pillar-notes .note { margin: 0; font-size: 12px; line-height: 1.55; color: var(--quiet); }
+
+  /* ---------- Ohaeng bars ---------- */
+  .bars { display: flex; flex-direction: column; gap: 10px; }
+  .bar-row { display: grid; grid-template-columns: 40px 1fr 84px; align-items: center; gap: 9px; }
+  .bar-label { font-family: Hahmlet, Pretendard, serif; font-size: 16px; font-weight: 700; line-height: 1; display: flex; align-items: baseline; gap: 3px; }
+  .bar-hanja { font-family: Pretendard, sans-serif; font-size: 11px; font-weight: 500; color: var(--quiet); }
+  .bar-track { height: 10px; background: var(--fill); border-radius: 999px; overflow: hidden; min-width: 0; }
+  .bar-fill { height: 100%; border-radius: 999px; min-width: 0; }
+  .bg-mok { background: var(--bar-mok); }
+  .bg-hwa { background: var(--bar-hwa); }
+  .bg-to { background: var(--bar-to); }
+  .bg-geum { background: var(--bar-geum); }
+  .bg-su { background: var(--bar-su); }
+  .bar-val { font-size: 12px; color: var(--quiet); text-align: right; white-space: nowrap; }
+
+  .summary-chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 14px; }
+  .sum-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--fill);
+    border-radius: 999px;
+    padding: 7px 12px;
+    font-size: 12.5px;
+    color: var(--quiet);
+  }
+  .sum-chip strong { color: var(--text); font-weight: 700; }
+  .dot-c { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex: none; }
+
+  .ss-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .ss-chip {
+    background: var(--fill);
+    border-radius: 12px;
+    padding: 9px 2px 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1px;
+    min-width: 0;
+  }
+  .ss-name { font-size: 11.5px; font-weight: 600; color: var(--quiet); }
+  .ss-count { font-size: 19px; font-weight: 700; line-height: 1.15; }
+  .ss-chip.is-on { background: var(--gold-soft); }
+  .ss-chip.is-on .ss-name, .ss-chip.is-on .ss-count { color: var(--gold-text); }
+
+  /* ---------- Persona ---------- */
+  .persona p { margin: 0 0 10px; font-size: 15px; line-height: 1.72; }
+  .persona p:last-child { margin-bottom: 0; }
+  .kw-row { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 14px; }
+  .kw { background: var(--fill); border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 600; }
+  .kw:first-child { background: var(--gold-soft); color: var(--gold-text); }
+
+  /* ---------- Health ---------- */
+  .care-block { background: var(--fill); border-radius: 14px; padding: 14px; margin-top: 10px; }
+  .care-block:first-of-type { margin-top: 0; }
+  .care-block h3 { margin: 0 0 6px; font-size: 16px; }
+  .care-block p { margin: 0; font-size: 14px; line-height: 1.68; }
+  .care-disclaimer { margin: 14px 2px 0; font-size: 12px; line-height: 1.55; color: var(--quiet); }
+
+  /* ---------- CTA ---------- */
+  .cta-block { padding: 6px 0 0; }
+  .cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    width: 100%;
+    min-height: 56px;
+    padding: 14px 16px;
+    border-radius: 16px;
+    background: var(--cta);
+    color: var(--on-cta);
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    text-align: center;
+    transition: transform .12s ease-out, filter .15s ease-out;
+  }
+  .cta:active { transform: scale(.98); filter: brightness(.95); }
+  @media (max-width: 370px) {
+    .cta { font-size: 16px; padding-left: 12px; padding-right: 12px; }
+  }
+  .cta-note { margin: 10px 6px 0; font-size: 12.5px; color: var(--quiet); text-align: center; line-height: 1.55; }
+  .cta-sub { display: flex; justify-content: center; margin-top: 4px; }
+  .link-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    min-height: 44px;
+    padding: 0 12px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--gold-text);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    border-radius: 10px;
+  }
+  .link-btn:active { transform: scale(.97); }
+  .again-wrap { display: flex; justify-content: center; margin-top: 2px; }
+
+  /* ---------- Footer ---------- */
+  .page-foot { margin-top: 26px; text-align: center; }
+  .coach-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    min-height: 44px;
+    padding: 0 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--quiet);
+  }
+  .coach-link:active { transform: scale(.97); }
+
+  /* ---------- Coach section ---------- */
+  .coach-section { margin-top: 16px; scroll-margin-top: 12px; }
+  .coach-card {
+    background: var(--ink);
+    color: var(--ink-text);
+    border-radius: 20px;
+    padding: 22px 18px 18px;
+    overflow: hidden;
+  }
+  .coach-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0 0 8px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: var(--ink-gold);
+  }
+  .coach-tag .glyph { width: 15px; height: 15px; }
+  .coach-card h2 {
+    font-family: Hahmlet, Pretendard, serif;
+    font-size: 21px;
+    line-height: 1.35;
+    margin: 0 0 4px;
+    color: #FFFFFF;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  .coach-meta { margin: 0; font-size: 13px; color: var(--ink-quiet); }
+  .coach-sec { padding-top: 22px; }
+  .coach-sec h3 {
+    font-family: Hahmlet, Pretendard, serif;
+    font-size: 16.5px;
+    margin: 0 0 8px;
+    color: var(--ink-gold);
+  }
+  .coach-sec h3:not(:first-child) { margin-top: 18px; }
+  .coach-dir-text strong { color: var(--ink-gold); }
+  .coach-sec p { margin: 0 0 10px; font-size: 14.5px; line-height: 1.7; }
+  .coach-facts { margin: 12px 0 0; display: flex; flex-direction: column; gap: 8px; }
+  .coach-facts div { display: flex; gap: 10px; background: var(--ink-fill); border-radius: 10px; padding: 9px 12px; }
+  .coach-facts dt { flex: none; width: 70px; font-size: 12.5px; color: var(--ink-quiet); padding-top: 2px; }
+  .coach-facts dd { margin: 0; font-size: 13.5px; font-weight: 600; line-height: 1.55; }
+  .coach-steps {
+    margin: 0 0 6px;
+    padding: 0;
+    list-style: none;
+    counter-reset: step;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .coach-steps li {
+    counter-increment: step;
+    display: flex;
+    gap: 10px;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+  .coach-steps li::before {
+    content: counter(step);
+    flex: none;
+    width: 22px;
+    height: 22px;
+    margin-top: 0;
+    border-radius: 50%;
+    background: var(--ink-gold);
+    color: var(--ink);
+    font-size: 12px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .coach-quote {
+    margin: 0 0 8px;
+    background: var(--ink-fill);
+    border-radius: 12px;
+    padding: 11px 13px;
+    font-size: 14px;
+    line-height: 1.62;
+  }
+  .coach-avoid { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 7px; }
+  .coach-avoid li { position: relative; padding-left: 18px; font-size: 14px; line-height: 1.55; }
+  .coach-avoid li::before {
+    content: '';
+    position: absolute;
+    left: 3px;
+    top: 9px;
+    width: 8px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--ink-gold);
+  }
+  .dir-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 2px 0 12px; }
+  .dir-box { background: var(--ink-fill); border-radius: 12px; padding: 12px; }
+  .dir-box.is-rec { background: var(--ink-gold); color: var(--ink); }
+  .dir-name { font-family: Hahmlet, Pretendard, serif; font-size: 15px; font-weight: 700; margin: 0 0 3px; line-height: 1.35; }
+  .dir-desc { margin: 0; font-size: 12px; line-height: 1.5; opacity: .85; }
+  .rec-badge {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--ink);
+    color: var(--ink-gold);
+    font-size: 11px;
+    font-weight: 800;
+  }
+  .coach-bridge { background: var(--ink-fill); border-radius: 12px; padding: 10px 13px; font-size: 13.5px; }
+  .coach-bridge span { display: inline-block; margin-right: 6px; font-size: 12.5px; font-weight: 700; color: var(--ink-gold); }
+  .coach-sec p.coach-diet-type { display: inline-block; margin: 0 0 8px; padding: 3px 10px; border-radius: 999px; background: var(--ink-fill); color: var(--ink-gold); font-size: 12.5px; font-weight: 700; line-height: 1.5; }
+  .coach-facts.coach-diet dt { width: 86px; }
+  .coach-facts.coach-diet dd { font-weight: 500; }
+  .coach-sec p.coach-talk-hint { margin: -2px 0 12px; font-size: 12.5px; line-height: 1.55; color: var(--ink-quiet); }
+  .coach-talk { margin-bottom: 10px; }
+  .coach-sec p.coach-talk-step { margin: 0 0 5px; font-size: 13px; font-weight: 700; line-height: 1.4; color: var(--ink-gold); }
+  .coach-talk .coach-quote { margin: 0; }
+  .coach-foot { padding-top: 22px; display: flex; flex-direction: column; gap: 10px; }
+  .coach-foot p { margin: 0; font-size: 12px; color: var(--ink-quiet); }
+  .btn-soft-dark {
+    min-height: 46px;
+    border-radius: 12px;
+    background: var(--ink-fill);
+    color: var(--ink-text);
+    font-size: 14px;
+    font-weight: 600;
+    transition: transform .12s ease-out;
+  }
+  .btn-soft-dark:active { transform: scale(.98); }
+
+  /* ---------- PIN sheet ---------- */
+  .backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    background: rgb(20 16 10 / .48);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+  }
+  .sheet {
+    width: 100%;
+    max-width: 520px;
+    background: var(--card);
+    border-radius: 22px 22px 0 0;
+    padding: 22px 18px calc(18px + env(safe-area-inset-bottom));
+    box-shadow: var(--sheet-shadow);
+  }
+  .sheet h2 { font-family: Hahmlet, Pretendard, serif; font-size: 20px; margin: 0 0 6px; }
+  .sheet-desc { margin: 0 0 14px; font-size: 13.5px; color: var(--quiet); }
+  .pin-input {
+    display: block;
+    width: 100%;
+    height: 54px;
+    border-radius: 14px;
+    background: var(--fill);
+    border: none;
+    outline: none;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 0.4em;
+    padding-left: 0.4em;
+  }
+  .pin-input::placeholder { color: var(--quiet); opacity: .7; letter-spacing: 0.2em; }
+  .pin-input:focus { box-shadow: 0 0 0 2px var(--gold); }
+  .pin-err { margin: 8px 2px 0; font-size: 13px; font-weight: 600; color: var(--err); }
+  .sheet-actions { display: grid; grid-template-columns: 1fr 1.5fr; gap: 8px; margin-top: 16px; }
+  .btn-soft, .btn-key { min-height: 50px; border-radius: 14px; font-size: 16px; font-weight: 700; transition: transform .12s ease-out; }
+  .btn-soft { background: var(--fill); color: var(--text); }
+  .btn-key { background: var(--key); color: var(--on-key); }
+  .btn-soft:active, .btn-key:active { transform: scale(.98); }
+  @keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-6px); }
+    75% { transform: translateX(6px); }
+  }
+  .sheet.shake { animation: shake .28s ease; }
+
+  /* ---------- Toast ---------- */
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: calc(24px + env(safe-area-inset-bottom));
+    z-index: 60;
+    max-width: calc(100% - 32px);
+    transform: translate(-50%, 12px);
+    opacity: 0;
+    pointer-events: none;
+    background: var(--key);
+    color: var(--on-key);
+    border-radius: 999px;
+    padding: 11px 18px;
+    font-size: 13.5px;
+    font-weight: 600;
+    text-align: center;
+    box-shadow: var(--sheet-shadow);
+    transition: opacity .18s ease-out, transform .18s ease-out;
+  }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+  }
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="glyph-chevron-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="glyph-rotate-ccw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 3v5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="glyph-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
 <div class="wrap">
-  <header class="top">
-    <div class="brand"><span class="brand-dot" aria-hidden="true"></span>윤희코치 · 양산점핑&amp;찜질다이어트</div>
-    <button id="coachBtn" class="coach-toggle" type="button" aria-expanded="false" aria-controls="pinPanel">
-      <svg viewBox="0 0 13 15" aria-hidden="true"><rect x="1" y="6" width="11" height="8" rx="2" fill="currentColor"/><path d="M3.5 6V4.2a3 3 0 0 1 6 0V6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
-      코치 리포트
-    </button>
+  <header class="hero">
+    <h1>사주 성향 리포트</h1>
+    <p class="lead">이름과 생년월일, 태어난 시를 넣으면 사주팔자와 타고난 기질,<br class="br-wide"> 건강·에너지 케어 포인트를 차분히 풀어드려요.</p>
   </header>
 
-  <div id="pinPanel" class="pin-panel" hidden>
-    <label for="pinInput">코치 전용 핀 4자리를 입력해 주세요</label>
-    <div class="pin-row">
-      <input id="pinInput" type="password" inputmode="numeric" maxlength="4" pattern="[0-9]*" autocomplete="off" placeholder="••••" aria-label="코치 핀 4자리">
-      <button id="pinGo" type="button">확인</button>
-      <button id="pinCancel" type="button">닫기</button>
-    </div>
-    <p id="pinMsg" class="pin-msg" role="alert"></p>
-  </div>
+  <main>
+    <form id="sajuForm" class="card form-card" novalidate>
+      <h2>기본 정보를 알려주세요</h2>
 
-  <section class="hero">
-    <div class="hero-copy">
-      <h1 class="display">사주 성향 리포트</h1>
-      <p class="hero-sub">태어난 날과 시의 여덟 글자로<br>타고난 기질과 기운의 균형을 읽어드려요.</p>
-    </div>
-    <div class="hero-emblem" aria-hidden="true">
-      <svg viewBox="0 0 100 100">
-        <circle cx="50" cy="50" r="39" fill="none" stroke="var(--card-border)" stroke-width="1.4" stroke-dasharray="2 5" stroke-linecap="round"/>
-        <circle cx="50" cy="11" r="7.5" fill="var(--c-mok)"/>
-        <circle cx="87" cy="38" r="7.5" fill="var(--c-hwa)"/>
-        <circle cx="73" cy="85" r="7.5" fill="var(--c-to)"/>
-        <circle cx="27" cy="85" r="7.5" fill="var(--c-geum)"/>
-        <circle cx="13" cy="38" r="7.5" fill="var(--c-su)"/>
-        <circle cx="50" cy="50" r="15" fill="var(--pink-soft)"/>
-        <circle cx="50" cy="50" r="4.5" fill="var(--pink)"/>
-      </svg>
-    </div>
-  </section>
-
-  <section class="card form-card" aria-labelledby="formTitle">
-    <h2 id="formTitle" class="sec-title">사주 정보</h2>
-    <p class="sec-sub">입력하는 대로 아래에 바로 풀어드려요.</p>
-    <div class="field">
-      <label class="lab" for="nameInput">성함</label>
-      <input id="nameInput" type="text" maxlength="20" placeholder="예) 김선미" autocomplete="off" enterkeyhint="done">
-    </div>
-    <div class="grid2">
       <div class="field">
-        <span class="lab" id="gLab">성별</span>
-        <div class="seg" role="group" aria-labelledby="gLab">
-          <button type="button" class="seg-btn on" data-g="f" aria-pressed="true">여성</button>
-          <button type="button" class="seg-btn" data-g="m" aria-pressed="false">남성</button>
+        <label class="field-label" for="inName">이름</label>
+        <input id="inName" class="input" type="text" maxlength="20" placeholder="이름을 입력해 주세요" autocomplete="off" enterkeyhint="done">
+      </div>
+
+      <div class="field">
+        <span class="field-label" id="lblGender">성별</span>
+        <div class="seg" role="group" aria-labelledby="lblGender" id="segGender">
+          <button type="button" data-val="여" aria-pressed="false">여성</button>
+          <button type="button" data-val="남" aria-pressed="false">남성</button>
         </div>
       </div>
+
       <div class="field">
-        <span class="lab" id="calLab">달력</span>
-        <div class="seg" role="group" aria-labelledby="calLab">
-          <button type="button" class="seg-btn on" data-cal="s" aria-pressed="true">양력</button>
-          <button type="button" class="seg-btn" data-cal="l" aria-pressed="false">음력</button>
+        <span class="field-label" id="lblCal">달력</span>
+        <div class="seg" role="group" aria-labelledby="lblCal" id="segCal">
+          <button type="button" data-val="solar" aria-pressed="true">양력</button>
+          <button type="button" data-val="lunar" aria-pressed="false">음력</button>
         </div>
       </div>
-    </div>
-    <div class="field">
-      <span class="lab" id="dateLab">생년월일</span>
-      <div class="date-row" role="group" aria-labelledby="dateLab">
-        <select id="yearSel" aria-label="태어난 해"><option value="">년도</option></select>
-        <select id="monthSel" aria-label="태어난 달"><option value="">월</option></select>
-        <select id="daySel" aria-label="태어난 날"><option value="">일</option></select>
+
+      <div class="field">
+        <span class="field-label" id="lblBirth">생년월일</span>
+        <div class="date-row" role="group" aria-labelledby="lblBirth">
+          <div class="select-wrap">
+            <select id="inYear" class="select" aria-label="태어난 해"><option value="">년</option></select>
+            <svg class="glyph sel-chev" aria-hidden="true"><use href="#glyph-chevron-down"></use></svg>
+          </div>
+          <div class="select-wrap">
+            <select id="inMonth" class="select" aria-label="태어난 달"><option value="">월</option></select>
+            <svg class="glyph sel-chev" aria-hidden="true"><use href="#glyph-chevron-down"></use></svg>
+          </div>
+          <div class="select-wrap">
+            <select id="inDay" class="select" aria-label="태어난 날"><option value="">일</option></select>
+            <svg class="glyph sel-chev" aria-hidden="true"><use href="#glyph-chevron-down"></use></svg>
+          </div>
+        </div>
       </div>
-      <label class="check" id="leapRow" hidden><input type="checkbox" id="leapChk"><span id="leapText">윤달이에요</span></label>
-    </div>
-    <div class="field">
-      <label class="lab" for="hourSel">태어난 시</label>
-      <select id="hourSel"><option value="-1">모름</option></select>
-      <label class="check" id="nightRow" hidden><input type="checkbox" id="nightChk"><span>밤 11시 30분~12시 사이 출생 — 일주를 다음 날로 계산</span></label>
-    </div>
-    <p class="hint">시간은 한국 표준시 기준이에요. 태어난 시를 모르시면 '모름'을 골라 주세요.</p>
-    <p class="hint">입력하신 성함·생년월일·태어난 시는 사주 풀이와 맞춤 상담 안내를 위해서만 윤희코치에게 전달돼요.</p>
-  </section>
 
-  <div id="emptyState" class="card empty-card">
-    <div class="empty-dots" aria-hidden="true">
-      <i style="background:var(--c-mok)"></i><i style="background:var(--c-hwa)"></i><i style="background:var(--c-to)"></i><i style="background:var(--c-geum)"></i><i style="background:var(--c-su)"></i>
-    </div>
-    <p class="empty-title">성함과 생년월일을 골라 주세요</p>
-    <p class="empty-sub">날짜를 고르는 순간 사주팔자와 오행 밸런스,<br>타고난 기질을 바로 풀어드려요.</p>
-  </div>
+      <label class="leap-wrap" id="leapWrap" hidden>
+        <input type="checkbox" id="inLeap">
+        <span id="leapLabel">윤달로 입력해요</span>
+      </label>
 
-  <main id="result" hidden></main>
+      <div class="field">
+        <label class="field-label" for="inHour">태어난 시</label>
+        <div class="select-wrap">
+          <select id="inHour" class="select">
+            <option value="">태어난 시를 선택해 주세요</option>
+          </select>
+          <svg class="glyph sel-chev" aria-hidden="true"><use href="#glyph-chevron-down"></use></svg>
+        </div>
+      </div>
 
-  <div id="resultActions" class="actions" hidden>
-    <a class="cta cta-call" href="tel:01035916857">📞 1:1 맞춤 상담 문의하기 (010-3591-6857)</a>
-    <a class="cta cta-second" href="https://pickle.com/m/F7b9hoGpin9cp73ks_dE6w" target="_blank" rel="noopener">✨ 3일·10일 체험 안내 보기</a>
-  </div>
+      <p class="form-note">양력(태양력) 기준으로 풀어드려요. 음력을 고르면 양력으로 바꿔서 계산해요. 태어난 시각을 모르시면 ‘모름’을 골라 주세요. 입력한 정보는 사주 결과 확인과 맞춤 상담 안내에만 사용해요.</p>
+      <p class="form-error" id="formError" role="alert" hidden></p>
+      <button type="submit" class="btn-go" id="btnGo">사주 결과 보기</button>
+    </form>
 
-  <section id="coachSection" class="coach" hidden aria-labelledby="coachTitle"></section>
+    <section id="result" hidden aria-live="polite">
+      <div class="card result-head">
+        <h2 class="res-title" id="resTitle"></h2>
+        <p class="res-meta" id="resMeta"></p>
+        <p class="res-one" id="resOne"></p>
+      </div>
 
-  <p class="foot-note">사주 풀이는 전통 명리학을 바탕으로 한 참고 자료이며, 의료·투자 등의 전문적 판단을 대신하지 않아요.<br>윤희코치 · 양산점핑&amp;찜질다이어트</p>
+      <div class="grid2">
+        <div class="card">
+          <h2 class="sec-title">사주팔자</h2>
+          <p class="sec-sub" id="pillarSub">태어난 순간의 기운을 여덟 글자로 풀어냈어요.</p>
+          <div class="pillars" id="pillars"></div>
+          <div class="pillar-notes" id="pillarNotes"></div>
+        </div>
+
+        <div class="card">
+          <h2 class="sec-title">오행 밸런스</h2>
+          <p class="sec-sub">목·화·토·금·수의 기운이 얼마나 담겼는지 살펴봐요.</p>
+          <div class="bars" id="ohaengBars"></div>
+          <div class="summary-chips" id="ohaengSummary"></div>
+          <h3>십성 분포</h3>
+          <p class="sec-sub tight">나(일간)를 기준으로 본 성향의 기운이에요.</p>
+          <div class="ss-grid" id="ssGrid"></div>
+        </div>
+
+        <div class="card">
+          <h2 class="sec-title">타고난 기질 · 성격</h2>
+          <p class="sec-sub" id="personaSub"></p>
+          <div class="persona" id="personaParas"></div>
+          <div class="kw-row" id="personaChips"></div>
+        </div>
+
+        <div class="card">
+          <h2 class="sec-title">건강 · 에너지 케어</h2>
+          <p class="sec-sub" id="healthSub"></p>
+          <div class="care-block">
+            <h3 id="healthExcessTitle"></h3>
+            <p id="healthExcessText"></p>
+          </div>
+          <div class="care-block">
+            <h3 id="healthDeficitTitle"></h3>
+            <p id="healthDeficitText"></p>
+          </div>
+          <p class="care-disclaimer">이 리포트는 사주를 바탕으로 한 자기 이해와 생활 관리 참고용이에요. 몸에 이상이 있으면 꼭 의료진과 상담하세요.</p>
+        </div>
+      </div>
+
+      <div class="cta-block">
+        <a id="ctaConsult" class="cta" href="tel:010-3591-6857">📞 1:1 맞춤 상담 문의하기 (010-3591-6857)</a>
+        <p class="cta-note">사주 결과에 대해 더 궁금한 점이 있으면 편하게 문의해 주세요.</p>
+        <div class="cta-sub">
+          <a class="link-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSew6OP51D_OIH70vRm5tD1gc_mM2ezxaOA6tnJPuBcnGy15nA/viewform" target="_blank" rel="noopener">📋 1분 맞춤 신청서 작성하기</a>
+        </div>
+      </div>
+      <div class="again-wrap">
+        <button type="button" class="link-btn" id="btnAnother">
+          <svg class="glyph" aria-hidden="true"><use href="#glyph-rotate-ccw"></use></svg> 다른 분 사주 보기
+        </button>
+      </div>
+    </section>
+
+    <section id="coachSection" class="coach-section" hidden></section>
+
+    <footer class="page-foot">
+      <button type="button" class="coach-link" id="coachLink"><span aria-hidden="true">🔑</span> 코치용 상세 분석</button>
+    </footer>
+  </main>
 </div>
-<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<!-- PIN sheet -->
+<div class="backdrop" id="pinBackdrop" hidden>
+  <div class="sheet" id="pinSheet" role="dialog" aria-modal="true" aria-labelledby="pinTitle">
+    <h2 id="pinTitle">코치용 상세 분석</h2>
+    <p class="sheet-desc">코치 PIN 4자리를 입력해 주세요.</p>
+    <label for="pinInput" class="sr-only">코치 PIN</label>
+    <input id="pinInput" class="pin-input" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" placeholder="••••" aria-describedby="pinErr">
+    <p id="pinErr" class="pin-err" role="alert" hidden>PIN이 맞지 않아요. 다시 확인해 주세요.</p>
+    <div class="sheet-actions">
+      <button type="button" id="pinCancel" class="btn-soft">취소</button>
+      <button type="button" id="pinOk" class="btn-key">확인</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
-(function () {
-  'use strict';
+'use strict';
+/* ===== SAJU ENGINE START ===== */
 
-  /* ================= data tables (generated, 1929-2031) ================= */
-  var DATA = {"lunar":{"1929":["0210",0,"232232232333"],"1930":["0130",6,"2332232232332"],"1931":["0217",0,"333223223232"],"1932":["0206",0,"333232322323"],"1933":["0126",5,"2332332323223"],"1934":["0214",0,"232332332323"],"1935":["0204",0,"223232332332"],"1936":["0124",3,"3223232323332"],"1937":["0211",0,"322322323332"],"1938":["0131",7,"3322322323323"],"1939":["0219",0,"332232232323"],"1940":["0208",0,"332323223232"],"1941":["0127",6,"3323323223232"],"1942":["0215",0,"323323323223"],"1943":["0205",0,"232323323323"],"1944":["0126",4,"2232323233233"],"1945":["0213",0,"223223233323"],"1946":["0202",0,"322322323323"],"1947":["0122",2,"3322322323233"],"1948":["0210",0,"323232232323"],"1949":["0129",7,"3323232232323"],"1950":["0217",0,"323323223232"],"1951":["0206",0,"323323232323"],"1952":["0127",5,"2323233232323"],"1953":["0214",0,"232233233233"],"1954":["0204",0,"223223233233"],"1955":["0124",3,"3223223232333"],"1956":["0212",0,"232322323233"],"1957":["0131",8,"3232322323233"],"1958":["0219",0,"233232232323"],"1959":["0208",0,"233232323232"],"1960":["0128",6,"3232332323232"],"1961":["0215",0,"323232332323"],"1962":["0205",0,"232232332332"],"1963":["0125",4,"3232232323332"],"1964":["0213",0,"323223232333"],"1965":["0202",0,"232322322333"],"1966":["0122",3,"2332322322332"],"1967":["0209",0,"332332232323"],"1968":["0130",7,"2332323232323"],"1969":["0217",0,"232323323232"],"1970":["0206",0,"322332323323"],"1971":["0127",5,"2322323233323"],"1972":["0215",0,"232232323332"],"1973":["0203",0,"323223223332"],"1974":["0123",4,"3323223223323"],"1975":["0211",0,"332322322323"],"1976":["0131",8,"3323232323223"],"1977":["0218",0,"323323232322"],"1978":["0207",0,"332323323232"],"1979":["0128",6,"3223233233232"],"1980":["0216",0,"322323233233"],"1981":["0205",0,"232232233233"],"1982":["0125",4,"3232232233233"],"1983":["0213",0,"323223223233"],"1984":["0202",10,"3233223223233"],"1985":["0220",0,"233232322323"],"1986":["0209",0,"233233232322"],"1987":["0129",6,"3233232332323"],"1988":["0218",0,"223232332332"],"1989":["0206",0,"322323233233"],"1990":["0127",5,"2322322332333"],"1991":["0215",0,"232232232333"],"1992":["0204",0,"233223223233"],"1993":["0123",3,"2332323223232"],"1994":["0210",0,"333232322323"],"1995":["0131",8,"2332332323223"],"1996":["0219",0,"232332323323"],"1997":["0208",0,"223232332332"],"1998":["0128",5,"3223223323332"],"1999":["0216",0,"322322323332"],"2000":["0205",0,"332232232332"],"2001":["0124",4,"3332232232323"],"2002":["0212",0,"332323223232"],"2003":["0201",0,"332332322323"],"2004":["0122",2,"2323323232323"],"2005":["0209",0,"232323323322"],"2006":["0129",7,"3232323233233"],"2007":["0218",0,"223223233323"],"2008":["0207",0,"322322323323"],"2009":["0126",5,"3322322323233"],"2010":["0214",0,"323232232323"],"2011":["0203",0,"323323223232"],"2012":["0123",3,"3233323223232"],"2013":["0210",0,"323323232323"],"2014":["0131",9,"2323232332323"],"2015":["0219",0,"232232333232"],"2016":["0208",0,"323223233233"],"2017":["0128",5,"2323223232333"],"2018":["0216",0,"232322323233"],"2019":["0205",0,"323232232323"],"2020":["0125",4,"3233232232323"],"2021":["0212",0,"233232323232"],"2022":["0201",0,"323233232323"],"2023":["0122",2,"2323232332323"],"2024":["0210",0,"232232332332"],"2025":["0129",6,"3232232323332"],"2026":["0217",0,"323223232333"],"2027":["0207",0,"232322322333"],"2028":["0127",5,"2332322322332"],"2029":["0213",0,"332332232233"],"2030":["0203",0,"232332323232"],"2031":["0123",3,"3232323323232"]},"terms":{"1929":["01060422","02041608","03061031","04051551","05060940","06061410","07080031","08081008","09081239","10090347","11080627","12072256"],"1930":["01061002","02042151","03061616","04052137","05061526","06061958","07080619","08081556","09081828","10090937","11081220","12080450"],"1931":["01061555","02050340","03062202","04060320","05062109","06070141","07081205","08082144","09090017","10091526","11081809","12081040"],"1932":["01062145","02050929","03060349","04050906","05060255","06060727","07071752","08080331","09080602","10082109","11072349","12071618"],"1933":["01060323","02041509","03060931","04051450","05060841","06061317","07072344","08080925","09081157","10090303","11080542","12072211"],"1934":["01060916","02042103","03061526","04052043","05061430","06061901","07080524","08081503","09081736","10090844","11081126","12080356"],"1935":["01061502","02050248","03062110","04060226","05062012","06070041","07081105","08082047","09082324","10091435","11081717","12080944"],"1936":["01062046","02050829","03060249","04050806","05060156","06060630","07071658","08080243","09080520","10082032","11072314","12071542"],"1937":["01060243","02041425","03060844","04051401","05060750","06061222","07072245","08080825","09081059","10090210","11080455","12072126"],"1938":["01060831","02042014","03061433","04051948","05061335","06061806","07080431","08081412","09081648","10090801","11081048","12080321"],"1939":["01061427","02050210","03062026","04060137","05061921","06062351","07081018","08082003","09082242","10091356","11081643","12080917"],"1940":["01062023","02050807","03060223","04050734","05060116","06060544","07071608","08080151","09080429","10081942","11072226","12071457"],"1941":["01060203","02041349","03060810","04051324","05060709","06061139","07072203","08080745","09081023","10090138","11080424","12072055"],"1942":["01060802","02041948","03061409","04051923","05061306","06061732","07080351","08081330","09081606","10090721","11081011","12080246"],"1943":["01061354","02050140","03061958","04060111","05061853","06062318","07080938","08081918","09082155","10091310","11081558","12080832"],"1944":["01061939","02050722","03060140","04050653","05060039","06060510","07071536","08080118","09080355","10081908","11072154","12071427"],"1945":["01060134","02041319","03060737","04051251","05060636","06061105","07072126","08080705","09080938","10090049","11080334","12072007"],"1946":["01060716","02041903","03061324","04051838","05061221","06061648","07080310","08081251","09081527","10090640","11080927","12080200"],"1947":["01061306","02050050","03061907","04060020","05061802","06062231","07080855","08081840","09082121","10091237","11081524","12080756"],"1948":["01061900","02050642","03060057","04050609","05052352","06060420","07071443","08080026","09080304","10081820","11072106","12071337"],"1949":["01060041","02041222","03060639","04051151","05060536","06061006","07072031","08080614","09080854","10090011","11080259","12071933"],"1950":["01060638","02041820","03061235","04051744","05061124","06061551","07080213","08081155","09081433","10090551","11080843","12080121"],"1951":["01061230","02050013","03061826","04052332","05061709","06062132","07080753","08081737","09082018","10091136","11081426","12080702"],"1952":["01061809","02050552","03060007","04050515","05052254","06060320","07071344","08072330","09080213","10081732","11072021","12071255"],"1953":["01060002","02041145","03060602","04051112","05060452","06060916","07071934","08080514","09080752","10082310","11080200","12071836"],"1954":["01060545","02041730","03061148","04051659","05061038","06061500","07080119","08081059","09081337","10090457","11080750","12080028"],"1955":["01061135","02042317","03061730","04052238","05061617","06062043","07080705","08081650","09081931","10091052","11081345","12080622"],"1956":["01061730","02050511","03052324","04050431","05052209","06060235","07071257","08072240","09080118","10081635","11071925","12071202"],"1957":["01052310","02041054","03060510","04051018","05060358","06060824","07071848","08080432","09080712","10082229","11080120","12071755"],"1958":["01060504","02041649","03061104","04051612","05060949","06061412","07080033","08081017","09081258","10090419","11080711","12072349"],"1959":["01061058","02042242","03061656","04052203","05061538","06062000","07080619","08081604","09081847","10091009","11081302","12080537"],"1960":["01061642","02050423","03052236","04050343","05052122","06060148","07071212","08072159","09080045","10081608","11071902","12071137"],"1961":["01052242","02041022","03060434","04050942","05060321","06060746","07071806","08080348","09080629","10082150","11080046","12071725"],"1962":["01060434","02041617","03061029","04051534","05060909","06061331","07072351","08080933","09081215","10090337","11080634","12072316"],"1963":["01061026","02042207","03061617","04052118","05061451","06061914","07080537","08081525","09081811","10090936","11081232","12080512"],"1964":["01061622","02050404","03052215","04050318","05052051","06060111","07071132","08072116","09072359","10081521","11071815","12071053"],"1965":["01052201","02040946","03060400","04050906","05060241","06060702","07071721","08080304","09080547","10082111","11080006","12071645"],"1966":["01060354","02041537","03060951","04051456","05060830","06061249","07072306","08080848","09081132","10090256","11080555","12072237"],"1967":["01060948","02042130","03061541","04052044","05061417","06061836","07080453","08081434","09081717","10090841","11081137","12080417"],"1968":["01061526","02050307","03052117","04050220","05051955","06060019","07071041","08072027","09072311","10081434","11071729","12071008"],"1969":["01052116","02040858","03060310","04050814","05060149","06060611","07071631","08080214","09080455","10082016","11072311","12071551"],"1970":["01060301","02041445","03060858","04051401","05060733","06061152","07072210","08080754","09081037","10090201","11080457","12072137"],"1971":["01060845","02042025","03061434","04051936","05061308","06061728","07080351","08081340","09081630","10090758","11081056","12080335"],"1972":["01061441","02050220","03052028","04050128","05051901","06052321","07070942","08071928","09072215","10081341","11071639","12070918"],"1973":["01052025","02040804","03060212","04050713","05060046","06060506","07071527","08080112","09080359","10081927","11072227","12071510"],"1974":["01060219","02041400","03060807","04051305","05060633","06061051","07072111","08080657","09080945","10090114","11080417","12072104"],"1975":["01060817","02041959","03061405","04051901","05061227","06061642","07080259","08081244","09081533","10090702","11081002","12080246"],"1976":["01061357","02050139","03051948","04050046","05051814","06052231","07070850","08071838","09072128","10081258","11071558","12070840"],"1977":["01051951","02040733","03060144","04050645","05060016","06060432","07071447","08080030","09080315","10081843","11072145","12071430"],"1978":["01060143","02041326","03060738","04051239","05060608","06061023","07072036","08080617","09080902","10090030","11080334","12072020"],"1979":["01060731","02041912","03061319","04051817","05061147","06061605","07080224","08081210","09081459","10090630","11080932","12080217"],"1980":["01061328","02050109","03051916","04050014","05051744","06052203","07070823","08071808","09072053","10081219","11071518","12070801"],"1981":["01051912","02040655","03060105","04050605","05052334","06060352","07071411","08072357","09080243","10081809","11072108","12071351"],"1982":["01060102","02041245","03060654","04051152","05060519","06060935","07071954","08080541","09080831","10090002","11080304","12071948"],"1983":["01060658","02041839","03061247","04051744","05061110","06061525","07080143","08081129","09081420","10090551","11080852","12080133"],"1984":["01061240","02050018","03051824","04042322","05051650","06052108","07070729","08071717","09072009","10081142","11071445","12070728"],"1985":["01051835","02040611","03060016","04050513","05052242","06060259","07071318","08072304","09080153","10081724","11072029","12071316"],"1986":["01060028","02041207","03060612","04051106","05060430","06060844","07071900","08080445","09080734","10082306","11080212","12071900"],"1987":["01060613","02041751","03061153","04051644","05061005","06061418","07080038","08081029","09081324","10090459","11080805","12080052"],"1988":["01061203","02042342","03051746","04042239","05051601","06052014","07070632","08071620","09071911","10081044","11071348","12070634"],"1989":["01051745","02040527","03052334","04050429","05052153","06060205","07071219","08072203","09080053","10081627","11071933","12071220"],"1990":["01052333","02041114","03060519","04051012","05060335","06060746","07071800","08080345","09080637","10082213","11080123","12071814"],"1991":["01060528","02041708","03061112","04051604","05060926","06061338","07072352","08080937","09081227","10090401","11080707","12072356"],"1992":["01061108","02042248","03051652","04042145","05051508","06051922","07070540","08071527","09071818","10080951","11071257","12070544"],"1993":["01051656","02040437","03052242","04050337","05052101","06060115","07071132","08072117","09080007","10081540","11071845","12071133"],"1994":["01052248","02041030","03060437","04050931","05060254","06060704","07071719","08080304","09080555","10082129","11080035","12071722"],"1995":["01060434","02041612","03061016","04051508","05060830","06061242","07072301","08080851","09081148","10090327","11080635","12072322"],"1996":["01061031","02042207","03051609","04042102","05051426","06051840","07070500","08071448","09071742","10080918","11071226","12070514"],"1997":["01051624","02040401","03052204","04050256","05052019","06060032","07071049","08072036","09072328","10081505","11071814","12071104"],"1998":["01052218","02040956","03060357","04050844","05060203","06060613","07071630","08080219","09080515","10082055","11080008","12071701"],"1999":["01060417","02041557","03060957","04051444","05060801","06061209","07072224","08080814","09081109","10090248","11080557","12072247"],"2000":["01061000","02042140","03051542","04042031","05051350","06051758","07070413","08071402","09071659","10080838","11071148","12070437"],"2001":["01051549","02040328","03052132","04050224","05051944","06052353","07071006","08071952","09072246","10081425","11071736","12071028"],"2002":["01052143","02040924","03060327","04050818","05060137","06060544","07071556","08080139","09080431","10082009","11072321","12071614"],"2003":["01060327","02041505","03060904","04051352","05060710","06061119","07072135","08080724","09081020","10090200","11080513","12072205"],"2004":["01060918","02042056","03051455","04041943","05051302","06051713","07070331","08071319","09071612","10080749","11071058","12070348"],"2005":["01051502","02040243","03052045","04050134","05051852","06052301","07070916","08071903","09072156","10081333","11071642","12070932"],"2006":["01052046","02040827","03060228","04050715","05060030","06060436","07071451","08080040","09080339","10081921","11072234","12071526"],"2007":["01060240","02041418","03060817","04051304","05060620","06061027","07072041","08080631","09080929","10090111","11080424","12072114"],"2008":["01060824","02042000","03051358","04041845","05051203","06051611","07070226","08071216","09071514","10080656","11071010","12070302"],"2009":["01051414","02040149","03051947","04050033","05051750","06052159","07070813","08071801","09072057","10081240","11071556","12070852"],"2010":["01052008","02040747","03060146","04050630","05052344","06060349","07071402","08072349","09080244","10081826","11072142","12071438"],"2011":["01060154","02041332","03060729","04051211","05060523","06060927","07071942","08080533","09080834","10090019","11080334","12072029"],"2012":["01060743","02041922","03051321","04041805","05051119","06051525","07070140","08071130","09071429","10080611","11070925","12070218"],"2013":["01051333","02040113","03051914","04050002","05051718","06052123","07070734","08071720","09072016","10081158","11071513","12070808"],"2014":["01051924","02040703","03060102","04050546","05052259","06060303","07071314","08072302","09080201","10081747","11072106","12071404"],"2015":["01060120","02041258","03060655","04051139","05060452","06060858","07071912","08080501","09080759","10082342","11080258","12071953"],"2016":["01060708","02041846","03051243","04041727","05051041","06051448","07070103","08071053","09071351","10080533","11070847","12070141"],"2017":["01051255","02040034","03051832","04042317","05051631","06052036","07070650","08071640","09071938","10081122","11071437","12070732"],"2018":["01051848","02040628","03060028","04050512","05052225","06060229","07071241","08072230","09080129","10081714","11072031","12071325"],"2019":["01060038","02041214","03060609","04051051","05060402","06060806","07071820","08080413","09080716","10082305","11080224","12071918"],"2020":["01060630","02041803","03051156","04041638","05050951","06051358","07070014","08071006","09071308","10080455","11070813","12070109"],"2021":["01051223","02032358","03051753","04042235","05051547","06051952","07070605","08071553","09071852","10081039","11071358","12070657"],"2022":["01051814","02040550","03052343","04050420","05052125","06060125","07071138","08072129","09080032","10081622","11071945","12071246"],"2023":["01060004","02041142","03060536","04051013","05060318","06060718","07071730","08080322","09080626","10082215","11080135","12071832"],"2024":["01060549","02041727","03051122","04041602","05050910","06051309","07062320","08070909","09071211","10080359","11070720","12070017"],"2025":["01051132","02032310","03051707","04042148","05051457","06051856","07070504","08071451","09071751","10080941","11071304","12070604"],"2026":["01051723","02040502","03052259","04050340","05052048","06060048","07071056","08072042","09072341","10081529","11071852","12071152"],"2027":["01052309","02041046","03060439","04050917","05060225","06060625","07071637","08080226","09080528","10082117","11080038","12071737"],"2028":["01060454","02041631","03051024","04041503","05050812","06051216","07062230","08070821","09071122","10080308","11070627","12062324"],"2029":["01051041","02032220","03051617","04042058","05051407","06051809","07070422","08071411","09071711","10080858","11071216","12070513"],"2030":["01051630","02040408","03052203","04050241","05051946","06052344","07070955","08071947","09072252","10081445","11071808","12071107"],"2031":["01052223","02040958","03060351","04050828","05060135","06060535","07071548","08080142","09080450","10082042","11080005","12071702"]},"meta":{"range":[1930,2030],"lunar_source":"korean_lunar_calendar","term_source":"lunar_python 1.5.0 (Beijing time) + 1h = KST","lunar_checked":2548,"lunar_mismatch":0,"lunar_vs_chinese_sample_diff":21}};
+const LUNAR_BASE_YEAR = 1900;
+const LUNAR_DATA = [
+[1,31,8,"29302929302930302930302930"],
+[2,19,0,"293029293029302930303029"],
+[2,8,0,"302930292930293029303030"],
+[1,29,5,"29302930292930292930302930"],
+[2,16,0,"303029302929302929303029"],
+[2,4,0,"303029303029293029302930"],
+[1,25,4,"29303029302930293029302930"],
+[2,13,0,"293029302930302930293029"],
+[2,2,0,"302929303029302930302930"],
+[1,22,2,"29302929302930293030302930"],
+[2,10,0,"293029293029302930303029"],
+[1,30,6,"30293029293029293030293030"],
+[2,18,0,"302930292930292930302930"],
+[2,6,0,"303029302929302929302930"],
+[1,26,5,"30302930302929302930292930"],
+[2,14,0,"302930302930293029302930"],
+[2,4,0,"293029302930302930293029"],
+[1,23,2,"30292930293030293030293029"],
+[2,11,0,"302929302930293030302930"],
+[2,1,7,"29302929302930293030293030"],
+[2,20,0,"293029293029293030293030"],
+[2,8,0,"302930292930292930293030"],
+[1,28,5,"30293030292930292930293030"],
+[2,16,0,"293030293029302930292930"],
+[2,5,0,"302930293030293029302929"],
+[1,24,4,"30293030293029303029302930"],
+[2,13,0,"292930293029303029303029"],
+[2,2,0,"302929302930293030293030"],
+[1,23,2,"29302929302929303029303030"],
+[2,10,0,"293029293029293029303030"],
+[1,30,6,"29303029293029293029303029"],
+[2,17,0,"303030292930292930293029"],
+[2,6,0,"303030293029302929302930"],
+[1,26,5,"29303029303029302930292930"],
+[2,14,0,"293029303029303029302930"],
+[2,4,0,"292930293029303029303029"],
+[1,24,3,"30292930293029302930303029"],
+[2,11,0,"302929302929302930303029"],
+[1,31,7,"30302929302929302930302930"],
+[2,19,0,"303029293029293029302930"],
+[2,8,0,"303029302930292930293029"],
+[1,27,6,"30302930302930292930293029"],
+[2,15,0,"302930302930302930292930"],
+[2,5,0,"293029302930302930302930"],
+[1,26,4,"29293029302930293030293030"],
+[2,13,0,"292930292930293030302930"],
+[2,2,0,"302929302929302930302930"],
+[1,22,2,"30302929302929302930293030"],
+[2,10,0,"302930293029293029302930"],
+[1,29,7,"30302930293029293029302930"],
+[2,17,0,"302930302930292930293029"],
+[2,6,0,"302930302930293029302930"],
+[1,27,5,"29302930293030293029302930"],
+[2,14,0,"293029293030293030293030"],
+[2,4,0,"292930292930293030293030"],
+[1,24,3,"30292930292930293029303030"],
+[2,12,0,"293029302929302930293030"],
+[1,31,8,"30293029302929302930293030"],
+[2,19,0,"293030293029293029302930"],
+[2,8,0,"293030293029302930293029"],
+[1,28,6,"30293029303029302930293029"],
+[2,15,0,"302930293029303029302930"],
+[2,5,0,"293029293029303029303029"],
+[1,25,4,"30293029293029302930303029"],
+[2,13,0,"302930292930293029303030"],
+[2,2,0,"293029302929302929303030"],
+[1,22,3,"29303029302929302929303029"],
+[2,9,0,"303029303029293029302930"],
+[1,30,7,"29303029302930293029302930"],
+[2,17,0,"293029302930302930293029"],
+[2,6,0,"302929303029302930302930"],
+[1,27,5,"29302929302930293030302930"],
+[2,15,0,"293029293029302930303029"],
+[2,3,0,"302930292930292930303029"],
+[1,23,4,"30302930292930292930302930"],
+[2,11,0,"303029302929302929302930"],
+[1,31,8,"30302930293029302930292930"],
+[2,18,0,"302930302930293029302929"],
+[2,7,0,"303029302930302930293029"],
+[1,28,6,"30292930293030293030293029"],
+[2,16,0,"302929302930293030293030"],
+[2,5,0,"293029293029293030293030"],
+[1,25,4,"30293029293029293030293030"],
+[2,13,0,"302930292930292930293030"],
+[2,2,10,"30293030292930292930293030"],
+[2,20,0,"293030293029302929302930"],
+[2,9,0,"293030293030293029302929"],
+[1,29,6,"30293030293029303029302930"],
+[2,18,0,"292930293029303029303029"],
+[2,6,0,"302929302930293030293030"],
+[1,27,5,"29302929302929303029303030"],
+[2,15,0,"293029293029293029303030"],
+[2,4,0,"293030292930292930293030"],
+[1,23,3,"29303029302930292930293029"],
+[2,10,0,"303030293029302929302930"],
+[1,31,8,"29303029303029302930292930"],
+[2,19,0,"293029303029302930302930"],
+[2,8,0,"292930293029303029303029"],
+[1,28,5,"30292930292930302930303029"],
+[2,16,0,"302929302929302930303029"],
+[2,5,0,"303029293029293029303029"],
+[1,24,4,"30303029293029293029302930"],
+[2,12,0,"303029302930292930293029"],
+[2,1,0,"303029303029302929302930"],
+[1,22,2,"29302930302930293029302930"],
+[2,9,0,"293029302930302930302929"],
+[1,29,7,"30293029302930293030293030"],
+[2,18,0,"292930292930293030302930"],
+[2,7,0,"302929302929302930302930"],
+[1,26,5,"30302929302929302930293030"],
+[2,14,0,"302930293029293029302930"],
+[2,3,0,"302930302930292930293029"],
+[1,23,3,"30293030302930292930293029"],
+[2,10,0,"302930302930293029302930"],
+[1,31,9,"29302930293029303029302930"],
+[2,19,0,"293029293029303030293029"],
+[2,8,0,"302930292930293030293030"],
+[1,28,5,"29302930292930293029303030"],
+[2,16,0,"293029302929302930293030"],
+[2,5,0,"302930293029293029302930"],
+[1,25,4,"30293030293029293029302930"],
+[2,12,0,"293030293029302930293029"],
+[2,1,0,"302930293030293029302930"],
+[1,22,2,"29302930293029303029302930"],
+[2,10,0,"293029293029303029303029"],
+[1,29,6,"30293029293029302930303029"],
+[2,17,0,"302930292930293029303030"],
+[2,7,0,"293029302929302929303030"],
+[1,27,5,"29303029302929302929303029"],
+[2,13,0,"303029303029293029293030"],
+[2,3,0,"293029303029302930293029"]
+];
 
-  /* ================= constants ================= */
-  var CHEONGAN = ['甲', '乙', '丙', '丁', '戊', '己', '庚', '辛', '壬', '癸'];
-  var CHEONGAN_KO = ['갑', '을', '병', '정', '무', '기', '경', '신', '임', '계'];
-  var JIJI = ['子', '丑', '寅', '卯', '辰', '巳', '午', '未', '申', '酉', '戌', '亥'];
-  var JIJI_KO = ['자', '축', '인', '묘', '진', '사', '오', '미', '신', '유', '술', '해'];
-  var JIJI_EL = [4, 2, 0, 0, 2, 1, 1, 2, 3, 3, 2, 4];              // 子수 丑토 寅목 卯목 辰토 巳화 午화 未토 申금 酉금 戌토 亥수
-  var JIJI_MAIN_STEM = [9, 5, 0, 1, 4, 2, 3, 5, 6, 7, 4, 8];        // 지장간 본기: 子癸 丑己 寅甲 卯乙 辰戊 巳丙 午丁 未己 申庚 酉辛 戌戊 亥壬
-  var TERM_NAMES = ['소한', '입춘', '경칩', '청명', '입하', '망종', '소서', '입추', '백로', '한로', '입동', '대설'];
-  var TERM_BRANCH = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 0];          // 소한→丑 ... 대설→子
-  var HOURS = [
-    { n: '자시', r: '23:30~01:29' }, { n: '축시', r: '01:30~03:29' }, { n: '인시', r: '03:30~05:29' },
-    { n: '묘시', r: '05:30~07:29' }, { n: '진시', r: '07:30~09:29' }, { n: '사시', r: '09:30~11:29' },
-    { n: '오시', r: '11:30~13:29' }, { n: '미시', r: '13:30~15:29' }, { n: '신시', r: '15:30~17:29' },
-    { n: '유시', r: '17:30~19:29' }, { n: '술시', r: '19:30~21:29' }, { n: '해시', r: '21:30~23:29' }
+/* ---------- 기본 상수 ---------- */
+const STEM_HANJA = ['甲','乙','丙','丁','戊','己','庚','辛','壬','癸'];
+const STEM_KOR = ['갑목','을목','병화','정화','무토','기토','경금','신금','임수','계수'];
+const BRANCH_HANJA = ['子','丑','寅','卯','辰','巳','午','未','申','酉','戌','亥'];
+const BRANCH_KOR = ['자','축','인','묘','진','사','오','미','신','유','술','해'];
+const BRANCH_EL = [4, 2, 0, 0, 2, 1, 1, 2, 3, 3, 2, 4]; // 子수 丑토 寅목 卯목 辰토 巳화 午화 未토 申금 酉금 戌토 亥수
+const BRANCH_MAIN_STEM = [9, 5, 0, 1, 4, 2, 3, 5, 6, 7, 4, 8]; // 본기 천간 index (癸,己,甲,乙,戊,丙,丁,己,庚,辛,戊,壬)
+const BRANCH_HIDDEN = [[9], [5, 9, 7], [0, 2, 4], [1], [4, 1, 9], [2, 4, 6], [3, 5], [5, 3, 1], [6, 8, 4], [7], [4, 7, 3], [8, 0]]; // 지장간 (본기→여기)
+const ZODIAC = ['쥐', '소', '호랑이', '토끼', '용', '뱀', '말', '양', '원숭이', '닭', '개', '돼지'];
+const EL_KOR = ['목', '화', '토', '금', '수'];
+const EL_HANJA = ['木', '火', '土', '金', '水'];
+const EL_CLS = ['mok', 'hwa', 'to', 'geum', 'su'];
+const EL_I = ['이', '가', '가', '이', '가'];
+const EL_EUN = ['은', '는', '는', '은', '는'];
+const EL_EUL = ['을', '를', '를', '을', '를'];
+const HOUR_JI = ['자시', '축시', '인시', '묘시', '진시', '사시', '오시', '미시', '신시', '유시', '술시', '해시'];
+const HOUR_RANGE = ['23:00~00:59', '01:00~02:59', '03:00~04:59', '05:00~06:59', '07:00~08:59', '09:00~10:59', '11:00~12:59', '13:00~14:59', '15:00~16:59', '17:00~18:59', '19:00~20:59', '21:00~22:59'];
+const SS_NAMES = ['비견', '겁재', '식신', '상관', '편재', '정재', '편관', '정관', '편인', '정인'];
+const SS_GROUP_NAMES = ['비겁', '식상', '재성', '관성', '인성'];
+const SS_GROUP_HANJA = ['比劫', '食傷', '財星', '官星', '印星'];
+
+/* ---------- 일간(천간 10) ---------- */
+const STEMS = [
+  { ch: '甲', name: '갑목', hanja: '甲木', nick: '큰 나무', el: 0,
+    tagline: '곧게 뻗어 자라는 큰 나무 같은 사람',
+    persona: '목표가 서면 위로 곧게 뻗어 나가는 사람이에요. 책임감과 추진력이 강하고, 사람들 앞에서 자연스럽게 이끄는 역할을 맡아요. 다만 자기 길을 고집하는 면이 있어, 융통성을 한 스푼 더하면 더 좋아요.',
+    core: '목표가 서면 곧게 뻗어 나가는 추진력이 있어요. 책임감이 강하고 앞에서 이끄는 역할을 자연스럽게 맡아요.',
+    keys: ['추진력', '리더십', '정직'],
+    biz: '큰 그림과 비전을 먼저 그려 주면 눈이 반짝여요. “무엇이 되고 싶은가”에 연결해서 이야기하면 마음이 잘 움직여요.',
+    avoid: '세부 절차부터 길게 설명하면 지루해해요.' },
+  { ch: '乙', name: '을목', hanja: '乙木', nick: '덩굴', el: 0,
+    tagline: '부드럽게 감기며 이겨내는 덩굴 같은 사람',
+    persona: '겉모습은 온순하지만 어디서든 자기 자리를 찾아가는 끈기가 있어요. 사람들과의 관계를 잘 챙기고, 분위기를 부드럽게 만들어 줘요. 속마음을 잘 드러내지 않아 마음이 앞서면 서운해질 수 있어요.',
+    core: '부드럽지만 어디서든 자기 자리를 찾는 끈기가 있어요. 관계를 잘 챙기고 분위기를 유연하게 만들어 줘요.',
+    keys: ['유연함', '공감', '끈기'],
+    biz: '친근한 관계가 쌓이면 마음이 열려요. 결정은 천천히 하니 작은 약속을 꾸준히 지키는 접근이 잘 통해요.',
+    avoid: '갑자기 결론을 재촉하면 부담스러워해요.' },
+  { ch: '丙', name: '병화', hanja: '丙火', nick: '태양', el: 1,
+    tagline: '세상을 환하게 비추는 태양 같은 사람',
+    persona: '밝고 활발한 에너지로 주변 분위기를 끌어올려요. 표현력이 풍부하고 사교적이라 사람들 사이에서 자연스럽게 중심이 돼요. 급하게 움직이는 면이 있어 마무리를 꼼꼼히 챙기면 더 좋아요.',
+    core: '밝고 활발한 에너지로 주변을 환하게 만들어요. 표현력이 풍부하고 사람들 사이의 중심에 자연스럽게 서요.',
+    keys: ['열정', '낙천성', '표현력'],
+    biz: '밝은 톤과 빠른 템포가 잘 맞아요. “함께”라는 말과 모임·체험 제안에 에너지가 올라가요.',
+    avoid: '어둡고 무거운 톤으로 길게 설명하면 지쳐요.' },
+  { ch: '丁', name: '정화', hanja: '丁火', nick: '촛불', el: 1,
+    tagline: '어둠을 은은하게 비추는 촛불 같은 사람',
+    persona: '겉은 차분하고 부드럽지만 안에는 누구보다 뜨거운 열정이 있어요. 섬세하고 눈치가 빨라 상대의 감정을 잘 읽고, 한 번 마음을 정하면 끝까지 챙겨요. 생각이 많아 혼자 지치기 쉬워요.',
+    core: '겉은 차분하지만 안에는 뜨거운 열정이 있어요. 섬세하고 눈치가 빨라 상대 마음을 잘 읽고, 한 번 정하면 끝까지 챙겨요.',
+    keys: ['섬세함', '배려', '내면의 열정'],
+    biz: '진심과 감성이 먼저 전해질 때 마음이 열려요. 재촉하지 말고 신뢰를 천천히 쌓아 주세요.',
+    avoid: '숫자와 실적만 밀어붙이면 마음의 문을 닫아요.' },
+  { ch: '戊', name: '무토', hanja: '戊土', nick: '큰 산', el: 2,
+    tagline: '묵묵히 자리를 지키는 큰 산 같은 사람',
+    persona: '듬직하고 포용력이 있어 곁에 있으면 안심이 되는 사람이에요. 말보다 행동으로 신뢰를 보여주고, 한 번 시작한 일은 끝까지 해내요. 변화가 느리고 고집이 있어 새 제안에는 시간이 조금 필요해요.',
+    core: '듬직하고 포용력이 있어 곁에 있으면 안심이 돼요. 말보다 행동으로 신뢰를 보여줘요.',
+    keys: ['안정', '포용력', '신뢰'],
+    biz: '믿음이 가야 움직여요. 변덕 없이 한 가지 제안을 꾸준히, 오랜 실적과 안정적인 근거로 설득하세요.',
+    avoid: '새로운 것만 자주 바꿔가며 제안하면 신뢰를 잃어요.' },
+  { ch: '己', name: '기토', hanja: '己土', nick: '논밭', el: 2,
+    tagline: '알차게 가꾸는 논밭 같은 사람',
+    persona: '꼼꼼하고 현실감이 있어 주변을 알차게 챙기는 사람이에요. 속이 깊고 다정하지만 생각이 많아 걱정이 앞서기도 해요. 작은 혜택도 구체적으로 챙겨 주면 마음이 움직여요.',
+    core: '꼼꼼하고 현실감이 있어 주변을 알차게 챙겨요. 속이 깊고 다정하지만 생각이 많아요.',
+    keys: ['꼼꼼함', '실속', '돌봄'],
+    biz: '현실적이고 꼼꼼한 설명을 좋아해요. 작은 혜택도 구체적으로 챙겨 주면 마음이 잘 움직여요.',
+    avoid: '두루뭉술한 말과 과장된 약속은 신뢰를 잃어요.' },
+  { ch: '庚', name: '경금', hanja: '庚金', nick: '큰 칼', el: 3,
+    tagline: '단단하고 결단력 있는 쇠 같은 사람',
+    persona: '단호하고 솔직한 사람이에요. 옳고 그름이 분명하고 결단이 빨라 어려운 순간에 진가를 발휘해요. 직설적인 표현이 오해를 살 수 있어 부드러운 말투를 덧입히면 좋아요.',
+    core: '단호하고 솔직하며 결단이 빨라요. 옳고 그름이 분명해 어려운 순간에 힘을 발휘해요.',
+    keys: ['결단력', '솔직함', '의리'],
+    biz: '결론과 핵심을 먼저 짧게. 빙빙 돌리지 말고 숫자·기한·조건을 명확하게 제시하세요.',
+    avoid: '길게 감정적으로 설득하면 지루해해요.' },
+  { ch: '辛', name: '신금', hanja: '辛金', nick: '보석', el: 3,
+    tagline: '빛나는 보석처럼 세련된 사람',
+    persona: '감각이 세련되고 디테일을 잘 살펴요. 자존심이 강하고 완벽을 바라는 마음이 커서, 한 번 마음에 들면 끝까지 아껴요. 예민한 만큼 스스로를 몰아세우지 않도록 쉼이 필요해요.',
+    core: '감각이 세련되고 디테일을 잘 살펴요. 자존심이 강하고 한 번 마음에 든 것은 끝까지 아껴요.',
+    keys: ['세련됨', '정밀함', '자존심'],
+    biz: '디테일과 품질에 예민해요. 깔끔하게 정리된 자료와 세심한 후속 케어가 잘 통해요.',
+    avoid: '대충대충 넘어가는 설명은 마음에 들지 않아요.' },
+  { ch: '壬', name: '임수', hanja: '壬水', nick: '큰 바다', el: 4,
+    tagline: '넓게 흐르는 큰 바다 같은 사람',
+    persona: '생각이 깊고 유연해서 어떤 상황에도 잘 적응해요. 큰 그림을 보는 눈이 있어 사람들을 이끌고, 새로운 것을 배우는 걸 좋아해요. 관심이 넓어 산만해지기 쉬우니 한 가지에 집중하면 큰 성과를 내요.',
+    core: '생각이 깊고 유연해 어떤 상황에도 잘 적응해요. 큰 그림을 보는 눈이 있어요.',
+    keys: ['지혜', '유연함', '스케일'],
+    biz: '큰 흐름과 가능성 이야기에 마음이 열려요. 자유를 주는 제안과 넓은 스케일의 비전이 잘 통해요.',
+    avoid: '쩨쩨한 조건과 세세한 통제는 피하게 해요.' },
+  { ch: '癸', name: '계수', hanja: '癸水', nick: '봄비', el: 4,
+    tagline: '조용히 스며드는 봄비 같은 사람',
+    persona: '섬세하고 직관이 뛰어나서 분위기와 사람 마음을 금방 읽어요. 조용해 보이지만 속에는 적응력과 끈기가 있어요. 생각이 많고 내성적이어서 마음을 꺼내 놓는 데 시간이 걸려요.',
+    core: '섬세하고 직관이 뛰어나 분위기와 마음을 금방 읽어요. 조용해 보이지만 속에 끈기가 있어요.',
+    keys: ['직관', '섬세함', '적응력'],
+    biz: '감성과 분위기, 진심이 잘 통해요. 조용히 곁을 지키며 섬세하게 배려하는 접근이 좋아요.',
+    avoid: '큰 목소리로 밀어붙이는 접근은 부담스러워해요.' }
+];
+
+/* ---------- 오행 5 ---------- */
+const OHAENG = [
+  { name: '목', hanja: '木', cls: 'mok', meaning: '성장·시작·기획', key: '성장',
+    trait: '성장하고 새로 시작하는 힘이 좋아요',
+    influence: '새로운 일을 시작하고 키워내는 힘이 좋아요. 배려심이 많고 더 성장하고 싶은 마음이 커요.',
+    exTitle: '목(木)이 많은 편 — 긴장은 풀고 눈을 쉬게 해 주세요',
+    exText: '스트레스가 쌓이면 어깨와 목이 뻣뻣해지고 눈이 쉽게 피로해져요. 화가 날 땐 바로 쏟아내기보다 스트레칭·산책·심호흡으로 풀어 주세요. 신맛이 많은 음식과 늦은 밤 일은 줄이는 게 좋아요.',
+    defTitle: '부족한 목(木) — 초록 채소와 기상 스트레칭',
+    defText: '피로가 오래 남거나 눈이 자주 침침할 수 있어요. 시금치·브로콜리 같은 초록 채소와 레몬·식초의 신맛을 조금 곁들이고, 아침에 일어나 전신 스트레칭으로 몸을 깨워 주세요.' },
+  { name: '화', hanja: '火', cls: 'hwa', meaning: '열정·표현·사교', key: '열정',
+    trait: '열정과 표현력이 살아 있어요',
+    influence: '에너지가 넘치고 사람들과 어울리는 걸 좋아해요. 하고 싶은 일에는 누구보다 뜨겁게 달려들어요.',
+    exTitle: '화(火)가 강한 편 — 흥분은 가라앉히고 잠을 지켜요',
+    exText: '불기운이 과하면 가슴이 두근거리거나 잠들기 어려울 수 있어요. 오후엔 카페인과 야식을 줄이고, 잠자기 전 따뜻한 물로 씻은 뒤 호흡을 천천히 가라앉혀 주세요. 매운 음식과 지나친 흥분은 잠시 쉬어 가요.',
+    defTitle: '부족한 화(火) — 햇빛과 따뜻한 기운',
+    defText: '화가 적으면 손발이 차갑고 기력이 처지기 쉬워요. 아침 햇빛을 10분쯤 쬐고 가벼운 운동을 규칙적으로 해요. 붉은·노란 빛 식재료와 따뜻한 차로 몸을 데워 주세요.' },
+  { name: '토', hanja: '土', cls: 'to', meaning: '안정·신뢰·중재', key: '안정',
+    trait: '안정감과 신뢰가 묻어나요',
+    influence: '중심을 잘 잡고 사람들을 편안하게 품어요. 꾸준함과 신뢰로 주변의 기댈 곳이 되어 줘요.',
+    exTitle: '토(土)가 많은 편 — 식사량은 가볍게, 산책은 꾸준히',
+    exText: '토가 많으면 몸이 무겁거나 배에 가스가 차기 쉬워요. 저녁은 가볍게 먹고 식후 10분 산책을 습관으로 해요. 단맛과 밀가루 음식은 줄이는 게 좋아요.',
+    defTitle: '부족한 토(土) — 규칙적인 식사와 복부 온기',
+    defText: '소화가 약하고 복부가 차가울 수 있어요. 식사를 정해진 시간에 챙기고, 호박·감자·생강 같은 노란 식재료와 따뜻한 차로 배를 데워 주세요.' },
+  { name: '금', hanja: '金', cls: 'geum', meaning: '결단·정리·원칙', key: '결단력',
+    trait: '결단과 정리가 빨라요',
+    influence: '맺고 끊는 게 분명하고 일을 깔끔하게 정리해요. 원칙을 지키고 의리를 중요하게 여겨요.',
+    exTitle: '금(金)이 강한 편 — 피부와 호흡기를 촉촉하게',
+    exText: '금이 강하면 피부가 건조하거나 코가 막히고 감기에 예민할 수 있어요. 물을 자주 마시고 실내 습도를 챙기며, 숨을 길게 내쉬는 호흡 운동이 좋아요. 매운맛과 건조한 음식은 줄여 주세요.',
+    defTitle: '부족한 금(金) — 배·도라지와 깊은 호흡',
+    defText: '감기에 잘 걸리고 피부와 대장이 예민해질 수 있어요. 배·도라지·흰색 채소를 챙겨 먹고, 환기를 자주 시키고 숨을 깊게 들이쉬고 내쉬는 습관을 들여요.' },
+  { name: '수', hanja: '水', cls: 'su', meaning: '지혜·유연·깊은 사고', key: '지혜',
+    trait: '생각이 깊고 유연해요',
+    influence: '생각이 깊고 유연해서 어떤 상황에도 잘 적응해요. 큰 그림을 보는 눈이 있어요.',
+    exTitle: '수(水)가 강한 편 — 몸을 따뜻하게, 짠맛은 줄여요',
+    exText: '수가 강하면 몸이 차거나 붓고 허리·무릎이 시릴 수 있어요. 찬 음료와 생식은 줄이고 따뜻한 음식·반신욕으로 데워 주세요. 짠맛과 늦은 밤 수분 섭취는 조절해요.',
+    defTitle: '부족한 수(水) — 물 자주, 허리는 따뜻하게',
+    defText: '갈증이 잦고 허리·관절이 뻣뻣해질 수 있어요. 물을 조금씩 자주 마시고 검은콩·해조류를 챙기며, 잠을 충분히 자고 허리를 따뜻하게 해 줘요.' }
+];
+
+/* ---------- 십성 5그룹 (비즈니스 성향) ---------- */
+const GROUPS_DATA = [
+  { name: '비겁', hanja: '比劫', type: '추진·리더형', keys: ['주도성', '승부욕', '의리'],
+    brief: '스스로 결정하고 밀고 나가는 힘이 강해요. 동료와 함께 뭉쳐 일하거나, 목표가 생기면 누구보다 먼저 움직여요.',
+    smsBiz: '스스로 판단하고 밀고 나가는 추진형이에요. 강점은 추진력·결단력·의리, 관심사는 성장·도전·수익이에요.',
+    smsApproach: '짧고 명확하게 핵심부터 말하고, 직접 해볼 수 있다는 주도권과 성과·수익 구조를 숫자로 보여주면 잘 통해요.',
+    bizDetail: '스스로 판단하고 빠르게 실행에 옮기는 추진형이에요. 목표가 보이면 에너지가 크게 올라가고, 리더 역할이나 자기 브랜드·사업을 직접 키우는 일에 강해요. 인정받고 싶은 마음이 크니, 성과를 눈에 보이게 보여주면 동기가 높아져요.',
+    strengths: '추진력 · 결단력 · 의리 · 승부욕',
+    interests: '성장 · 도전 · 수익 · 리더십',
+    steps: ['짧고 명확하게 핵심부터 요약한다', '“직접 해볼 수 있다”는 주도권을 강조한다', '빠르게 시작할 수 있는 작은 첫 행동을 제안한다', '성과와 수익 구조를 숫자로 보여준다'],
+    openings: ['{name}님, 짧게 핵심만 말씀드릴게요. {name}님은 직접 해보고 결과를 눈으로 확인할 때 가장 힘이 나는 스타일이에요.', '{name}님처럼 추진력 있는 분은 시작만 하면 속도가 붙어요. 첫 단계만 같이 잡아드릴게요.'],
+    avoid: ['지시하거나 강요하는 말투', '두루뭉술하거나 기다리게 하는 설명', '“괜찮으면 해보실래요?”처럼 물러서는 제안'],
+    direction: '부업·비즈니스',
+    directionWhy: '직접 판을 키우고 성과를 자기 것으로 만드는 구조가 잘 맞아요. 수익 구조와 성장 기회를 보여주면 반응이 빨라요. 건강관리·체험은 “가장 부담 없는 시작점”으로 짧게 제안하고 곧바로 목표·성과 이야기로 이어가세요.',
+    bridge: '체험은 1회 가볍게 제안하고, 바로 수익 구조·프로젝트 설명으로 넘어가기' },
+  { name: '식상', hanja: '食傷', type: '창의·소통형', keys: ['표현력', '창의성', '유쾌함'],
+    brief: '생각을 말과 글로 풀어내는 재주가 있어요. 아이디어가 많고 분위기를 즐겁게 만들어요.',
+    smsBiz: '표현하고 알리는 데 강한 창의·소통형이에요. 강점은 표현력·창의성·소통, 관심사는 콘텐츠·트렌드·자기표현이에요.',
+    smsApproach: '공감과 리액션으로 분위기를 열고, 눈에 보이는 사례·후기로 재미있게 제안해 주세요. 딱딱한 규정과 숫자 나열은 피해요.',
+    bizDetail: '콘텐츠·SNS·브랜딩·강의처럼 표현하고 알리는 일에 강점이 있어요. 재미있고 의미 있는 스토리에 끌리고, 즐거우면 오래 몰입해요. 얼굴이 알려지거나 사람들 반응이 보이면 에너지가 확 올라가요.',
+    strengths: '표현력 · 창의성 · 소통 · 분위기 메이커',
+    interests: '콘텐츠 · 트렌드 · 자기표현 · 강의',
+    steps: ['공감과 리액션으로 분위기를 연다', '눈에 보이는 사진·후기·스토리를 보여준다', '“같이 해보면 재밌겠다”는 가벼운 제안을 한다', 'SNS·브랜딩처럼 표현할 기회를 연결한다'],
+    openings: ['{name}님은 말로 풀어주실 때 진짜 매력이 살아나는 분 같아요. 요즘 재미있게 하고 계신 일 얘기 조금만 들려주세요.', '{name}님 같은 분은 하루 한두 줄 후기만 올려도 주변에 스며들어요. 오늘 바로 써볼 수 있는 템플릿 보내드릴게요.'],
+    avoid: ['딱딱한 규정과 규격부터 설명하기', '표와 숫자만 나열하기', '냉정하게 지적하거나 압박하기'],
+    direction: '부업·비즈니스',
+    directionWhy: '표현력과 콘텐츠 감각을 살릴 수 있는 부업·브랜딩 쪽이 잘 맞아요. 다만 체험을 “콘텐츠 소재”로 포장하면 훨씬 편하게 시작해요.',
+    bridge: '체험 후기를 그대로 콘텐츠로 만들어 보게 하기' },
+  { name: '재성', hanja: '財星', type: '실속·분석형', keys: ['현실감', '분석력', '실속'],
+    brief: '현실감이 있고 효율을 따질 줄 알아요. 계획을 세워 차근차근 결과로 만들고, 손익을 정확히 아는 게 중요해요.',
+    smsBiz: '숫자와 효율로 판단하는 실속형이에요. 강점은 분석력·현실감·관리력, 관심사는 수익·가성비·효율이에요.',
+    smsApproach: '결론·가격·기간을 먼저 말하고, 비용 대비 효과를 숫자로 투명하게 보여주세요. 과장이나 숨긴 조건은 역효과예요.',
+    bizDetail: '손익과 효과를 따져 움직이는 실속형이에요. “드는 만큼 가치가 있나”를 먼저 점검하고, 신뢰할 수 있는 숫자와 구체적인 사례가 있으면 결정이 빨라요. 맡은 일은 꼼꼼하게 관리하고 낭비를 싫어해요.',
+    strengths: '분석력 · 현실감 · 실행력 · 관리 능력',
+    interests: '수익 · 가성비 · 로드맵 · 효율',
+    steps: ['결론·가격·기간을 먼저 말한다', '숫자로 비교해 비용 대비 효과를 보여준다', '리스크·환불·조건을 투명하게 밝힌다', '작은 체험으로 확인하게 하고 계산한 뒤 시작한다'],
+    openings: ['{name}님은 결정이 빠르신 편이니 핵심부터 말씀드릴게요. 비용과 기간, 기대 효과를 숫자로 정리했어요.', '{name}님처럼 꼼꼼하신 분께는 조건을 투명하게 보여드리는 게 먼저라 생각해요. 직접 확인해 보세요.'],
+    avoid: ['과장과 감성적인 말만 강조하기', '숨겨진 조건이나 애매한 가격', '지나친 잔소리와 반복 설득'],
+    direction: '부업·비즈니스',
+    directionWhy: '수익 계산과 효율을 중시하는 성향이라 부업·비즈니스 이야기가 잘 통해요. 단, 체험은 기간·금액을 명확히 못 박은 “가성비 체험”으로 제안해야 해요.',
+    bridge: '체험 기간·금액을 먼저 명확히 하고, 효과를 확인한 뒤 수익 구조로' },
+  { name: '관성', hanja: '官星', type: '안정·신뢰형', keys: ['책임감', '신뢰', '성실'],
+    brief: '맡은 일에 책임을 다하고 약속을 잘 지켜요. 체계와 순서가 잡혀 있을 때 안정적으로 힘을 발휘해요.',
+    smsBiz: '신뢰와 절차를 중시하는 안정형이에요. 강점은 책임감·성실함·신용, 관심사는 안정·전문성·공식 인증이에요.',
+    smsApproach: '브랜드·자격 같은 믿을 근거부터 차분히 보여주고, 부담 없는 체험임을 강조하며 상의할 시간을 주세요. 압박은 피해요.',
+    bizDetail: '신뢰와 절차를 중시해요. 검증된 브랜드·자격·제도권 설명이 잘 통하고, 서두르지 않고 확신이 생기면 오래 함께해요. 약속을 지키고 책임을 다하는 모습에서 신뢰를 쌓아요.',
+    strengths: '책임감 · 성실함 · 신용 · 체계',
+    interests: '안정 · 전문성 · 공식 인증 · 오래가는 것',
+    steps: ['브랜드·실적·자격 같은 믿을 근거를 먼저 제시한다', '단계별로 차분히 설명한다', '의무와 부담이 없는 체험임을 강조한다', '가족·주변과 상의할 시간을 드린다'],
+    openings: ['{name}님은 신중하게 확인하고 움직이시는 분 같아요. 공식 자료부터 차분히 보여드릴게요.', '{name}님, 부담 갖지 않으셔도 돼요. 한 번 써보시고 판단하셔도 충분합니다.'],
+    avoid: ['성급한 결정 압박', '“지금 아니면 끝” 식의 재촉', '검증 없는 수익 자랑'],
+    direction: '건강관리·체험',
+    directionWhy: '안전하고 검증된 시작부터 확신을 쌓고, 신뢰가 생긴 뒤에 부업·비즈니스를 언급하는 게 잘 맞아요. 브랜드·자격 같은 근거를 함께 보여주세요.',
+    bridge: '체험 후 만족을 확인하고, “정식으로 해보실 생각 있으시면”으로 조심스럽게' },
+  { name: '인성', hanja: '印星', type: '관계·감성형', keys: ['공감력', '배움', '배려'],
+    brief: '사람 마음을 잘 읽고 배려해요. 배우고 익히는 걸 좋아하고, 진심이 오가는 관계 속에서 에너지가 차올라요.',
+    smsBiz: '마음을 읽고 신뢰를 쌓는 관계·감성형이에요. 강점은 공감력·학습력·배려, 관심사는 건강·자기계발·사람 관계예요.',
+    smsApproach: '먼저 충분히 들어주고 진심으로 공감해 주세요. 숫자·실적보다 사람 냄새 나는 사례와 따뜻한 말투가 통해요. 재촉은 역효과예요.',
+    bizDetail: '사람 마음을 잘 읽고 진심으로 배려해요. 상대가 나를 진심으로 대한다고 느낄 때 마음이 열리고, 설명·교육·스토리에 잘 반응해요. 신뢰가 한 번 쌓이면 오래 이어지고 주변에도 소개해 줘요.',
+    strengths: '공감력 · 신뢰 · 학습력 · 배려',
+    interests: '건강 · 자기계발 · 사람 관계 · 성장 스토리',
+    steps: ['진심 어린 관심으로 충분히 경청한다', '상대의 이야기와 연결된 사례를 보여준다', '부담 없는 자료·꿀팁을 먼저 건넨다', '천천히 함께 시작하도록 이끈다'],
+    openings: ['{name}님 이야기를 먼저 들어보고 싶어요. 요즘 가장 신경 쓰이는 게 어떤 부분인지 말씀해 주시겠어요?', '{name}님께는 숫자보다 진심이 먼저인 것 같아요. 저도 도움이 됐던 방법이라 조심스럽게 나눠드릴게요.'],
+    avoid: ['숫자와 실적만 밀어붙이기', '재촉하거나 압박하기', '이야기를 듣지 않고 바로 판매하기'],
+    direction: '건강관리·체험',
+    directionWhy: '관계와 신뢰를 바탕으로 천천히 시작하는 건강관리·체험이 잘 맞아요. 공감이 쌓인 뒤 상대가 먼저 “해보고 싶다”고 말할 때 부업·비즈니스를 꺼내는 게 좋아요.',
+    bridge: '체험 변화와 후기를 함께 나누다가, 상대가 먼저 관심을 보이면 사업 이야기로' }
+];
+
+/* ---------- 코치용: 다이어트 방향 추천 & 고객과 대화 이어가는 말 스크립트 ---------- */
+const COACH_DIET = [
+  { type: '단기 승부형 · 3일 집중으로 불 붙이기',
+    summary: '목표가 보이면 바로 달려드는 승부욕이 있어요. 길게 늘어지는 계획보다 짧은 기간에 결과가 눈에 보이는 집중형이 잘 맞아요.',
+    meal: '평소 식사 80%는 제대로 챙기고, 거르기 쉬운 한 끼는 쉐이크·영양으로 채우는 80/20 루틴. 단백질을 든든히 챙기고 야식·간식부터 끊어요.',
+    workout: '기록과 경쟁이 있는 그룹 점핑이 잘 맞아요. 혼자 하는 운동은 금방 지루해하니 오전 9:30 그룹운동이나 친구 동반 등록으로 이끌어요.',
+    routine: '체중계·인바디·사진처럼 눈에 보이는 기록을 주 1회 남기고, 3일 체험 직후 변화를 바로 확인시켜 주세요.',
+    caution: '급하게 굶거나 첫 주부터 강도를 올리면 금방 지치거나 다칠 수 있어요. 첫 주는 식단 80% + 점핑 주 3~4회로 시작해요.',
+    program: '점핑운동 3일 체험으로 불 붙이기 → 결과 확인 후 10일 집중 패키지 → 한 달 그룹운동 + 아침 쉐이크.' },
+  { type: '맛있게 오래 · 기록하고 나누는 습관형',
+    summary: '재미없고 똑같은 식단은 금방 질려해요. 맛과 분위기를 즐기면서 사진·후기로 남기고 나눌 수 있는 관리가 잘 맞아요.',
+    meal: '배달·야식은 줄이되 맛은 살리기 — 저당 소스, 제철 채소, 과일을 곁들이고 쉐이크는 맛을 바꿔가며 즐겁게. 먹은 것을 사진으로 한 장씩 남기게 해요.',
+    workout: '음악에 맞춰 신나게 움직이는 그룹 점핑이 제격이에요. 오전 9:30·오후 6·7·8시 중 맞는 시간을 고르고, 수업 후 인증샷·한 줄 후기를 남겨요.',
+    routine: '3일·10일 후기를 단톡이나 SNS에 짧게 남기도록 권하고, 예쁜 물병·운동복 같은 작은 리워드로 분위기를 띄워 주세요.',
+    caution: '“이번만 특별하게”가 잦으면 흐름이 끊겨요. 모임·술자리 전후로 한 끼를 쉐이크로 가볍게 돌리는 요령을 알려주세요.',
+    program: '점핑운동 3일 체험 + 인증샷 → 10일 집중으로 재미 붙이기 → 한 달 관리는 후기 콘텐츠로 이어가기.' },
+  { type: '가성비 계산형 · 숫자로 증명하기',
+    summary: '드는 만큼 값어치가 있는지 먼저 따지는 분이에요. 기간·비용·변화 수치가 투명하게 보이는 관리가 잘 맞아요.',
+    meal: '굶기보다 양과 효과를 계산하기 — 단백질·채소를 먼저 채우고 밥·빵은 반 공기로 줄여요. 쉐이크를 한 끼로 쓰면 식비와 칼로리가 동시에 계산돼요.',
+    workout: '짧은 시간에 소모가 큰 점핑이 효율적이에요. 투자 시간 대비 운동량을 짚어 주고, 주 3~4회 일정을 계획표에 못 박게 해요.',
+    routine: '체중·체지방·허리둘레를 매주 같은 날 같은 시간에 기록해 숫자로 보여주세요. 수치가 움직이면 스스로 계산해서 더 이어가요.',
+    caution: '첫 주에 결과가 안 보이면 “돈 아깝다”고 빠르게 접을 수 있어요. 목표 숫자와 기대치를 처음에 서면으로 합의해 두세요.',
+    program: '점핑운동 3일 체험으로 효과·비용 검증 → 10일 집중 패키지(기간·금액·예상 변화 명시) → 한 달 관리로 비용 대비 효과 확인.' },
+  { type: '천천히 습관형 · 검증 후 오래 가기',
+    summary: '서두르지 않고 확신이 생기면 오래 하는 분이에요. 무리한 단식보다 규칙적인 식사와 꾸준한 생활 루틴을 차근차근 쌓는 게 잘 맞아요.',
+    meal: '끼니 시간을 정해 규칙적으로 — 아침은 가볍게 단백질, 점심은 균형식, 저녁은 가볍게 채소·수프 위주. 쉐이크·영양은 거르기 쉬운 끼니 자리를 채우는 용도로 써요.',
+    workout: '고강도보다 정해진 시간에 꾸준히 참여하기. 오전 9:30 수업처럼 시간을 고정하고, 첫 달은 주 3회 사수를 목표로 해요. 마무리는 스트레칭·산책으로.',
+    routine: '아침 물 한 잔 → 쉐이크 → 점핑 → 취침 전 스트레칭처럼 늘 같은 순서의 루틴을 카드로 만들어 체크하게 하세요. 가족·친구와 함께하면 더 오래가요.',
+    caution: '식단을 확 줄이거나 여러 가지를 한꺼번에 바꾸면 불안해하고 멈춰요. 한 달에 습관 1~2개씩 늘리는 속도로 가요.',
+    program: '점핑운동 3일 체험은 “부담 없는 맛보기”로 설명 → 10일은 습관 잡기 → 한 달 관리로 규칙을 굳히기. 처음부터 큰 약속은 잡지 않아요.' },
+  { type: '마음 챙김형 · 따뜻한 루틴으로 데우기',
+    summary: '남을 챙기다 정작 자기 몸은 뒤로 미루기 쉬운 분이에요. 스트레스·수면·체온을 함께 돌보는 다정한 관리가 잘 맞아요.',
+    meal: '굶기보다 몸을 데워 주는 따뜻한 한 끼 — 생강·따뜻한 차, 수프, 데친 채소 위주. 스트레스로 단 게 당기면 쉐이크·견과로 달래고 아침 한 끼는 꼭 챙겨요.',
+    workout: '혼자 묵묵히 하기보다 함께하는 그룹 점핑과 산책이 잘 맞아요. 수업 후 “오늘도 해냈다”는 작은 칭찬과 인증을 꼭 남기게 해 주세요.',
+    routine: '잠들기 전 반신욕·온열관리·호흡으로 하루를 정리하고, 주 1회 기분·수면·체중을 적어 보게 하세요. 함께하는 약속이 생기면 지속력이 확 올라가요.',
+    caution: '기분이 가라앉으면 “내일부터”가 반복될 수 있어요. 재촉하지 말고 3일 체험처럼 부담을 낮춰 시작하고, 못 한 날도 “괜찮아요”로 받아 주세요.',
+    program: '점핑운동 3일 체험 + 따뜻한 쉐이크·차로 가볍게 시작 → 10일은 식사·수면 루틴 함께 → 한 달 관리는 함께하는 약속과 단톡으로 신뢰 쌓기.' }
+];
+const COACH_TALK = [
+  [ { step: '사주 결과 가볍게 짚기', line: '{name}님은 사주에 추진력이 강한 기운이 있어요. 직접 해보고 결과가 눈에 보일 때 가장 힘이 나는 분이에요.' },
+    { step: '점핑 3일 체험으로 연결', line: '오래 준비하시면 오히려 지치니까, 점핑운동 3일 체험부터 가볍게 몸을 깨워보셔요. 그룹으로 같이 하면 기록도 늘고 속도가 확 붙어요.' },
+    { step: '다음 단계 약속 잡기', line: '3일 해보시고 사진으로 변화부터 확인해 보세요. 마음에 드시면 10일 집중이나 한 달 관리로 바로 이어가시면 돼요.' } ],
+  [ { step: '사주 결과 가볍게 짚기', line: '{name}님은 사주에 표현하고 나누는 기운이 좋아요. 맛있고 재미있어야 오래 가는 분이라, 딱딱하게 굶는 방식은 안 맞으세요.' },
+    { step: '점핑 3일 체험으로 연결', line: '점핑운동 3일 체험에 오시면 음악에 맞춰 신나게 움직이고, 수업 끝나고 예쁘게 한 장 찍어 둘 수 있어요. 그 사진 한 장이 계속하게 만드는 힘이 돼요.' },
+    { step: '다음 단계 약속 잡기', line: '3일 해보시고 얼마나 가벼워지고 표정이 밝아지는지 같이 봐요. 재미있으셨으면 10일이나 한 달로 이어가고, 후기 한 줄만 남겨주시면 저도 같이 신날 것 같아요.' } ],
+  [ { step: '사주 결과 가볍게 짚기', line: '{name}님은 사주에 숫자와 효율로 판단하는 기운이 있어요. 기간·비용·변화 수치가 투명하게 보여야 마음이 움직이는 분이에요.' },
+    { step: '점핑 3일 체험으로 연결', line: '점핑운동 3일 체험 기간 동안 무엇이 얼마나 달라지는지 저와 같이 숫자로 비교해 봐요. 조건과 기간은 처음에 명확하게 잡아드릴게요.' },
+    { step: '다음 단계 약속 잡기', line: '해보시고 값어치가 있다고 판단되시면 10일이나 한 달로 계산해서 이어가시면 돼요. 비용 대비 효과를 서면으로 정리해 드릴게요.' } ],
+  [ { step: '사주 결과 가볍게 짚기', line: '{name}님은 사주에 신뢰와 책임감이 큰 분이에요. 서두르지 않고 확신이 생기면 오래 가시는 타입이세요.' },
+    { step: '점핑 3일 체험으로 연결', line: '그래서 오늘은 무리한 얘기보다 안전하게 시작하는 방법부터 알려드릴게요. 점핑운동 3일 체험은 부담 없이 한 번 맛보시는 정도라고 생각해 주세요.' },
+    { step: '다음 단계 약속 잡기', line: '3일 해보시고 몸이 어떤지 같이 얘기해 보고요, 확신이 드시면 한 달씩 천천히 늘려가시면 돼요. 서두르지 않으셔도 충분합니다.' } ],
+  [ { step: '사주 결과 가볍게 짚기', line: '{name}님은 사주에 공감하고 배려하는 기운이 커요. 남은 잘 챙기시는데 정작 자기 몸은 뒤로 미뤄 오셨을 것 같아요.' },
+    { step: '점핑 3일 체험으로 연결', line: '이번에는 부담 없이 점핑운동 3일 체험에 오셔서 몸을 따뜻하게 데워보셔요. 제가 쉐이크랑 따뜻한 차 한 잔도 같이 챙겨드릴게요.' },
+    { step: '다음 단계 약속 잡기', line: '3일 동안 얼마나 가볍고 기분이 좋아지는지 저랑 같이 얘기해 봐요. 잘 맞으시면 10일이나 한 달로 무리 없이 같이 가요.' } ]
+];
+const STEM_DIET_TIPS = [
+  '큰 나무처럼 꾸준함이 무기예요. 아침 스트레칭 10분 + 단백질 아침 한 끼를 기본으로, 뻣뻣해지기 쉬운 어깨·목을 풀어 주세요.',
+  '덩굴처럼 유연한 끈기가 있어요. 혼자보다 친구·코치와 약속을 잡아 주 3회 그룹 점핑 + 하루 한 끼 쉐이크로 천천히 이어가요.',
+  '태양처럼 에너지가 넘쳐 무리하게 굶으면 오히려 무너져요. 낮에는 든든히 먹고, 가슴 두근거림·불면이 없게 오후 카페인과 야식을 줄이세요.',
+  '촛불처럼 섬세하고 생각이 많아 스트레스성 폭식이 생기기 쉬워요. 저녁은 가볍게, 지치는 날은 따뜻한 차·호흡·반신욕으로 달래 주세요.',
+  '큰 산처럼 듬직한 만큼 몸이 무겁고 배가 더부룩하기 쉬워요. 저녁은 가볍게, 밀가루·단음식은 줄이고 식후 10분 산책·복부 온열을 더하세요.',
+  '논밭을 가꾸듯 꼼꼼한 기록형이 잘 맞아요. 매일 같은 시간에 체중·식단을 적고, 단음식·야식만 줄여도 변화가 오래가요.',
+  '큰 칼 같은 결단력이 무기예요. 냉장고 속 야식·간식을 정리하고 단백질 위주 식단 + 그룹 점핑으로 “오늘부터” 바로 치고 나가세요.',
+  '보석처럼 예민하고 완벽을 바라는 만큼 스스로를 몰아세우지 마세요. 물을 자주 마시고, 예쁜 그릇·예쁜 물병으로 즐거움을 곁들여요.',
+  '큰 바다처럼 관심이 넓어 여러 가지를 바꾸면 산만해져요. “한 달은 점핑 + 아침 쉐이크”처럼 딱 두 가지만 정해 실천하세요.',
+  '봄비처럼 섬세하고 내성적이라 내 편한 사람과 함께할 때 꾸준해요. 혼자 굶기보다 코치·친구와 같이하는 점핑과 따뜻한 수프·차로 시작하세요.'
+];
+const STEM_TALK_HOOKS = [
+  '{name}님은 큰 나무 같은 분이셔서, 마음먹으면 끝까지 해내세요. 그 힘 그대로 이번엔 몸을 곧게 세워보시는 거예요.',
+  '{name}님은 덩굴처럼 어디서든 자기 길을 찾는 분이에요. 혼자보다 같이 가면 훨씬 오래 가는 타입이세요.',
+  '{name}님은 태양처럼 밝고 사람을 끌어모으는 분이잖아요. 그 에너지를 그룹 점핑에 쓰시면 재미도 두 배예요.',
+  '{name}님은 촛불처럼 겉은 차분한데 속에 뜨거운 열정이 있는 분이에요. 그 열정이 스트레스로 꺾이지 않게 같이 관리해 봐요.',
+  '{name}님은 큰 산처럼 듬직한 분이에요. 한 번 시작하면 끝까지 가시니 꾸준히 할 수 있는 운동이 잘 맞으세요.',
+  '{name}님은 논밭처럼 알차게 가꾸는 분이에요. 몸도 하루하루 가꾸면 분명히 열매가 와요.',
+  '{name}님은 큰 칼처럼 결단이 빠른 분이에요. “오늘부터”가 잘 되는 분이니 시작을 길게 잡지 마세요.',
+  '{name}님은 보석처럼 감각이 세련된 분이에요. 다이어트도 예쁜 그릇·예쁜 물병으로 즐겁게 하시면 오래 가요.',
+  '{name}님은 큰 바다처럼 생각이 넓고 유연한 분이에요. 자유롭게 하되 딱 두 가지만 정하면 큰 변화가 만들어져요.',
+  '{name}님은 봄비처럼 조용히 스며드는 다정한 분이에요. 혼자 부담 갖지 마시고 제가 옆에서 같이 가드릴게요.'
+];
+GROUPS_DATA.forEach(function (g, i) { g.diet = COACH_DIET[i]; g.talk = COACH_TALK[i]; });
+STEMS.forEach(function (s, i) { s.dietTip = STEM_DIET_TIPS[i]; s.talkHook = STEM_TALK_HOOKS[i]; });
+
+function coachTalkEntries(r) {
+  const list = GROUPS_DATA[r.sipseng.dominant].talk.slice();
+  list.push({ step: '일간 한마디 · ' + STEMS[r.dayStem].nick, line: STEMS[r.dayStem].talkHook });
+  return list;
+}
+function coachDietText(r) {
+  const d = GROUPS_DATA[r.sipseng.dominant].diet;
+  const st = STEMS[r.dayStem];
+  const seTitle = OHAENG[r.strongEl].exTitle;
+  const weTitle = OHAENG[r.weakEl].defTitle;
+  const rows = [
+    ['유형', d.type + ' — ' + d.summary],
+    ['식단', d.meal],
+    ['운동', d.workout],
+    ['루틴', d.routine],
+    ['주의', d.caution],
+    ['추천 프로그램', d.program],
+    ['일간 팁', st.dietTip],
+    ['체질 메모', seTitle + ' · ' + weTitle]
   ];
-  var EL_NAME = ['목', '화', '토', '금', '수'];
-  var EL_HANJA = ['木', '火', '土', '金', '水'];
-  var EL_CLS = ['mok', 'hwa', 'to', 'geum', 'su'];
-  var SI_NAMES = ['비겁', '식상', '재성', '관성', '인성'];
-  var SI_HANJA = ['比劫', '食傷', '財性', '官性', '印性'];
+  return rows.map(function (x) { return '· ' + x[0] + ': ' + x[1]; }).join('\n');
+}
+function coachTalkText(r) {
+  return coachTalkEntries(r).map(function (t, i) {
+    return (i + 1) + '. [' + t.step + '] ' + t.line.replace(/\{name\}/g, r.name);
+  }).join('\n');
+}
 
-  /* ================= content: 10 day stems ================= */
-  var DAY_INFO = [
-    { // 0 갑목
-      metaphor: '하늘로 곧게 뻗는 큰 나무',
-      desc: '할 일이 정해지면 앞장서서 밀고 나가는 추진력이 있어요. 정직하고 책임감이 강해 사람들이 기대어 기댈 만한 리더형이지만, 꺾이는 걸 싫어해 고집으로 비칠 때가 있어요.',
-      tags: ['성장', '리더십', '추진력'],
-      strength: '목표를 향해 곧게 나아가는 추진력과 솔선수범하는 리더십',
-      interest: '성장·교육, 새로운 프로젝트, 몸을 세우는 근력 운동',
-      point: '목표를 숫자로 함께 정해 주면 가장 빠르게 움직여요. 이번 달에 얼마큼처럼 분명한 목표를 제시해 주세요.',
-      step: '이번 달 목표를 숫자 하나로 정해 함께 적기',
-      hook: '곧게 뻗는 큰 나무 같은 분이에요',
-      avoid: '돌려 말하거나 우유부단하게 굴지 않기 — 결론부터 분명하게'
-    },
-    { // 1 을목
-      metaphor: '바람에 유연하게 감기는 담쟁이 덩굴',
-      desc: '부드럽고 섬세해서 상대의 기분을 잘 읽어요. 환경에 유연하게 적응하며 끈질기게 이어 가는 힘이 있지만, 눈치를 보다가 속마음을 늦게 꺼내기도 해요.',
-      tags: ['유연함', '섬세함', '끈기'],
-      strength: '사람 마음을 읽는 섬세함과 어떤 환경에서도 적응하는 유연함',
-      interest: '원예·인테리어, 아름다운 물건, 편안한 사람들과의 관계',
-      point: '분위기를 편하게 만들어 주고 작은 성공 경험을 쌓게 해 주면 마음이 열려요.',
-      step: '작은 성공 경험을 하나 만들고 바로 알아봐 주기',
-      hook: '유연하게 뻗어 나가는 담쟁이 같은 분이에요',
-      avoid: '강하게 몰아붙이거나 큰 걸 한 번에 요구하지 않기'
-    },
-    { // 2 병화
-      metaphor: '온 세상을 환하게 비추는 태양',
-      desc: '밝고 열정적이어서 함께 있으면 기분이 좋아지는 사람이에요. 표현이 솔직하고 사람들에게 둘러싸이는 걸 좋아하지만, 화가 빨리 오르고 금방 식기도 해요.',
-      tags: ['열정', '사교', '표현력'],
-      strength: '어디서든 분위기를 밝히는 에너지와 솔직한 표현력',
-      interest: '모임·행사, 여행, 사람들과 어울리는 활동',
-      point: '칭찬과 즉각적인 반응에 힘이 세져요. 함께 운동할 동료나 챌린지 분위기를 만들어 주면 효과적이에요.',
-      step: '함께할 동료나 챌린지 분위기를 만들어 주기',
-      hook: '주변을 환하게 비추는 태양 같은 분이에요',
-      avoid: '지루한 이론 설명이나 혼자 조용히 하라는 지시'
-    },
-    { // 3 정화
-      metaphor: '어둠을 은은하게 비추는 촛불',
-      desc: '다정하고 직관이 밝아서 상대의 마음을 세심하게 살펴요. 한번 마음을 주면 끝까지 곁을 지키는 헌신형이지만, 혼자 속앓이를 하거나 생각이 많아지기도 해요.',
-      tags: ['다정함', '직관', '헌신'],
-      strength: '상대의 마음을 읽는 따뜻한 공감과 한결같은 정성',
-      interest: '책·명상, 따뜻한 차와 공간, 가까운 사람과의 깊은 대화',
-      point: '1:1로 편안하게 마음을 나누는 시간에 잘 열려요. 작은 변화도 진심으로 알아봐 주세요.',
-      step: '1:1로 편안히 마음을 나누는 시간 갖기',
-      hook: '은은하게 빛나는 촛불 같은 분이에요',
-      avoid: '차갑게 성과만 따지거나 여러 사람 앞에서 지적하기'
-    },
-    { // 4 무토
-      metaphor: '듬직하게 모든 것을 품는 큰 산',
-      desc: '신뢰감과 포용력이 커서 사람들이 기대어 쉬어 가는 든든한 존재예요. 책임을 묵묵히 견디지만, 변화가 급하면 몸이 먼저 힘들어하고 고집을 부리기도 해요.',
-      tags: ['신뢰', '포용력', '책임감'],
-      strength: '흔들리지 않는 안정감과 사람을 품는 넓은 그릇',
-      interest: '가족·집밥, 안정적인 루틴, 땅을 돌보는 텃밭 활동',
-      point: '충분히 신뢰를 쌓고 납득할 때까지 설명해 주면 묵묵히 끝까지 따라와요. 조급해하지 마세요.',
-      step: '급하게 바꾸지 말고 충분히 설명한 뒤 함께 결정하기',
-      hook: '든든하게 품어 주는 큰 산 같은 분이에요',
-      avoid: '갑자기 일정·방식을 바꾸거나 빨리 결정하라고 재촉하기'
-    },
-    { // 5 기토
-      metaphor: '곡식이 자라는 너른 밭흙',
-      desc: '현실적이고 꼼꼼해서 주변을 잘 챙기고 실생활을 알뜰하게 돌봐요. 배려심이 깊지만 걱정이 많고, 남의 부탁을 거절하지 못해 지치기도 해요.',
-      tags: ['실용', '꼼꼼함', '배려'],
-      strength: '살림과 일상을 알뜰하게 꾸리는 현실 감각과 배려심',
-      interest: '집밥·살림, 가족 챙기기, 건강한 식단',
-      point: '가격과 혜택을 구체적으로 알려 주면 마음이 움직여요. 가족처럼 챙겨 주는 느낌이 중요해요.',
-      step: '가격·혜택을 구체적으로 정리해 보여 주기',
-      hook: '곡식을 키워 내는 너른 밭흙 같은 분이에요',
-      avoid: '부담스러운 계약이나 큰 지출을 성급하게 권하기'
-    },
-    { // 6 경금
-      metaphor: '단단하고 곧은 큰 쇠',
-      desc: '결단력이 있고 옳고 그름이 분명해서 추진력 있게 행동해요. 의리와 정의감이 강하지만, 직설적인 표현 때문에 상대가 부담을 느낄 때가 있어요.',
-      tags: ['결단력', '정의감', '실행력'],
-      strength: '망설임 없는 결단력과 밀고 나가는 실행력',
-      interest: '운동·등산, 명확한 규칙, 성과가 보이는 도전',
-      point: '핵심 수치와 목표를 짧고 명확하게 제시하면 바로 반응해요. 선택은 본인이 하게 맡겨 주세요.',
-      step: '핵심 수치와 목표를 짧고 명확하게 제시하기',
-      hook: '곧고 단단한 큰 쇠 같은 분이에요',
-      avoid: '두루뭉술하게 설명하거나 결정을 대신 정해 버리기'
-    },
-    { // 7 신금
-      metaphor: '빛나는 보석과 예리한 가위',
-      desc: '세련된 미적 감각과 완벽을 향한 기준이 높아요. 섬세하고 예리해서 남들이 놓치는 부분까지 잘 보지만, 예민해지면 스스로를 몰아세우기도 해요.',
-      tags: ['세련됨', '완벽주의', '미적 감각'],
-      strength: '디테일을 잡아내는 날카로움과 높은 미적 감각',
-      interest: '뷰티·패션, 정리정돈, 깔끔한 공간과 기록',
-      point: '디자인·위생·전문성 같은 세부까지 깔끔하게 보여 주면 신뢰가 높아져요. 기준을 인정받고 싶어 해요.',
-      step: '디자인·위생·전문성 같은 디테일까지 깔끔하게 보여 주기',
-      hook: '빛나는 보석처럼 세련된 분이에요',
-      avoid: '엉성한 자료나 대충대충 넘어가는 태도'
-    },
-    { // 8 임수
-      metaphor: '시원하게 흐르며 사람을 품는 큰 강물',
-      desc: '생각이 크고 유연해서 사람을 넓게 품어요. 지혜롭고 사교적이라 정보와 인맥이 자연스럽게 모이지만, 마음이 오가기 쉬워 한곳에 오래 머물기 어려워해요.',
-      tags: ['지혜', '포용', '유연함'],
-      strength: '큰 그림을 그리는 지혜와 사람을 끌어당기는 포용력',
-      interest: '사람·네트워크, 여행, 새로운 정보와 배움',
-      point: '비전과 가능성을 크게 그려 주고 작은 습관 하나만 꽂아 주면 오래 가요. 자유를 남겨 주세요.',
-      step: '큰 비전을 그려 주고 작은 습관 하나만 꽂아 주기',
-      hook: '사람을 넓게 품는 큰 강물 같은 분이에요',
-      avoid: '세세한 것까지 통제하거나 틀에 가두기'
-    },
-    { // 9 계수
-      metaphor: '조용히 스며들어 생명을 기르는 이슬비',
-      desc: '조용하고 섬세하며 공감 능력이 뛰어나요. 직관이 좋아 분위기와 사람 마음을 금방 읽지만, 생각이 많고 기운이 안으로 가라앉기 쉬워요.',
-      tags: ['섬세함', '공감', '직관'],
-      strength: '조용히 스며드는 깊은 공감과 예리한 직관',
-      interest: '책·음악, 조용한 산책, 깊은 이야기',
-      point: '부드럽고 안전한 분위기에서 마음을 열어요. 작은 약속을 지켜 주며 신뢰를 쌓아 가세요.',
-      step: '작은 약속을 지키며 안전한 분위기 만들기',
-      hook: '조용히 스며드는 이슬비 같은 분이에요',
-      avoid: '큰 소리로 재촉하거나 여러 명 앞에서 압박하기'
+/* ---------- 날짜·천문 계산 ---------- */
+function mod(n, m) { return ((n % m) + m) % m; }
+function p2(n) { return (n < 10 ? '0' : '') + n; }
+
+function toJD(y, m, d, hourUT) {
+  const h = hourUT || 0;
+  if (m <= 2) { y -= 1; m += 12; }
+  const A = Math.floor(y / 100);
+  const B = 2 - A + Math.floor(A / 4);
+  return Math.floor(365.25 * (y + 4716)) + Math.floor(30.6001 * (m + 1)) + d + B - 1524.5 + h / 24;
+}
+
+/* 태양 겉보기 황경 (도). 저정밀도(오차 약 0.01° ≈ 15분 이내) */
+function sunLongitude(jd) {
+  const T = (jd - 2451545.0) / 36525;
+  const L0 = mod(280.46646 + 36000.76983 * T + 0.0003032 * T * T, 360);
+  const M = mod(357.52911 + 35999.05029 * T - 0.0001537 * T * T, 360);
+  const Mr = M * Math.PI / 180;
+  const C = (1.914602 - 0.004817 * T - 0.000014 * T * T) * Math.sin(Mr)
+          + (0.019993 - 0.000101 * T) * Math.sin(2 * Mr)
+          + 0.000289 * Math.sin(3 * Mr);
+  const om = (125.04 - 1934.136 * T) * Math.PI / 180;
+  return mod(L0 + C - 0.00569 - 0.00478 * Math.sin(om), 360);
+}
+
+/* 태양 황경이 targetLon이 되는 순간의 JD(UT) */
+function findSolarTermJD(year, targetLon, guessMonth, guessDay) {
+  let jd = toJD(year, guessMonth, guessDay, 0) + 0.5;
+  for (let i = 0; i < 8; i++) {
+    const diff = mod(targetLon - sunLongitude(jd) + 180, 360) - 180;
+    jd += diff / 0.9856;
+  }
+  return jd;
+}
+
+/* JD(UT) → 한국 표준시(KST) 날짜 */
+function jdToKstDate(jd) {
+  const dt = new Date((jd + 9 / 24 - 2440587.5) * 86400000);
+  return { y: dt.getUTCFullYear(), m: dt.getUTCMonth() + 1, d: dt.getUTCDate() };
+}
+
+/* 그레고리력 날짜의 율리우스일 정수 */
+function julianDayNumber(y, m, d) {
+  return Math.floor(toJD(y, m, d, 12) + 0.5);
+}
+
+function hasBatchim(word) {
+  if (!word) return false;
+  const c = word.charCodeAt(word.length - 1);
+  if (c < 0xAC00 || c > 0xD7A3) return false;
+  return (c - 0xAC00) % 28 !== 0;
+}
+function withJosa(word, josaWith, josaWithout) {
+  return word + (hasBatchim(word) ? josaWith : josaWithout);
+}
+
+/* ---------- 음력 ↔ 양력 (KARI 음력 데이터, 1900~2030) ---------- */
+function lunarYearInfo(ly) {
+  if (ly < LUNAR_BASE_YEAR || ly > LUNAR_BASE_YEAR + LUNAR_DATA.length - 1) return null;
+  const row = LUNAR_DATA[ly - LUNAR_BASE_YEAR];
+  const sm = row[0], sd = row[1], leap = row[2], str = row[3];
+  const months = [];
+  let k = 0;
+  for (let m = 1; m <= 12; m++) {
+    months.push({ m: m, leap: false, days: parseInt(str.slice(k, k + 2), 10) });
+    k += 2;
+    if (m === leap) {
+      months.push({ m: m, leap: true, days: parseInt(str.slice(k, k + 2), 10) });
+      k += 2;
     }
-  ];
+  }
+  return { sm: sm, sd: sd, leap: leap, months: months };
+}
+function lunarYearLeapMonth(y) {
+  const info = lunarYearInfo(y);
+  return info ? info.leap : 0;
+}
+function lunarMonthHasLeap(y, m) {
+  const info = lunarYearInfo(y);
+  return !!info && info.leap === m;
+}
+function lunarDaysInMonth(y, m, isLeap) {
+  const info = lunarYearInfo(y);
+  if (!info) return 0;
+  const e = info.months.find(function (x) { return x.m === m && x.leap === !!isLeap; });
+  return e ? e.days : 0;
+}
+function lunarToSolar(ly, lm, ld, isLeap) {
+  const info = lunarYearInfo(ly);
+  if (!info) return null;
+  const idx = info.months.findIndex(function (x) { return x.m === lm && x.leap === !!isLeap; });
+  if (idx < 0) return null;
+  if (ld < 1 || ld > info.months[idx].days) return null;
+  let offset = ld - 1;
+  for (let i = 0; i < idx; i++) offset += info.months[i].days;
+  const base = Date.UTC(ly, info.sm - 1, info.sd);
+  const dt = new Date(base + offset * 86400000);
+  return { y: dt.getUTCFullYear(), m: dt.getUTCMonth() + 1, d: dt.getUTCDate() };
+}
 
-  /* ================= content: 5 elements ================= */
-  var OHAENG = [
-    { name: '목', hanja: '木', cls: 'mok', organ: '간·담·눈·근육·신경',
-      strong: '쫓기거나 화를 참는 순간 스트레스가 머리·눈·목으로 오기 쉬워요. 계획이 많아지면 쉬는 걸 잊으니, 쉬는 것도 일정으로 챙겨 주세요.',
-      weak: '유연성이 떨어지고 기운이 천천히 올라와요. 스트레칭과 가벼운 산책으로 몸을 펴고, 짙은 초록 채소와 신맛 나는 음식(식초·레몬)을 곁들여 보세요.',
-      flavor: '새로 시작하고 뻗어 나가려는 기운이 강해 새로운 일에 잘 달라붙어요. 여러 가지를 한꺼번에 벌이면 마무리가 어긋날 수 있어요.',
-      care: '스트레칭·산책으로 굳은 근육을 펴 주기', careShort: '스트레칭·산책', tag: '성장 본능' },
-    { name: '화', hanja: '火', cls: 'hwa', organ: '심장·혈관·소장·순환',
-      strong: '에너지가 넘쳐 조급해지거나 잠들기 어려워질 수 있어요. 가슴이 두근거리거나 열이 오를 때는 일단 멈추고 깊게 호흡해 주세요.',
-      weak: '손발이 차고 기운이 처지거나 의욕이 잘 안 올라와요. 편백 찜질·반신욕으로 몸을 따뜻하게 데우고, 붉은빛 식재료(대추·토마토)와 햇볕 산책을 자주 챙겨 주세요.',
-      flavor: '표현하고 빛나려는 기운이 강해 사람들 앞에서 활기를 뽐내요. 감정 기복만 다스리면 추진력이 배가 돼요.',
-      care: '편백 찜질·반신욕기로 몸을 따뜻하게 데우기', careShort: '편백 찜질·반신욕', tag: '표현 본능' },
-    { name: '토', hanja: '土', cls: 'to', organ: '비장·위·소화기·근육',
-      strong: '생각이 많아지고 몸이 축 처지며 체중·부종으로 이어지기 쉬워요. 앉아 있는 시간을 줄이고 식사는 정해진 시간에 천천히 해 주세요.',
-      weak: '소화가 약하고 체력이 금방 떨어질 수 있어요. 단백질 위주로 규칙적인 식사를 챙기고, 단호박·고구마 같은 황토빛 음식과 가벼운 근력 운동을 추천해요.',
-      flavor: '사람을 품고 중심을 잡아 주는 안정감이 강해요. 고집이 되지 않게만 하면 믿음직한 기둥이 돼요.',
-      care: '단백질 쉐이크와 규칙적인 식사로 체력을 채우기', careShort: '단백질 쉐이크·규칙 식사', tag: '안정 본능' },
-    { name: '금', hanja: '金', cls: 'geum', organ: '폐·대장·피부·호흡기',
-      strong: '예민해지고 고집이 세지기 쉬우며, 피부 건조나 변비가 올 수 있어요. 깐깐함이 올라오면 한 발 물러나 숨을 고르세요.',
-      weak: '환절기 호흡기가 약해지고 피부 트러블이 잦을 수 있어요. 호흡 운동과 실내 환기, 배·도라지·미역·흰색 채소를 챙겨 주세요.',
-      flavor: '끝맺음하고 정리하려는 기운이 강해 일을 깔끔하게 마무리해요. 기준이 높아 스스로를 예민하게 만들 수 있어요.',
-      care: '호흡 운동과 환기로 폐를 편하게 해 주기', careShort: '호흡 운동·환기', tag: '완결 본능' },
-    { name: '수', hanja: '水', cls: 'su', organ: '신장·방광·허리·무릎·귀',
-      strong: '냉증·부종이 오고 걱정이 많아지거나 의욕이 가라앉기 쉬워요. 몸을 차게 하지 말고 저녁에는 생각을 내려놓는 시간을 가져 보세요.',
-      weak: '허리·무릎이 약해지고 쉽게 지치며 집중이 흐려질 수 있어요. 물을 자주 마시고 허리를 따뜻하게 하며, 검은콩·해산물과 무리 없는 유산소를 챙겨 주세요.',
-      flavor: '생각이 깊고 흐르듯 유연해 사람들과 잘 어울려요. 감정이 오르내리지 않게 리듬을 잡아 주면 좋아요.',
-      care: '물을 자주 마시고 허리·무릎을 따뜻하게 보온하기', careShort: '물 마시기·허리 보온', tag: '지혜 본능' }
-  ];
+/* ---------- 십성 ---------- */
+function sipsengInfo(dayStem, otherStem) {
+  const dEl = Math.floor(dayStem / 2);
+  const oEl = Math.floor(otherStem / 2);
+  const same = (dayStem % 2) === (otherStem % 2);
+  let g;
+  if (dEl === oEl) g = 0;                                  // 비겁
+  else if ((dEl + 1) % 5 === oEl) g = 1;                    // 식상
+  else if ((dEl + 2) % 5 === oEl) g = 2;                    // 재성
+  else if ((oEl + 2) % 5 === dEl) g = 3;                    // 관성
+  else g = 4;                                               // 인성
+  const idx = g * 2 + (same ? 0 : 1);
+  return { group: g, idx: idx, name: SS_NAMES[idx] };
+}
 
-  /* ================= content: 5 ten-god groups ================= */
-  var SIPSUNG = [
-    { name: '비겁', hanja: '比劫', summary: '나를 세우는 자존심과 독립심', tags: ['자존심', '승부욕'],
-      desc: '주관이 뚜렷하고 경쟁심과 자존심이 강해요. 남에게 지기 싫어하고 내 일은 내가 결정하려 하지만, 고집이 세져 도움을 늦게 받아들이기도 해요.',
-      interest: '함께하는 그룹 운동·동호회, 팀 챌린지',
-      approach: ['먼저 인정하고 존중하며 선택권을 주기', '본인 페이스와 목표를 함께 정하기', '작은 승부와 챌린지로 동기를 살리기'],
-      pitch: '비슷한 처지의 동료와 함께하는 챌린지나 같이 해보기 제안이 잘 통해요. 동반 등록이나 팀 챌린지 형태로 접근해 보세요.',
-      biz: '코치·부업 제안은 내 사업을 내 방식대로라는 자존심을 건드리지 않게, 파트너의 자유와 수익 구조를 숫자로 보여 주세요.',
-      avoid: ['명령하거나 강요하지 않기', '다른 사람과 비교해 깎아내리지 않기', '대신 결정해 버리지 않기'],
-      copy: '혼자 하기 답답했던 것, 저랑 같이 한 번 해보실래요? {name} 님 페이스대로 가면 돼요.' },
-    { name: '식상', hanja: '食傷', summary: '표현하고 펼치는 재능과 자유', tags: ['표현력', '재능'],
-      desc: '말솜씨와 아이디어가 풍부하고 재미있게 표현하는 걸 좋아해요. 자유롭고 즉흥적이지만, 싫은 일은 억지로 못 해 결과가 들쭉날쭉할 수 있어요.',
-      interest: '후기·SNS 기록, 새로운 체험과 나눔',
-      approach: ['재미있게 체험부터 보여 주기', '결과를 눈에 보이게 기록하기', '지루하지 않게 자주 반응해 주기'],
-      pitch: '딱 한 번 체험해 보고 어땠는지 본인이 말하게 하면 효과가 커요. 후기·기록을 남기게 해 주세요.',
-      biz: '표현력이 좋아 후기·릴스·입소문에 강해요. 체험 후기를 남기게 하면 자연스레 주변에 퍼지고, 비즈니스도 내가 먼저 써 본 후기로 접근하면 잘 통해요.',
-      avoid: ['이론만 길게 설명하기', '똑같은 루틴 반복을 강요하기', '결과를 무시하거나 폄하하기'],
-      copy: '해 보고 느끼는 게 빠른 분이에요. 3일만 체험해 보고 어땠는지 얘기해 주세요!' },
-    { name: '재성', hanja: '財性', summary: '현실을 알뜰하게 챙기는 성실과 관리', tags: ['현실감각', '알뜰함'],
-      desc: '현실 감각이 밝고 알뜰하며 맡은 일을 성실히 해내요. 계획적이고 신중하지만, 계산이 많아지면 변화를 미루거나 일에 지치기도 해요.',
-      interest: '가성비 비교·계획표, 건강검진과 생활 관리',
-      approach: ['가격·구성·효과를 숫자로 비교해 주기', '부담 없는 체험으로 시작하기', '계획표와 기간을 약속하기'],
-      pitch: '3일 39,000원·10일 119,000원처럼 가격과 구성을 투명하게 먼저 보여 주고, 하루 비용으로 바꿔 설명하면 설득이 빨라요.',
-      biz: '수익 구조와 원가·마진·회수 기간을 숫자로 정리해 주면 관심이 커요. 부업 수익 계산을 함께 해 보는 방식이 잘 통해요.',
-      avoid: ['덮어놓고 비싼 패키지부터 권하기', '추상적인 기대만 말하기', '당일 결제를 재촉하기'],
-      copy: '가격과 구성 먼저 투명하게 보여드릴게요. 3일 체험으로 부담 없이 확인해 보세요.' },
-    { name: '관성', hanja: '官性', summary: '책임감과 규칙으로 신뢰를 쌓는 힘', tags: ['책임감', '신뢰'],
-      desc: '책임감이 강하고 예의·규칙을 중요하게 여겨 주변의 신뢰가 두터워요. 완벽하려다 부담을 혼자 떠안고 눈치를 보기도 해요.',
-      interest: '자격·자격증, 안전한 루틴과 규칙적인 운동',
-      approach: ['안전·자격·근거를 차분히 설명하기', '작은 약속을 반드시 지켜 신뢰 쌓기', '부담 주지 않게 단계적으로 제안하기'],
-      pitch: '식단표·안전 안내·강사 경력처럼 확인할 수 있는 자료를 먼저 드리고, 무리하지 않게 단계별로 안내하면 마음이 놓여요.',
-      biz: '부업 제안은 책임이 커 보이지 않게, 시스템·지원·교육 과정을 문서로 정리해 보여 주세요. 신뢰가 쌓이면 오래 함께 갑니다.',
-      avoid: ['근거 없이 효과를 장담하기', '즉석에서 결정을 재촉하기', '실수했을 때 몰아세우기'],
-      copy: '식단표와 진행 방식 먼저 꼼꼼히 보여드릴게요. 확인해 보시고 편할 때 말씀 주세요.' },
-    { name: '인성', hanja: '印性', summary: '배우고 품는 생각과 따뜻한 수용', tags: ['배움', '수용력'],
-      desc: '생각이 깊고 배우는 걸 좋아하며 사람을 따뜻하게 받아들여요. 신중하고 배려심이 깊지만, 생각만 많아 행동이 늦어지거나 의존하게 될 수 있어요.',
-      interest: '명상·독서, 원리 공부와 차분한 산책',
-      approach: ['원리와 이유를 차분히 설명하기', '작은 실행 하나부터 같이 시작하기', '안정감 있는 분위기 만들기'],
-      pitch: '왜 이 영양·운동이 맞는지 원리를 설명해 주고, 무리 없는 속도로 함께 시작하면 오래 이어가요.',
-      biz: '비즈니스는 배움에서 성장으로 가는 스토리로 접근하세요. 교육·멘토링·커뮤니티 같은 지원 체계를 강조하면 안심하고 시작해요.',
-      avoid: ['설명 없이 따라 하라고 요구하기', '한 번에 큰 변화를 요구하기', '조급해하며 조용함을 닦달하기'],
-      copy: '왜 이 방법이 몸에 맞는지 먼저 차분히 설명드릴게요. 작은 것부터 같이 시작해요.' }
-  ];
+/* ---------- 비율 (최대 나머지법: 합이 100) ---------- */
+function percentParts(counts) {
+  const total = counts.reduce(function (a, b) { return a + b; }, 0);
+  if (!total) return counts.map(function () { return 0; });
+  const raw = counts.map(function (c) { return c * 100 / total; });
+  const base = raw.map(Math.floor);
+  let rem = 100 - base.reduce(function (a, b) { return a + b; }, 0);
+  const order = raw.map(function (r, i) { return { i: i, f: r - Math.floor(r) }; })
+                  .sort(function (a, b) { return b.f - a.f; });
+  for (let k = 0; k < rem; k++) base[order[k % order.length].i] += 1;
+  return base;
+}
 
-  /* ================= helpers ================= */
-  function pad2(n) { return (n < 10 ? '0' : '') + n; }
-  function mod(n, m) { return ((n % m) + m) % m; }
-  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
-  function josa(word, withBatchim, withoutBatchim) {
-    var ch = word.charCodeAt(word.length - 1);
-    var has = ch >= 0xAC00 && ch <= 0xD7A3 && ((ch - 0xAC00) % 28) !== 0;
-    return word + (has ? withBatchim : withoutBatchim);
+/* ---------- 사주 계산 (순수 함수) ---------- */
+function computeReport(input) {
+  const name = (input.name || '').trim();
+  if (!name) return { error: '이름을 입력해 주세요.' };
+  if (input.gender !== '여' && input.gender !== '남') return { error: '성별을 선택해 주세요.' };
+  const year = input.year, month = input.month, day = input.day;
+  if (!year || !month || !day) return { error: '생년월일을 모두 선택해 주세요.' };
+  if (input.hourIdx === null || input.hourIdx === undefined) return { error: '태어난 시를 선택해 주세요. 모르시면 ‘모름’을 골라 주세요.' };
+  if (year < 1900 || year > 2030) return { error: '1900년부터 2030년 사이 생년월일을 넣어 주세요.' };
+
+  let sy = year, sm = month, sd = day, lunar = null;
+  if (input.calendar === 'lunar') {
+    const s = lunarToSolar(year, month, day, !!input.leap);
+    if (!s) return { error: '음력 날짜를 양력으로 바꿀 수 없어요. 날짜와 윤달 여부를 확인해 주세요.' };
+    lunar = { y: year, m: month, d: day, leap: !!input.leap };
+    sy = s.y; sm = s.m; sd = s.d;
+  } else {
+    const dim = new Date(Date.UTC(year, month, 0)).getUTCDate();
+    if (day > dim) return { error: '달력에 없는 날짜예요. 생년월일을 다시 확인해 주세요.' };
   }
 
-  function jdn(y, m, d) {
-    var a = Math.floor((14 - m) / 12);
-    var yy = y + 4800 - a;
-    var mm = m + 12 * a - 3;
-    return d + Math.floor((153 * mm + 2) / 5) + 365 * yy + Math.floor(yy / 4) - Math.floor(yy / 100) + Math.floor(yy / 400) - 32045;
-  }
-  function addDays(y, m, d, n) {
-    var t = new Date(Date.UTC(y, m - 1, d + n));
-    return { y: t.getUTCFullYear(), m: t.getUTCMonth() + 1, d: t.getUTCDate() };
-  }
-  function validSolar(y, m, d) {
-    if (!(y >= 1929 && y <= 2031) || !(m >= 1 && m <= 12) || !(d >= 1 && d <= 31)) return false;
-    var t = new Date(Date.UTC(y, m - 1, d));
-    return t.getUTCFullYear() === y && t.getUTCMonth() === m - 1 && t.getUTCDate() === d;
+  const hourIdx = input.hourIdx; // -1 = 모름, 0~11 = 자시~해시
+  if (!(hourIdx === -1 || (hourIdx >= 0 && hourIdx <= 11))) return { error: '태어난 시를 다시 선택해 주세요.' };
+
+  // 대표 시각(한국 표준시): 시간 모름 → 정오, 자시 → 0시, 그 밖 → 시간대 중간
+  const repHour = hourIdx < 0 ? 12 : (hourIdx === 0 ? 0 : hourIdx * 2);
+  const jd = toJD(sy, sm, sd) + (repHour - 9) / 24;
+  const L = sunLongitude(jd);
+
+  // 년주: 입춘(황경 315°) 기준
+  const lichunJD = findSolarTermJD(sy, 315, 2, 4);
+  const sajuYear = jd < lichunJD ? sy - 1 : sy;
+  const yStem = mod(sajuYear - 4, 10);
+  const yBranch = mod(sajuYear - 4, 12);
+
+  // 월주: 절(황경 15° 간격) 기준, 인월부터
+  const monthSeq = Math.floor(mod(L - 315, 360) / 30); // 0=인월 … 11=축월
+  const mBranch = (2 + monthSeq) % 12;
+  const mStem = mod(yStem * 2 + 2 + monthSeq, 10);
+
+  // 일주: 율리우스일 기반 60갑자
+  const jdn = julianDayNumber(sy, sm, sd);
+  const dayIdx = mod(jdn + 49, 60);
+  const dStem = dayIdx % 10;
+  const dBranch = dayIdx % 12;
+
+  // 시주: 오호둔법
+  let hStem = null, hBranch = null;
+  if (hourIdx >= 0) {
+    hBranch = hourIdx;
+    hStem = mod(dStem * 2 + hBranch, 10);
   }
 
-  /* ---------- lunar <-> solar ---------- */
-  function lunarMonthSeq(ly) {
-    var row = DATA.lunar[String(ly)];
-    if (!row) return null;
-    var leap = row[1], lens = row[2], seq = [], i = 0;
-    for (var m = 1; m <= 12; m++) {
-      seq.push({ m: m, leap: false, len: 29 + (lens.charCodeAt(i++) - 50) });
-      if (m === leap) seq.push({ m: m, leap: true, len: 29 + (lens.charCodeAt(i++) - 50) });
-    }
-    return seq;
+  // 주의 문구
+  const warnings = [];
+  if (lunar) {
+    warnings.push('음력 ' + lunar.y + '.' + p2(lunar.m) + '.' + p2(lunar.d) + (lunar.leap ? '(윤달)' : '') + '을 양력 ' + sy + '.' + p2(sm) + '.' + p2(sd) + '로 바꿔서 풀었어요.');
   }
-  function lunarNewYear(ly) {
-    var row = DATA.lunar[String(ly)];
-    if (!row) return null;
-    return { y: ly, m: parseInt(row[0].slice(0, 2), 10), d: parseInt(row[0].slice(2, 4), 10) };
+  if (hourIdx < 0) warnings.push('태어난 시각을 몰라 시주를 제외한 세 기둥(6글자)으로 풀었어요.');
+  const lichunK = jdToKstDate(lichunJD);
+  if (hourIdx >= 0) {
+    if (Math.abs(jd - lichunJD) < 0.08) warnings.push('입춘 무렵 출생이에요. 태어난 시각에 따라 년주가 달라질 수 있어요.');
+  } else if (sy === lichunK.y && sm === lichunK.m && sd === lichunK.d) {
+    warnings.push('입춘일에 출생했어요. 태어난 시각에 따라 년주가 달라질 수 있어요.');
   }
-  function lunarToSolar(ly, lm, ld, isLeap) {
-    var seq = lunarMonthSeq(ly);
-    if (!seq) return null;
-    var ny = lunarNewYear(ly), idx = -1, off = 0;
-    for (var i = 0; i < seq.length; i++) {
-      if (seq[i].m === lm && seq[i].leap === !!isLeap) { idx = i; break; }
-      off += seq[i].len;
-    }
-    if (idx < 0) return null;
-    if (!(ld >= 1 && ld <= seq[idx].len)) return null;
-    var t = addDays(ny.y, ny.m, ny.d, off + ld - 1);
-    return { y: t.y, m: t.m, d: t.d };
+  const frac = mod(L - 315, 360) % 30;
+  const distDays = Math.min(frac, 30 - frac) / 0.9856;
+  if (hourIdx >= 0) {
+    if (distDays < 0.08) warnings.push('절입(월주가 바뀌는 때)과 가까운 시각에 태어났어요. 태어난 시각에 따라 월주가 달라질 수 있어요.');
+  } else if (distDays < 0.55) {
+    warnings.push('절입일 무렵 출생이에요. 태어난 시각에 따라 월주가 달라질 수 있어요.');
   }
-  function solarToLunar(sy, sm, sd) {
-    var base = Date.UTC(sy, sm - 1, sd), ly = Math.min(sy, 2031);
-    for (; ly >= 1929; ly--) {
-      var ny = lunarNewYear(ly);
-      if (!ny) continue;
-      var nt = Date.UTC(ny.y, ny.m - 1, ny.d);
-      if (base < nt) continue;
-      var seq = lunarMonthSeq(ly), left = Math.round((base - nt) / 86400000);
-      for (var i = 0; i < seq.length; i++) {
-        if (left < seq[i].len) return { y: ly, m: seq[i].m, d: left + 1, leap: seq[i].leap };
-        left -= seq[i].len;
-      }
-      return null;
-    }
-    return null;
-  }
-  function lunarMonthLen(ly, lm, isLeap) {
-    var seq = lunarMonthSeq(ly);
-    if (!seq) return 0;
-    for (var i = 0; i < seq.length; i++) if (seq[i].m === lm && seq[i].leap === !!isLeap) return seq[i].len;
-    return 0;
-  }
-  function lunarLeapMonth(ly) {
-    var row = DATA.lunar[String(ly)];
-    return row ? row[1] : 0;
-  }
+  if (hourIdx === 0) warnings.push('자시(23:00~00:59) 출생은 유파에 따라 일주가 달라질 수 있어요. 자정 기준으로 계산했어요.');
 
-  /* ---------- pillars ---------- */
-  function termUTC(y, idx) {
-    var row = DATA.terms[String(y)];
-    if (!row) return null;
-    var s = row[idx];
-    return Date.UTC(y, parseInt(s.slice(0, 2), 10) - 1, parseInt(s.slice(2, 4), 10), parseInt(s.slice(4, 6), 10) - 9, parseInt(s.slice(6, 8), 10));
-  }
-  function pillarName(stem, branch) { return CHEONGAN[stem] + JIJI[branch]; }
-  function pillarKo(stem, branch) { return CHEONGAN_KO[stem] + JIJI_KO[branch]; }
+  // 기둥 (표시 순서: 시·일·월·년)
+  const defs = [];
+  if (hStem !== null) defs.push({ key: 'hour', label: '시주', stem: hStem, branch: hBranch });
+  defs.push({ key: 'day', label: '일주', stem: dStem, branch: dBranch });
+  defs.push({ key: 'month', label: '월주', stem: mStem, branch: mBranch });
+  defs.push({ key: 'year', label: '년주', stem: yStem, branch: yBranch });
 
-  function tenGod(dayStem, otherStem) {
-    var de = Math.floor(dayStem / 2), oe = Math.floor(otherStem / 2);
-    var same = (dayStem % 2) === (otherStem % 2);
-    if (de === oe) return same ? '비견' : '겁재';
-    if ((de + 1) % 5 === oe) return same ? '식신' : '상관';   // 내가 낳는 기운
-    if ((de + 2) % 5 === oe) return same ? '편재' : '정재';   // 내가 누르는 기운
-    if ((de + 3) % 5 === oe) return same ? '편관' : '정관';   // 나를 누르는 기운
-    return same ? '편인' : '정인';                             // 나를 낳아 주는 기운
-  }
-  function siGroupOf(god) {
-    if (god === '비견' || god === '겁재') return 0;
-    if (god === '식신' || god === '상관') return 1;
-    if (god === '편재' || god === '정재') return 2;
-    if (god === '편관' || god === '정관') return 3;
-    return 4;
-  }
-
-  // core calculation for a solar date + hour index (-1 unknown) + night flag
-  function calcFromSolar(y, m, d, hourIdx, night) {
-    var knownTime = hourIdx >= 0;
-    var startMin = 720;
-    if (knownTime) startMin = hourIdx === 0 ? (night ? 23 * 60 + 30 : 30) : mod(hourIdx * 2 - 1, 24) * 60 + 30;   // 시진 시작 시각 (KST 분)
-    var endMin = knownTime ? startMin + 119 : 720;
-    var ts = Date.UTC(y, m - 1, d, 0, startMin) - 9 * 3600000;
-    var tsEnd = knownTime ? Date.UTC(y, m - 1, d, 0, endMin) - 9 * 3600000 : Date.UTC(y, m - 1, d + 1) - 9 * 3600000;
-
-    // --- month pillar: latest 절입(節入) at or before ts ---
-    var best = null, i;
-    for (i = 0; i < 12; i++) {
-      var t = termUTC(y, i);
-      if (t !== null && t <= ts && (!best || t > best.t)) best = { t: t, idx: i, ty: y };
-    }
-    var pt = termUTC(y - 1, 11);
-    if (pt !== null && pt <= ts && (!best || pt > best.t)) best = { t: pt, idx: 11, ty: y - 1 };
-    if (!best) return null;
-    var mBranch = TERM_BRANCH[best.idx];
-    var lichun = termUTC(y, 1);
-    var sajuYear = (lichun !== null && ts >= lichun) ? y : y - 1;
-    var yIdx = mod(sajuYear - 4, 60);
-    var yStem = yIdx % 10, yBranch = yIdx % 12;
-    var mOrder = mod(mBranch - 2, 12);
-    var mStem = (mod(yStem, 5) * 2 + 2 + mOrder) % 10;
-
-    // --- day pillar (자시 야간 출생이면 다음 날로) ---
-    var dd = { y: y, m: m, d: d };
-    if (knownTime && hourIdx === 0 && night) dd = addDays(y, m, d, 1);
-    var dayIdx = mod(jdn(dd.y, dd.m, dd.d) + 49, 60);
-    var dStem = dayIdx % 10, dBranch = dayIdx % 12;
-
-    // --- hour pillar (시두법) ---
-    var hStem = null, hBranch = knownTime ? hourIdx : null;
-    if (knownTime) hStem = ([0, 2, 4, 6, 8][dStem % 5] + hourIdx) % 10;
-
-    // --- term boundary ambiguity ---
-    var amb = [];
-    for (i = 0; i < 12; i++) {
-      var tt = termUTC(y, i);
-      if (tt !== null && tt > ts && tt <= tsEnd) amb.push(TERM_NAMES[i]);
-    }
-
+  const pillars = defs.map(function (p) {
+    const branchMain = BRANCH_MAIN_STEM[p.branch];
     return {
-      year: { stem: yStem, branch: yBranch },
-      month: { stem: mStem, branch: mBranch },
-      day: { stem: dStem, branch: dBranch },
-      hour: knownTime ? { stem: hStem, branch: hBranch } : null,
-      sajuYear: sajuYear,
-      monthTerm: TERM_NAMES[best.idx], monthTermYear: best.ty,
-      ambiguousTerms: amb
+      key: p.key, label: p.label,
+      stem: p.stem, branch: p.branch,
+      stemChar: STEM_HANJA[p.stem], branchChar: BRANCH_HANJA[p.branch],
+      stemEl: Math.floor(p.stem / 2), branchEl: BRANCH_EL[p.branch],
+      stemSS: p.key === 'day' ? '일간' : sipsengInfo(dStem, p.stem).name,
+      branchSS: sipsengInfo(dStem, branchMain).name
     };
+  });
+
+  // 오행·십성 집계
+  const elCounts = [0, 0, 0, 0, 0];
+  const elW = [0, 0, 0, 0, 0];
+  const ssCounts = [0, 0, 0, 0, 0];
+  const ssW = [0, 0, 0, 0, 0];
+  defs.forEach(function (p) {
+    elCounts[Math.floor(p.stem / 2)] += 1;
+    elW[Math.floor(p.stem / 2)] += 1;
+    const hid = BRANCH_HIDDEN[p.branch];
+    for (let i = 0; i < hid.length; i++) {
+      const he = Math.floor(hid[i] / 2);
+      const hg = sipsengInfo(dStem, hid[i]).group;
+      if (i === 0) {
+        elCounts[he] += 1; elW[he] += 1;
+        ssCounts[hg] += 1; ssW[hg] += 1;
+      } else {
+        elW[he] += 0.25; ssW[hg] += 0.3;
+      }
+    }
+    if (p.key !== 'day') {
+      const sg = sipsengInfo(dStem, p.stem).group;
+      ssCounts[sg] += 1; ssW[sg] += 1;
+    }
+  });
+  const elPct = percentParts(elCounts);
+  const ssPct = percentParts(ssCounts);
+
+  let strongEl = 0, weakEl = 0;
+  for (let i = 1; i < 5; i++) { if (elW[i] > elW[strongEl] + 1e-9) strongEl = i; }
+  for (let i = 1; i < 5; i++) { if (elW[i] < elW[weakEl] - 1e-9) weakEl = i; }
+
+  let dom = 0;
+  for (let i = 1; i < 5; i++) {
+    if (ssW[i] > ssW[dom] + 1e-9) dom = i;
+    else if (Math.abs(ssW[i] - ssW[dom]) < 1e-9 && ssCounts[i] > ssCounts[dom]) dom = i;
   }
 
-  /* ================= state & DOM ================= */
-  var $ = function (id) { return document.getElementById(id); };
-  var nameInput = $('nameInput'), yearSel = $('yearSel'), monthSel = $('monthSel'), daySel = $('daySel');
-  var hourSel = $('hourSel'), leapRow = $('leapRow'), leapChk = $('leapChk'), leapText = $('leapText');
-  var nightRow = $('nightRow'), nightChk = $('nightChk');
-  var resultEl = $('result'), resultActionsEl = $('resultActions'), emptyEl = $('emptyState'), coachSection = $('coachSection');
-  var coachBtn = $('coachBtn'), pinPanel = $('pinPanel'), pinInput = $('pinInput'), pinGo = $('pinGo'), pinCancel = $('pinCancel'), pinMsg = $('pinMsg');
-  var toastEl = $('toast');
+  // 표시용 문자열
+  const st = STEMS[dStem];
+  const el = OHAENG[strongEl];
+  const wel = OHAENG[weakEl];
+  const gr = GROUPS_DATA[dom];
+  const elDisp = el.name + '(' + el.hanja + ')';
+  const welDisp = wel.name + '(' + wel.hanja + ')';
+  const dayMasterHanja = STEM_HANJA[dStem] + EL_HANJA[Math.floor(dStem / 2)];
+  const dayMasterText = st.name + '(' + dayMasterHanja + ')';
 
-  var state = { g: 'f', cal: 's' };
-  var current = null;       // last rendered record
-  var coachOn = false;
-  var loadingRecord = false;
+  const birthLine = lunar
+    ? '음력 ' + lunar.y + '.' + p2(lunar.m) + '.' + p2(lunar.d) + (lunar.leap ? '(윤달)' : '') + ' → 양력 ' + sy + '.' + p2(sm) + '.' + p2(sd)
+    : '양력 ' + sy + '.' + p2(sm) + '.' + p2(sd);
+  const timeText = hourIdx >= 0 ? (HOUR_JI[hourIdx] + ' (' + HOUR_RANGE[hourIdx] + ')') : '태어난 시 모름';
 
-  /* ---------- init selects ---------- */
-  (function initSelects() {
-    var yOpts = '<option value="">년도</option>';
-    for (var y = 1930; y <= 2026; y++) yOpts += '<option value="' + y + '">' + y + '년</option>';
-    yearSel.innerHTML = yOpts;
-    var mOpts = '<option value="">월</option>';
-    for (var m = 1; m <= 12; m++) mOpts += '<option value="' + m + '">' + m + '월</option>';
-    monthSel.innerHTML = mOpts;
-    var hOpts = '<option value="-1">모름</option>';
-    for (var h = 0; h < 12; h++) hOpts += '<option value="' + h + '">' + HOURS[h].n + ' (' + HOURS[h].r + ')</option>';
-    hourSel.innerHTML = hOpts;
-    rebuildDays();
+  function ganzhiKor(stem, branch) { return STEM_KOR[stem].charAt(0) + BRANCH_KOR[branch]; }
+  const pillarLine = ganzhiKor(yStem, yBranch) + '년 · ' + ganzhiKor(mStem, mBranch) + '월 · ' + ganzhiKor(dStem, dBranch) + '일'
+    + (hourIdx >= 0 ? ' · ' + ganzhiKor(hStem, hBranch) + '시' : '');
+
+  const ohaeng = EL_KOR.map(function (n, i) {
+    return { el: i, name: n, hanja: EL_HANJA[i], cls: EL_CLS[i], count: elCounts[i], pct: elPct[i] };
+  });
+
+  const texts = {
+    personality: [
+      st.persona,
+      '사주에서 ' + elDisp + ' 기운이 가장 강해요. ' + el.name + '(' + el.hanja + ')' + EL_EUN[strongEl] + ' ' + el.meaning + '의 기운이에요. ' + el.influence,
+      '십성으로는 ' + gr.name + '(' + gr.hanja + ')의 기운이 가장 커요. ' + gr.brief
+    ],
+    healthSub: elDisp + EL_I[strongEl] + ' 강하고 ' + welDisp + EL_I[weakEl] + ' 부족한 사주예요. 강한 기운은 덜어내고, 부족한 기운은 채워 주세요.',
+    excessTitle: el.exTitle,
+    excessText: el.exText,
+    deficitTitle: wel.defTitle,
+    deficitText: wel.defText
+  };
+  const keywords = [];
+  [st.keys[0], st.keys[1], el.key, gr.keys[0], gr.keys[1]].forEach(function (k) {
+    if (k && keywords.indexOf(k) < 0) keywords.push(k);
+  });
+  texts.keywords = keywords.slice(0, 5);
+
+  // 성격 핵심 한 줄
+  const personalityCore = st.core + ' ' + el.name + '(' + el.hanja + ') 기운이 강해 ' + el.trait + '.';
+
+  return {
+    ok: true,
+    name: name,
+    gender: input.gender,
+    calendar: input.calendar,
+    lunar: lunar,
+    solar: { y: sy, m: sm, d: sd },
+    hourIdx: hourIdx,
+    birthLine: birthLine,
+    timeText: timeText,
+    pillarLine: pillarLine,
+    zodiac: ZODIAC[yBranch],
+    pillars: pillars,
+    dayStem: dStem,
+    dayMaster: { kor: st.name, hanja: dayMasterHanja, tagline: st.tagline },
+    ohaeng: ohaeng,
+    ohaengTotal: elCounts.reduce(function (a, b) { return a + b; }, 0),
+    strongEl: strongEl,
+    weakEl: weakEl,
+    sipseng: { counts: ssCounts, pct: ssPct, dominant: dom },
+    texts: texts,
+    warnings: warnings,
+    personalityCore: personalityCore
+  };
+}
+
+/* ===== SAJU ENGINE END ===== */
+
+/* ================= UI ================= */
+(function initUI() {
+  if (typeof document === 'undefined') return;
+
+  const byId = function (id) { return document.getElementById(id); };
+  const reduceMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+  const els = {
+    form: byId('sajuForm'),
+    inName: byId('inName'),
+    inYear: byId('inYear'),
+    inMonth: byId('inMonth'),
+    inDay: byId('inDay'),
+    inHour: byId('inHour'),
+    inLeap: byId('inLeap'),
+    leapWrap: byId('leapWrap'),
+    leapLabel: byId('leapLabel'),
+    formError: byId('formError'),
+    result: byId('result'),
+    resTitle: byId('resTitle'),
+    resMeta: byId('resMeta'),
+    resOne: byId('resOne'),
+    pillarSub: byId('pillarSub'),
+    pillars: byId('pillars'),
+    pillarNotes: byId('pillarNotes'),
+    ohaengBars: byId('ohaengBars'),
+    ohaengSummary: byId('ohaengSummary'),
+    ssGrid: byId('ssGrid'),
+    personaSub: byId('personaSub'),
+    personaParas: byId('personaParas'),
+    personaChips: byId('personaChips'),
+    healthSub: byId('healthSub'),
+    healthExcessTitle: byId('healthExcessTitle'),
+    healthExcessText: byId('healthExcessText'),
+    healthDeficitTitle: byId('healthDeficitTitle'),
+    healthDeficitText: byId('healthDeficitText'),
+    btnAnother: byId('btnAnother'),
+    coachSection: byId('coachSection'),
+    coachLink: byId('coachLink'),
+    pinBackdrop: byId('pinBackdrop'),
+    pinSheet: byId('pinSheet'),
+    pinInput: byId('pinInput'),
+    pinErr: byId('pinErr'),
+    pinOk: byId('pinOk'),
+    pinCancel: byId('pinCancel'),
+    toast: byId('toast')
+  };
+
+  const state = { gender: '', calendar: 'solar', report: null, coachUnlocked: false };
+  try { state.coachUnlocked = sessionStorage.getItem('sajuCoach') === '1'; } catch (e) {}
+
+  /* --- 옵션 채우기 --- */
+  for (let y = 2026; y >= 1900; y--) {
+    const o = document.createElement('option');
+    o.value = String(y); o.textContent = y + '년';
+    els.inYear.appendChild(o);
+  }
+  for (let m = 1; m <= 12; m++) {
+    const o = document.createElement('option');
+    o.value = String(m); o.textContent = m + '월';
+    els.inMonth.appendChild(o);
+  }
+  (function buildHours() {
+    const o = document.createElement('option');
+    o.value = '-1'; o.textContent = '모름 (시간 제외)';
+    els.inHour.appendChild(o);
+    for (let i = 0; i < 12; i++) {
+      const op = document.createElement('option');
+      op.value = String(i); op.textContent = HOUR_JI[i] + ' (' + HOUR_RANGE[i] + ')';
+      els.inHour.appendChild(op);
+    }
   })();
 
   function rebuildDays() {
-    var y = parseInt(yearSel.value, 10), m = parseInt(monthSel.value, 10);
-    var prev = daySel.value;
-    var max = 31;
+    const y = parseInt(els.inYear.value, 10) || 0;
+    const m = parseInt(els.inMonth.value, 10) || 0;
+    const prev = els.inDay.value;
+    let max = 31;
     if (y && m) {
-      if (state.cal === 'l') {
-        var leap = leapChk.checked && !leapRow.hidden;
-        max = lunarMonthLen(y, m, leap) || 30;
-      } else {
+      if (state.calendar === 'solar') {
         max = new Date(Date.UTC(y, m, 0)).getUTCDate();
+      } else {
+        const isLeap = els.inLeap.checked && !els.leapWrap.hidden;
+        max = lunarDaysInMonth(y, m, isLeap) || 30;
       }
-    } else if (m && state.cal === 's') {
-      max = new Date(Date.UTC(2000, m, 0)).getUTCDate();
-    } else if (m && state.cal === 'l') {
+    } else if (state.calendar === 'lunar') {
       max = 30;
     }
-    var opts = '<option value="">일</option>';
-    for (var d = 1; d <= max; d++) opts += '<option value="' + d + '">' + d + '일</option>';
-    daySel.innerHTML = opts;
-    if (prev && parseInt(prev, 10) <= max) daySel.value = prev;
-    updateLeapRow();
+    let html = '<option value="">일</option>';
+    for (let d = 1; d <= max; d++) html += '<option value="' + d + '">' + d + '일</option>';
+    els.inDay.innerHTML = html;
+    if (prev && parseInt(prev, 10) <= max) els.inDay.value = prev;
   }
 
-  function updateLeapRow() {
-    var y = parseInt(yearSel.value, 10), m = parseInt(monthSel.value, 10);
-    var show = false;
-    if (state.cal === 'l' && y && m) {
-      var leap = lunarLeapMonth(y);
-      if (leap === m) {
-        show = true;
-        leapText.textContent = y + '년은 윤' + m + '월이 있어요 — 윤' + m + '월로 선택';
-      }
-    }
-    leapRow.hidden = !show;
-    if (!show) leapChk.checked = false;
-    if (!show && state.cal === 'l') rebuildDaysOnly();
-  }
-  function rebuildDaysOnly() {
-    var y = parseInt(yearSel.value, 10), m = parseInt(monthSel.value, 10), prev = daySel.value, max = 30;
-    if (y && m) max = lunarMonthLen(y, m, false) || 30;
-    var opts = '<option value="">일</option>';
-    for (var d = 1; d <= max; d++) opts += '<option value="' + d + '">' + d + '일</option>';
-    daySel.innerHTML = opts;
-    if (prev && parseInt(prev, 10) <= max) daySel.value = prev;
-  }
-
-  function setSeg(kind, val) {
-    var attr = kind === 'g' ? 'data-g' : 'data-cal';
-    var btns = document.querySelectorAll('.seg-btn[' + attr + ']');
-    for (var i = 0; i < btns.length; i++) {
-      var on = btns[i].getAttribute(attr) === val;
-      btns[i].classList.toggle('on', on);
-      btns[i].setAttribute('aria-pressed', on ? 'true' : 'false');
-    }
-    state[kind] = val;
-  }
-
-  function readInput() {
-    var y = parseInt(yearSel.value, 10), m = parseInt(monthSel.value, 10), d = parseInt(daySel.value, 10);
-    return {
-      name: nameInput.value.trim(),
-      g: state.g, cal: state.cal,
-      y: isNaN(y) ? 0 : y, m: isNaN(m) ? 0 : m, d: isNaN(d) ? 0 : d,
-      leap: state.cal === 'l' && !leapRow.hidden && leapChk.checked,
-      hourIdx: parseInt(hourSel.value, 10),
-      night: nightChk.checked
-    };
-  }
-
-  /* ================= compute & render ================= */
-  function updateResult() {
-    clearTimeout(mailTimer); mailTimer = null;
-    nightRow.hidden = !(parseInt(hourSel.value, 10) === 0);
-    if (parseInt(hourSel.value, 10) !== 0) nightChk.checked = false;
-
-    var inp = readInput();
-    if (!inp.y || !inp.m || !inp.d) {
-      current = null;
-      resultEl.hidden = true; resultEl.innerHTML = '';
-      resultActionsEl.hidden = true;
-      emptyEl.hidden = false;
-      if (coachOn) renderCoachEmpty(); else { coachSection.hidden = true; coachSection.innerHTML = ''; }
-      return;
-    }
-    var solar = null, lunar = null, err = null;
-    if (inp.cal === 's') {
-      if (!validSolar(inp.y, inp.m, inp.d)) err = '없는 날짜예요. 생년월일을 다시 확인해 주세요.';
-      else { solar = { y: inp.y, m: inp.m, d: inp.d }; lunar = solarToLunar(inp.y, inp.m, inp.d); }
-    } else {
-      var conv = lunarToSolar(inp.y, inp.m, inp.d, inp.leap);
-      if (!conv) err = '이 음력 날짜는 없어요. 윤달과 일수를 다시 확인해 주세요.';
-      else { solar = conv; lunar = { y: inp.y, m: inp.m, d: inp.d, leap: inp.leap }; }
-    }
-    if (err) {
-      current = null;
-      resultEl.hidden = true; resultEl.innerHTML = '';
-      resultActionsEl.hidden = true;
-      emptyEl.hidden = false;
-      emptyEl.querySelector('.empty-title').textContent = err;
-      emptyEl.querySelector('.empty-sub').innerHTML = '생년월일을 다시 골라 주세요.';
-      return;
-    }
-    if (!lunar) { lunar = { y: 0, m: 0, d: 0, leap: false }; }
-    var ct = calcFromSolar(solar.y, solar.m, solar.d, inp.hourIdx, inp.night);
-    if (!ct) {
-      current = null; resultEl.hidden = true; resultActionsEl.hidden = true; emptyEl.hidden = false;
-      emptyEl.querySelector('.empty-title').textContent = '이 날짜는 계산할 수 없어요.';
-      return;
-    }
-
-    // derived
-    var dayStem = ct.day.stem;
-    var dayInfo = DAY_INFO[dayStem];
-    var dayElName = EL_NAME[Math.floor(dayStem / 2)];
-    var pillars, elCounts = [0, 0, 0, 0, 0], siCounts = [0, 0, 0, 0, 0], siDetails = [];
-    var list = [
-      { key: 'hour', label: '시주', p: ct.hour, isDay: false },
-      { key: 'day', label: '일주', p: ct.day, isDay: true },
-      { key: 'month', label: '월주', p: ct.month, isDay: false },
-      { key: 'year', label: '년주', p: ct.year, isDay: false }
-    ];
-    for (var i = 0; i < list.length; i++) {
-      var item = list[i];
-      if (item.p) {
-        var stemEl = Math.floor(item.p.stem / 2), branchEl = JIJI_EL[item.p.branch];
-        elCounts[stemEl]++; elCounts[branchEl]++;
-        var gStem = item.isDay ? '일간' : tenGod(dayStem, item.p.stem);
-        var gBranch = tenGod(dayStem, JIJI_MAIN_STEM[item.p.branch]);
-        item.godStem = gStem; item.godBranch = gBranch;
-        item.stemEl = stemEl; item.branchEl = branchEl;
-        if (!item.isDay) siCounts[siGroupOf(gStem)]++;
-        siCounts[siGroupOf(gBranch)]++;
-      }
-    }
-    var totalChars = inp.hourIdx >= 0 ? 8 : 6;
-    var totalSi = inp.hourIdx >= 0 ? 7 : 6;
-    var maxEl = Math.max.apply(null, elCounts), minEl = Math.min.apply(null, elCounts);
-    var strongIdx = elCounts.indexOf(maxEl), weakIdx = elCounts.indexOf(minEl);
-    var strongList = [], weakList = [];
-    for (var e = 0; e < 5; e++) { if (elCounts[e] === maxEl) strongList.push(e); if (elCounts[e] === minEl) weakList.push(e); }
-    var maxSi = Math.max.apply(null, siCounts), topSi = siCounts.indexOf(maxSi);
-
-    var name = inp.name || '○○○';
-    var hourLabel = inp.hourIdx >= 0 ? (HOURS[inp.hourIdx].n + ' (' + HOURS[inp.hourIdx].r + ')') : '태어난 시 모름';
-    var solarStr = solar.y + '.' + pad2(solar.m) + '.' + pad2(solar.d);
-    var lunarStr = lunar.y ? (lunar.y + '.' + (lunar.leap ? '윤' : '') + lunar.m + '.' + lunar.d) : '';
-    var dateLine = inp.cal === 's'
-      ? ('양력 ' + solarStr + (lunarStr ? ' · 음력 ' + lunarStr : ''))
-      : ('음력 ' + lunarStr + ' → 양력 ' + solarStr);
-    var genderStr = inp.g === 'f' ? '여성' : '남성';
-
-    var gj = {
-      year: pillarName(ct.year.stem, ct.year.branch),
-      month: pillarName(ct.month.stem, ct.month.branch),
-      day: pillarName(ct.day.stem, ct.day.branch),
-      hour: ct.hour ? pillarName(ct.hour.stem, ct.hour.branch) : null
-    };
-    var gk = {
-      year: pillarKo(ct.year.stem, ct.year.branch),
-      month: pillarKo(ct.month.stem, ct.month.branch),
-      day: pillarKo(ct.day.stem, ct.day.branch),
-      hour: ct.hour ? pillarKo(ct.hour.stem, ct.hour.branch) : null
-    };
-    var pillarsLine = gk.year + '년 · ' + gk.month + '월 · ' + gk.day + '일' + (gk.hour ? ' · ' + gk.hour + '시' : ' · 시주 모름');
-    var pillarsShort = gk.year + ' ' + gk.month + ' ' + gk.day + ' ' + (gk.hour || '시 모름');
-
-    current = {
-      input: inp, name: name, solar: solar, lunar: lunar, ct: ct,
-      solarKey: solar.y + '-' + solar.m + '-' + solar.d + '-' + inp.hourIdx + '-' + (inp.night ? 1 : 0),
-      pillarsShort: pillarsShort, pillarsLine: pillarsLine, dateLine: dateLine, hourLabel: hourLabel, genderStr: genderStr,
-      dayStem: dayStem, elCounts: elCounts, siCounts: siCounts, strongIdx: strongIdx, weakIdx: weakIdx,
-      topSi: topSi
-    };
-
-    renderResult({
-      name: name, inp: inp, dayInfo: dayInfo, dayElName: dayElName, dayStem: dayStem,
-      list: list, elCounts: elCounts, siCounts: siCounts, totalChars: totalChars, totalSi: totalSi,
-      strongIdx: strongIdx, weakIdx: weakIdx, strongList: strongList, weakList: weakList, maxEl: maxEl, minEl: minEl,
-      topSi: topSi, maxSi: maxSi, pillarsLine: pillarsLine, dateLine: dateLine, hourLabel: hourLabel, genderStr: genderStr,
-      ct: ct, gj: gj, gk: gk
-    });
-    if (coachOn) renderCoach(true);
-    queueSave();
-    queueCoachMail();
-  }
-
-  function elBadge(idx, more) {
-    return '<span class="el el-' + EL_CLS[idx] + (more ? ' el-more' : '') + '">' + EL_NAME[idx] + ' ' + EL_HANJA[idx] + '</span>';
-  }
-  function godBadge(god) { return '<span class="pg-god">' + god + '</span>'; }
-
-  function renderResult(v) {
-    emptyEl.hidden = true;
-    resultEl.hidden = false;
-    resultActionsEl.hidden = false;
-    var d = v.dayInfo;
-    var dayCls = EL_CLS[Math.floor(v.dayStem / 2)];
-    var strong = v.strongIdx, weak = v.weakIdx;
-    var si = SIPSUNG[v.topSi];
-    var dayFull = CHEONGAN_KO[v.dayStem] + v.dayElName;
-
-    // ---- pillar table html ----
-    var pillarsHtml = '';
-    for (var i = 0; i < v.list.length; i++) {
-      var it = v.list[i];
-      if (!it.p) {
-        pillarsHtml += '<div class="pillar is-empty"><span class="pillar-head">' + it.label + '</span><span class="pg-empty">태어난 시<br>모름</span></div>';
-        continue;
-      }
-      var sIdx = it.stemEl, bIdx = it.branchEl;
-      pillarsHtml += '<div class="pillar' + (it.isDay ? ' is-day' : '') + '">' +
-        '<span class="pillar-head">' + it.label + '</span>' +
-        '<span class="pg-god">' + it.godStem + '</span>' +
-        '<div class="pg-char fg-' + EL_CLS[sIdx] + '"><span class="hz">' + CHEONGAN[it.p.stem] + '</span><span class="ko">' + CHEONGAN_KO[it.p.stem] + '</span></div>' +
-        '<span class="el el-' + EL_CLS[sIdx] + '">' + EL_NAME[sIdx] + ' ' + EL_HANJA[sIdx] + '</span>' +
-        '<div class="pg-div" aria-hidden="true"></div>' +
-        '<div class="pg-char fg-' + EL_CLS[bIdx] + '"><span class="hz">' + JIJI[it.p.branch] + '</span><span class="ko">' + JIJI_KO[it.p.branch] + '</span></div>' +
-        '<span class="el el-' + EL_CLS[bIdx] + '">' + EL_NAME[bIdx] + ' ' + EL_HANJA[bIdx] + '</span>' +
-        '<span class="pg-bgod">' + it.godBranch + '</span>' +
-        '</div>';
-    }
-
-    // ---- ohaeng bars ----
-    var barsHtml = '';
-    for (var e = 0; e < 5; e++) {
-      var cnt = v.elCounts[e], pct = Math.round(cnt * 1000 / v.totalChars) / 10;
-      var pctTxt = (pct % 1 === 0 ? String(pct) : pct.toFixed(1)) + '%';
-      barsHtml += '<div class="el-row"><span class="el el-' + EL_CLS[e] + '">' + EL_NAME[e] + ' ' + EL_HANJA[e] + '</span>' +
-        '<div class="bar" role="img" aria-label="' + EL_NAME[e] + ' ' + cnt + '개 ' + pctTxt + '"><i class="bar-' + EL_CLS[e] + '" style="width:' + pct + '%"></i></div>' +
-        '<span class="bar-cnt"><b>' + cnt + '</b>개 <em>' + pctTxt + '</em></span></div>';
-    }
-    var strongNames = v.strongList.map(function (x) { return EL_NAME[x] + '(' + EL_HANJA[x] + ')'; }).join('·');
-    var weakNames = v.weakList.map(function (x) { return EL_NAME[x] + '(' + EL_HANJA[x] + ')'; }).join('·');
-
-    // ---- sipsung tiles ----
-    var siHtml = '';
-    for (var s = 0; s < 5; s++) {
-      siHtml += '<div class="si-tile' + (s === v.topSi ? ' is-top' : '') + '"><div class="si-name">' + SI_NAMES[s] + '</div><div class="si-cnt">' + v.siCounts[s] + '<small>개</small></div></div>';
-    }
-
-    // ---- persona ----
-    var tags = [d.tags[0], d.tags[1], si.tags[0], si.tags[1], OHAENG[strong].tag];
-    var seenTag = {}, uniqTags = [];
-    for (var t = 0; t < tags.length && uniqTags.length < 5; t++) { if (!seenTag[tags[t]]) { seenTag[tags[t]] = 1; uniqTags.push(tags[t]); } }
-    var tagHtml = uniqTags.map(function (x) { return '<span class="tag">#' + esc(x) + '</span>'; }).join('');
-
-    var termNote = '';
-    if (v.ct.ambiguousTerms.length) {
-      termNote = '<p class="term-note">태어난 시진 안에 절기(' + v.ct.ambiguousTerms.join(', ') + ')가 걸쳐 있어 월주가 달라질 수 있어요. 정확한 태어난 시각을 확인해 보세요.</p>';
-    }
-    var nightNote = (v.inp.hourIdx === 0 && v.inp.night) ? '<p class="term-note">자시 가운데 밤 11시 30분~12시 출생으로 보아 일주를 다음 날 기준으로 계산했어요.</p>' : '';
-
-    resultEl.innerHTML =
-      '<article class="card result-hero" data-gapja="' + [v.gj.year, v.gj.month, v.gj.day, v.gj.hour || ''].join(' ') + '">' +
-        '<p class="rh-name">' + esc(v.name) + ' 님의 사주</p>' +
-        '<div class="rh-main">' +
-          '<div class="rh-day"><span class="rh-hanja fg-' + dayCls + '">' + CHEONGAN[v.dayStem] + '</span><span class="rh-ko">' + dayFull + '</span></div>' +
-          '<div><p class="rh-metaphor">' + d.metaphor + '</p>' +
-          '<div class="rh-badges">' + elBadge(Math.floor(v.dayStem / 2)) + '<span class="el el-day">일간</span></div></div>' +
-        '</div>' +
-        '<p class="rh-pillars">' + v.pillarsLine + '</p>' +
-        '<p class="rh-meta">' + v.genderStr + ' · ' + v.dateLine + ' · ' + v.hourLabel + '</p>' +
-        termNote + nightNote +
-      '</article>' +
-
-      '<section class="card" aria-labelledby="hPillars">' +
-        '<h2 class="sec-title" id="hPillars">사주팔자</h2>' +
-        '<p class="sec-sub">시주 · 일주 · 월주 · 년주 | 천간과 지지, 오행과 십성</p>' +
-        '<div class="pillars">' + pillarsHtml + '</div>' +
-        '<p class="foot">일간(나)을 기준으로 십성을 붙이고, 지지는 지장간의 본기로 읽었어요.' + (v.inp.hourIdx < 0 ? ' 태어난 시를 몰라 시주는 비워 두었어요.' : '') + '</p>' +
-      '</section>' +
-
-      '<section class="card" aria-labelledby="hOhaeng">' +
-        '<h2 class="sec-title" id="hOhaeng">오행 밸런스</h2>' +
-        '<p class="sec-sub">여덟 글자(천간·지지)의 오행 개수예요.</p>' +
-        barsHtml +
-        '<div class="el-summary">' +
-          '<div>가장 강한 기운 · <b>' + strongNames + ' ' + v.maxEl + '개</b></div>' +
-          '<div>' + (v.minEl === 0 ? '부족한' : '가장 약한') + ' 기운 · <b>' + weakNames + ' ' + v.minEl + '개</b></div>' +
-        '</div>' +
-      '</section>' +
-
-      '<section class="card" aria-labelledby="hSipsung">' +
-        '<h2 class="sec-title" id="hSipsung">십성 분포</h2>' +
-        '<p class="sec-sub">일간을 뺀 ' + v.totalSi + '글자에 어떤 기운이 많은지 봐요.</p>' +
-        '<div class="si-grid">' + siHtml + '</div>' +
-        '<p class="foot">가장 많은 기운은 <b>' + si.name + '(' + si.hanja + ')</b> — ' + si.summary + '</p>' +
-      '</section>' +
-
-      '<section class="card" aria-labelledby="hPersona">' +
-        '<h2 class="sec-title" id="hPersona">타고난 기질 · 성격</h2>' +
-        '<div class="persona">' +
-          '<p>' + esc(v.name) + ' 님은 <b>' + d.metaphor + '</b> 같은 기운, <b>' + dayFull + '(' + CHEONGAN[v.dayStem] + EL_HANJA[Math.floor(v.dayStem / 2)] + ')</b> 일간이에요. ' + d.desc + '</p>' +
-          '<p>가장 강한 기운은 <b>' + EL_NAME[strong] + '(' + EL_HANJA[strong] + ')</b> — ' + OHAENG[strong].flavor + '</p>' +
-          '<p>일간을 뺀 ' + v.totalSi + '글자에서 <b>' + si.name + '(' + si.hanja + ')</b>이 가장 도드라져요. ' + si.desc + '</p>' +
-        '</div>' +
-        '<div class="tags">' + tagHtml + '</div>' +
-      '</section>' +
-
-      '<section class="card" aria-labelledby="hCare">' +
-        '<h2 class="sec-title" id="hCare">건강 · 에너지 케어</h2>' +
-        '<p class="sec-sub">강한 기운은 덜어 내고, 약한 기운은 채워 주는 생활 습관이에요.</p>' +
-        '<div class="care-block">' +
-          '<p class="care-h">강한 기운 · ' + elBadge(strong) + '<span class="eh">' + OHAENG[strong].organ + '</span></p>' +
-          '<p>' + OHAENG[strong].strong + '</p>' +
-        '</div>' +
-        '<div class="care-block">' +
-          '<p class="care-h">' + (v.elCounts[weak] === 0 ? '부족한' : '약한') + ' 기운 · ' + elBadge(weak) + '<span class="eh">' + OHAENG[weak].organ + '</span></p>' +
-          '<p>' + OHAENG[weak].weak + '</p>' +
-        '</div>' +
-        '<p class="note">이 내용은 전통 명리학을 바탕으로 한 참고용 안내예요. 통증이나 질환이 걱정될 때는 꼭 의료진과 상담해 주세요.</p>' +
-      '</section>';
-
-    // remember derived info for coach rendering
-    current.si = si; current.strong = strong; current.weak = weak;
-  }
-
-  /* ================= coach report ================= */
-  function renderCoach(isNewCalc) {
-    if (!coachOn) return;
-    coachSection.hidden = false;
-    if (!current) { renderCoachEmpty(); return; }
-    var name = current.name, inp = current.input;
-    var d = DAY_INFO[current.dayStem];
-    var si = current.si || SIPSUNG[current.topSi];
-    var strong = current.strong !== undefined ? current.strong : current.strongIdx;
-    var weak = current.weak !== undefined ? current.weak : current.weakIdx;
-    var elStrong = OHAENG[strong], elWeak = OHAENG[weak];
-    var dayElName = EL_NAME[Math.floor(current.dayStem / 2)];
-    var dayFull = CHEONGAN_KO[current.dayStem] + dayElName + '(' + CHEONGAN[current.dayStem] + EL_HANJA[Math.floor(current.dayStem / 2)] + ')';
-
-    var strongIdxs = [];
-    for (var q = 0; q < 5; q++) { if (current.elCounts[q] === current.elCounts[strong]) strongIdxs.push(q); }
-    var strongName = strongIdxs.map(function (x) { return OHAENG[x].name + '(' + OHAENG[x].hanja + ')'; }).join('·');
-    var strongPhrase = strongIdxs.length >= 4 ? '기운이 두루 고루 갖춰진' : (strongName + ' 기운이 강한');
-    var summary = esc(name) + ' 님은 ' + d.hook + '. ' + si.name + '(' + si.hanja + ')이 이끄는 ' + strongPhrase + ' 사람이에요.';
-    var strength = d.strength + '. ' + si.tags[0] + '과 ' + josa(si.tags[1], '이', '가') + ' 살아 있어요.';
-    var interests = d.interest + ' · ' + si.interest;
-    var point = d.point;
-
-    var steps = [
-      si.approach[0] + ' — 첫 대화에서 ' + esc(name) + ' 님의 ' + si.tags[0] + '을 먼저 알아봐 주세요.',
-      si.approach[1] + ' — ' + d.step + '.',
-      si.approach[2] + ' — 부족한 ' + elWeak.name + ' 기운을 채워 주는 ' + josa(elWeak.careShort, '으로', '로') + ' 체험을 연결하세요.'
-    ];
-    var ment1 = name + ' 님, ' + d.hook + '. ' + si.copy.replace('{name}', name);
-    var ment2 = name + ' 님, ' + elWeak.name + '(' + elWeak.hanja + ') 기운을 채워 주는 ' + elWeak.careShort + '부터 시작해 보실래요? 3일 체험은 39,000원으로 부담 없이 해 볼 수 있어요.';
-    var avoids = si.avoid.concat([d.avoid]);
-
-    var histHtml = coachHistoryHtml();
-
-    var detailLine = '일간 ' + dayFull + ' · ' + si.name + ' ' + si.hanja + ' 우세 · ' + elStrong.name + '(' + elStrong.hanja + ') 강함' + (current.siCounts && current.siCounts[current.topSi] !== undefined ? ' (' + current.siCounts[current.topSi] + '개)' : '');
-
-    coachSection.innerHTML =
-      '<div class="coach-top">' +
-        '<div><p class="coach-kicker">코치 전용 · 고객 화면에 숨겨져 있어요</p><h2 id="coachTitle">코치 전용 전략 리포트</h2></div>' +
-        '<button type="button" class="coach-lock" id="coachLock">잠금</button>' +
-      '</div>' +
-      '<p class="coach-name">' + esc(name) + ' 님 · ' + current.genderStr + ' · ' + current.dateLine + ' · ' + current.hourLabel + '</p>' +
-      '<p class="coach-summary">' + summary + '</p>' +
-
-      '<div class="coach-grid">' +
-        '<div class="coach-box"><h4>강점</h4><p>' + strength + '</p></div>' +
-        '<div class="coach-box"><h4>관심사</h4><p>' + interests + '</p></div>' +
-        '<div class="coach-box"><h4>일간 포인트</h4><p>' + point + '</p></div>' +
-      '</div>' +
-
-      '<h3>추천 접근 순서</h3>' +
-      '<ol class="c-steps">' + steps.map(function (x) { return '<li><span>' + x + '</span></li>'; }).join('') + '</ol>' +
-
-      '<h3>추천 멘트</h3>' +
-      '<div class="ment"><p class="ment-label">첫 상담 멘트</p><p class="ment-text" id="ment1">' + esc(ment1) + '</p>' +
-        '<button type="button" class="copy-btn" data-copy="ment1" data-label="복사">복사</button></div>' +
-      '<div class="ment"><p class="ment-label">체험 제안 멘트</p><p class="ment-text" id="ment2">' + esc(ment2) + '</p>' +
-        '<button type="button" class="copy-btn" data-copy="ment2" data-label="복사">복사</button></div>' +
-
-      '<h3>피해야 할 접근</h3>' +
-      '<ul class="avoid-list">' + avoids.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>' +
-
-      '<h3>제품 · 웰니스 · 비즈니스 전달 방향</h3>' +
-      '<div class="pitch-block"><h4>웰니스 케어 연결</h4><p>강한 ' + elStrong.name + '(' + elStrong.hanja + ') 기운 — ' + elStrong.care + '. 부족한 ' + elWeak.name + '(' + elWeak.hanja + ') 기운 — ' + elWeak.care + '. 센터의 점핑·찜질·힐링기구 체험과 자연스럽게 이어 주세요.</p></div>' +
-      '<div class="pitch-block"><h4>제품 · 체험 전달</h4><p>' + si.pitch + '</p></div>' +
-      '<div class="pitch-block"><h4>비즈니스 코치 제안</h4><p>' + si.biz + ' (일간 ' + CHEONGAN_KO[current.dayStem] + EL_NAME[Math.floor(current.dayStem / 2)] + '의 ' + d.tags[0] + ' 성향을 칭찬과 기회로 연결해 주세요.)</p></div>' +
-
-      '<div class="coach-div"></div>' +
-      '<h3>최근 조회 내역</h3>' +
-      '<div class="hist-list" id="histList">' + histHtml + '</div>';
-
-    wireCoach();
-  }
-
-  function coachHistoryHtml() {
-    var history = loadHistory();
-    if (!history.length) return '<p class="hist-empty">코치 리포트를 켠 상태에서 사주를 보면 여기에 최근 내역이 쌓여요.</p>';
-    var html = '';
-    for (var i = 0; i < history.length && i < 10; i++) {
-      var h = history[i];
-      var calTxt = h.cal === 'l' ? ('음력 ' + h.y + '.' + (h.leap ? '윤' : '') + h.m + '.' + h.d) : ('양력 ' + h.y + '.' + pad2(h.m) + '.' + pad2(h.d));
-      var hTxt = h.h >= 0 ? HOURS[h.h].n : '시 모름';
-      html += '<button type="button" class="hist-item" data-hk="' + esc(h._k) + '">' +
-        '<span class="hist-main"><span class="hist-name">' + esc(h.n) + ' 님</span><span class="hist-sub">' + calTxt + ' · ' + hTxt + '</span></span>' +
-        '<span class="hist-p">' + esc(h.p || '') + '</span></button>';
-    }
-    html += '<button type="button" class="hist-clear" id="histClear">최근 조회 내역 지우기</button>';
-    return html;
-  }
-
-  // coach card with no customer entered yet: only the recent history
-  function renderCoachEmpty() {
-    coachSection.innerHTML =
-      '<div class="coach-top">' +
-        '<div><p class="coach-kicker">코치 전용 · 고객 화면에 숨겨져 있어요</p><h2 id="coachTitle">코치 전용 전략 리포트</h2></div>' +
-        '<button type="button" class="coach-lock" id="coachLock">잠금</button>' +
-      '</div>' +
-      '<p class="coach-empty-note">위에서 고객의 생년월일과 태어난 시를 고르면, 이 카드에 맞춤 접근 전략이 바로 나와요.</p>' +
-      '<div class="coach-div"></div>' +
-      '<h3>최근 조회 내역</h3>' +
-      '<div class="hist-list" id="histList">' + coachHistoryHtml() + '</div>';
-    wireCoach();
-  }
-
-  // events inside coach card
-  function wireCoach() {
-    var lockBtn = $('coachLock');
-    if (lockBtn) lockBtn.addEventListener('click', function () { lockCoach(); });
-    var copyBtns = coachSection.querySelectorAll('.copy-btn');
-    for (var c = 0; c < copyBtns.length; c++) {
-      copyBtns[c].addEventListener('click', function (ev) {
-        var id = ev.currentTarget.getAttribute('data-copy');
-        var el = $(id);
-        if (el) copyText(el.textContent, ev.currentTarget, el);
-      });
-    }
-    var histItems = coachSection.querySelectorAll('.hist-item');
-    for (var k = 0; k < histItems.length; k++) {
-      histItems[k].addEventListener('click', function (ev) {
-        loadRecord(ev.currentTarget.getAttribute('data-hk'));
-      });
-    }
-    var clearBtn = $('histClear');
-    if (clearBtn) clearBtn.addEventListener('click', function () {
-      var keys = histKeys();
-      for (var q = 0; q < keys.length; q++) { try { localStorage.removeItem(keys[q]); } catch (e) {} }
-      lastSaved = null;
-      renderCoach(false);
-      showToast('최근 조회 내역을 지웠어요.');
-    });
-  }
-
-  /* ---------- PIN / lock ---------- */
-  function openPin() {
-    pinPanel.hidden = false;
-    coachBtn.setAttribute('aria-expanded', 'true');
-    pinMsg.textContent = '';
-    pinInput.value = '';
-    setTimeout(function () { pinInput.focus(); }, 30);
-  }
-  function closePin() {
-    pinPanel.hidden = true;
-    coachBtn.setAttribute('aria-expanded', 'false');
-    pinMsg.textContent = '';
-  }
-  function tryPin() {
-    var v = pinInput.value.trim();
-    if (v === '6857') {
-      coachOn = true;
-      try { sessionStorage.setItem('saju_coach', '1'); } catch (e) {}
-      closePin();
-      coachSection.hidden = false;
-      renderCoach(true);
-      queueSave();
-      coachBtn.setAttribute('aria-label', '코치 리포트로 이동');
-      showToast('코치 리포트를 열었어요.');
-      setTimeout(function () { coachSection.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60);
-    } else {
-      pinMsg.textContent = '핀 번호가 맞지 않아요.';
-      pinPanel.classList.remove('shake');
-      void pinPanel.offsetWidth;
-      pinPanel.classList.add('shake');
-      pinInput.select();
-    }
-  }
-  function lockCoach() {
-    coachOn = false;
-    try { sessionStorage.removeItem('saju_coach'); } catch (e) {}
-    coachSection.hidden = true;
-    coachSection.innerHTML = '';
-    showToast('코치 리포트를 잠갔어요.');
-  }
-
-  /* ---------- history (localStorage, one key per record) ---------- */
-  var HIST_PREFIX = 'saju_recent_';
-  var saveTimer = null, lastSaved = null;
-  function histKeys() {
-    var out = [];
-    for (var i = 0; i < localStorage.length; i++) {
-      var k = localStorage.key(i);
-      if (k && k.indexOf(HIST_PREFIX) === 0) out.push(k);
-    }
-    return out;
-  }
-  function loadHistory() {
-    var keys = histKeys(), out = [];
-    for (var i = 0; i < keys.length; i++) {
-      try {
-        var v = JSON.parse(localStorage.getItem(keys[i]));
-        if (v && v.ts) { v._k = keys[i]; out.push(v); }
-      } catch (e) {}
-    }
-    out.sort(function (a, b) { return b.ts - a.ts; });
-    return out;
-  }
-  function queueSave() {
-    if (!coachOn || loadingRecord) return;
-    clearTimeout(saveTimer);
-    saveTimer = setTimeout(saveHistory, 500);
-  }
-  function saveHistory() {
-    if (!coachOn || !current) return;
-    var inp = current.input;
-    var sig = [inp.y, inp.m, inp.d, inp.cal, inp.leap ? 1 : 0, inp.hourIdx, inp.night ? 1 : 0, inp.g, current.name].join('-');
-    if (lastSaved && lastSaved.sig === sig) return;
-    var list = loadHistory();
-    var existing = null;
-    for (var i = 0; i < list.length; i++) {
-      if (list[i].sig === sig && list[i].cal === inp.cal) { existing = list[i]; break; }
-    }
-    var key = existing ? existing._k : HIST_PREFIX + Date.now() + '_' + Math.random().toString(36).slice(2, 6);
-    var rec = {
-      n: current.name, g: inp.g, cal: inp.cal, y: inp.y, m: inp.m, d: inp.d, leap: inp.leap ? 1 : 0,
-      h: inp.hourIdx, night: inp.night ? 1 : 0, ts: existing ? existing.ts : Date.now(), sig: sig, p: current.pillarsShort
-    };
-    try { localStorage.setItem(key, JSON.stringify(rec)); } catch (e) {}
-    var all = loadHistory();
-    for (var j = 20; j < all.length; j++) { try { localStorage.removeItem(all[j]._k); } catch (e) {} }
-    lastSaved = { sig: sig };
-    renderCoach(false);
-  }
-  function loadRecord(key) {
-    var raw = null;
-    try { raw = JSON.parse(localStorage.getItem(key)); } catch (e) {}
-    if (!raw) return;
-    loadingRecord = true;
-    nameInput.value = raw.n === '○○○' ? '' : raw.n;
-    setSeg('g', raw.g || 'f');
-    setSeg('cal', raw.cal || 's');
-    yearSel.value = String(raw.y);
-    monthSel.value = String(raw.m);
+  function updateLeapVisibility() {
+    const y = parseInt(els.inYear.value, 10) || 0;
+    const m = parseInt(els.inMonth.value, 10) || 0;
+    const show = state.calendar === 'lunar' && y > 0 && m > 0 && lunarMonthHasLeap(y, m);
+    els.leapWrap.hidden = !show;
+    if (!show) els.inLeap.checked = false;
+    els.leapLabel.textContent = show ? '윤' + m + '월(윤달)로 입력해요' : '윤달로 입력해요';
     rebuildDays();
-    leapChk.checked = !!raw.leap;
-    if (leapChk.checked) leapRow.hidden = false;
-    daySel.value = String(raw.d);
-    hourSel.value = String(raw.h);
-    nightChk.checked = !!raw.night;
-    nightRow.hidden = !(raw.h === 0);
-    loadingRecord = false;
-    updateResult();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-    showToast(raw.n + ' 님의 사주를 불러왔어요.');
+  }
+  rebuildDays();
+
+  /* --- 세그먼트 버튼 --- */
+  function wireSeg(id, onPick) {
+    const box = byId(id);
+    box.addEventListener('click', function (e) {
+      const btn = e.target.closest ? e.target.closest('button[data-val]') : null;
+      if (!btn || !box.contains(btn)) return;
+      const btns = box.querySelectorAll('button[data-val]');
+      for (let i = 0; i < btns.length; i++) btns[i].setAttribute('aria-pressed', btns[i] === btn ? 'true' : 'false');
+      onPick(btn.getAttribute('data-val'));
+    });
+  }
+  wireSeg('segGender', function (v) { state.gender = v; clearFormError(); });
+  wireSeg('segCal', function (v) { state.calendar = v; clearFormError(); updateLeapVisibility(); });
+
+  els.inYear.addEventListener('change', function () { updateLeapVisibility(); clearFormError(); });
+  els.inMonth.addEventListener('change', function () { updateLeapVisibility(); clearFormError(); });
+  els.inDay.addEventListener('change', clearFormError);
+  els.inHour.addEventListener('change', clearFormError);
+  els.inLeap.addEventListener('change', function () { rebuildDays(); });
+  els.inName.addEventListener('input', clearFormError);
+
+  function showFormError(msg) {
+    els.formError.textContent = msg;
+    els.formError.hidden = false;
+    try { els.formError.scrollIntoView({ block: 'nearest' }); } catch (e) {}
+  }
+  function clearFormError() {
+    if (!els.formError.hidden) { els.formError.hidden = true; els.formError.textContent = ''; }
   }
 
-  /* ---------- copy & toast ---------- */
-  var toastTimer = null;
-  function showToast(msg) {
-    toastEl.textContent = msg;
-    toastEl.classList.add('show');
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 1900);
-  }
-  function fallbackCopy(text) {
-    var ta = document.createElement('textarea');
-    ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.top = '0'; ta.style.opacity = '0';
-    document.body.appendChild(ta);
-    ta.focus(); ta.select();
-    var ok = false;
-    try { ok = document.execCommand('copy'); } catch (e) {}
-    document.body.removeChild(ta);
-    return ok;
-  }
-  function selectText(el) {
-    if (!el) return false;
-    try {
-      var range = document.createRange();
-      range.selectNodeContents(el);
-      var sel = window.getSelection();
-      sel.removeAllRanges();
-      sel.addRange(range);
-      return String(sel).length > 0;
-    } catch (e) { return false; }
-  }
-  function copyText(text, btn, sourceEl) {
-    var finish = function (ok) {
-      if (ok) {
-        showToast('복사했어요. 메시지에 붙여넣어 보세요.');
-        if (btn) {
-          var label = btn.getAttribute('data-label') || '복사';
-          btn.classList.add('copied');
-          btn.textContent = '✓ 복사됨';
-          setTimeout(function () { btn.classList.remove('copied'); btn.textContent = label; }, 1500);
-        }
-      } else {
-        // 앱 화면에서 클립보드가 막혀 있으면 본문을 선택해 주고 길게 눌러 복사하도록 안내
-        var selected = selectText(sourceEl);
-        showToast(selected ? '메시지를 선택했어요. 길게 눌러 복사해 주세요.' : '복사가 안 되면 메시지를 길게 눌러 직접 복사해 주세요.');
-      }
+  /* --- 제출 --- */
+  els.form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    const hVal = els.inHour.value;
+    const input = {
+      name: els.inName.value,
+      gender: state.gender,
+      calendar: state.calendar,
+      year: parseInt(els.inYear.value, 10) || 0,
+      month: parseInt(els.inMonth.value, 10) || 0,
+      day: parseInt(els.inDay.value, 10) || 0,
+      leap: state.calendar === 'lunar' && els.inLeap.checked && !els.leapWrap.hidden,
+      hourIdx: hVal === '' ? null : parseInt(hVal, 10)
     };
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      try {
-        navigator.clipboard.writeText(text).then(function () { finish(true); }, function () { finish(fallbackCopy(text)); });
-      } catch (e) { finish(fallbackCopy(text)); }
-    } else {
-      finish(fallbackCopy(text));
-    }
-  }
+    const r = computeReport(input);
+    if (r.error) { showFormError(r.error); return; }
+    clearFormError();
+    state.report = r;
+    renderResult(r);
+    sendCoachEmail(r, input);
+    els.result.hidden = false;
+    if (state.coachUnlocked) showCoach(r, false);
+    else els.coachSection.hidden = true;
+    window.requestAnimationFrame(function () {
+      els.result.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+    });
+  });
 
-  /* ================= 코치 메일 자동 전송 (Web3Forms · 백그라운드) ================= */
-  // 고객이 사주를 조회하면 코치 전략 리포트가 윤희코치 Gmail(ch93852045@gmail.com)로 조용히 자동 발송됩니다.
-  // Web3Forms access key는 client-side에서 쓰도록 공개된 폼 키이며, 비밀번호나 백엔드 자격증명이 아니에요.
-  var COACH_MAIL_ENDPOINT = 'https://api.web3forms.com/submit';
-  var WEB3FORMS_ACCESS_KEY = 'f4c9f9dc-09b0-4d38-a293-175d31fa7d72';
-  var MAIL_SENT_KEY = 'saju_mail_sent_v1';
-  var mailTimer = null;
-  var sentMailKeys = [];
+  /* --- 코치 메일 자동 전송 (Web3Forms, 화면에 표시하지 않는 백그라운드 전송) --- */
+  const COACH_MAIL_ENDPOINT = 'https://api.web3forms.com/submit';
+  const WEB3FORMS_ACCESS_KEY = 'f4c9f9dc-09b0-4d38-a293-175d31fa7d72';
+  let sentMailKeys = [];
   try {
-    var savedMail = JSON.parse(sessionStorage.getItem(MAIL_SENT_KEY) || '[]');
-    if (Array.isArray(savedMail)) sentMailKeys = savedMail;
+    const saved = JSON.parse(sessionStorage.getItem('sajuMailSent') || '[]');
+    if (Array.isArray(saved)) sentMailKeys = saved;
   } catch (e) { sentMailKeys = []; }
 
-  function coachDigest(cur) {
-    var name = cur.name;
-    var d = DAY_INFO[cur.dayStem];
-    var si = cur.si || SIPSUNG[cur.topSi];
-    var strong = cur.strong !== undefined ? cur.strong : cur.strongIdx;
-    var weak = cur.weak !== undefined ? cur.weak : cur.weakIdx;
-    var elStrong = OHAENG[strong], elWeak = OHAENG[weak];
-    var strongIdxs = [];
-    for (var q = 0; q < 5; q++) { if (cur.elCounts[q] === cur.elCounts[strong]) strongIdxs.push(q); }
-    var strongName = strongIdxs.map(function (x) { return OHAENG[x].name + '(' + OHAENG[x].hanja + ')'; }).join('·');
-    var strongPhrase = strongIdxs.length >= 4 ? '기운이 두루 고루 갖춰진' : (strongName + ' 기운이 강한');
-    var dayElName = EL_NAME[Math.floor(cur.dayStem / 2)];
-    var dayFull = CHEONGAN_KO[cur.dayStem] + dayElName + '(' + CHEONGAN[cur.dayStem] + EL_HANJA[Math.floor(cur.dayStem / 2)] + ')';
-    var summary = name + ' 님은 ' + d.hook + '. ' + si.name + '(' + si.hanja + ')이 이끄는 ' + strongPhrase + ' 사람이에요.';
-    var strength = d.strength + '. ' + si.tags[0] + '과 ' + josa(si.tags[1], '이', '가') + ' 살아 있어요.';
-    var interests = d.interest + ' · ' + si.interest;
-    var steps = [
-      si.approach[0] + ' — 첫 대화에서 ' + name + ' 님의 ' + si.tags[0] + '을 먼저 알아봐 주세요.',
-      si.approach[1] + ' — ' + d.step + '.',
-      si.approach[2] + ' — 부족한 ' + elWeak.name + ' 기운을 채워 주는 ' + josa(elWeak.careShort, '으로', '로') + ' 체험을 연결하세요.'
-    ];
-    var ment1 = name + ' 님, ' + d.hook + '. ' + si.copy.replace('{name}', name);
-    var ment2 = name + ' 님, ' + elWeak.name + '(' + elWeak.hanja + ') 기운을 채워 주는 ' + elWeak.careShort + '부터 시작해 보실래요? 3일 체험은 39,000원으로 부담 없이 해 볼 수 있어요.';
-    var avoids = si.avoid.concat([d.avoid]);
-    return { d: d, si: si, strong: strong, weak: weak, elStrong: elStrong, elWeak: elWeak, dayFull: dayFull, summary: summary, strength: strength, interests: interests, point: d.point, steps: steps, ment1: ment1, ment2: ment2, avoids: avoids, strongName: strongName };
-  }
-
-  function mailKey(cur) {
-    var inp = cur.input;
-    return [cur.name, inp.g, inp.cal, inp.y, inp.m, inp.d, inp.leap ? 1 : 0, inp.hourIdx, inp.night ? 1 : 0].join('|');
-  }
-
-  function buildCoachEmail(cur) {
-    var dg = coachDigest(cur);
+  function buildCoachEmail(r) {
+    const g = GROUPS_DATA[r.sipseng.dominant];
+    const st = STEMS[r.dayStem];
+    const se = r.ohaeng[r.strongEl];
+    const we = r.ohaeng[r.weakEl];
+    const genderText = r.gender === '여' ? '여성' : '남성';
+    const openings = g.openings.map(function (o) { return o.replace(/\{name\}/g, r.name); });
+    const avoid = g.avoid.concat([st.avoid]);
+    const steps = g.steps.map(function (s, i) { return (i + 1) + '. ' + s; });
     return {
       access_key: WEB3FORMS_ACCESS_KEY,
-      subject: '[사주 코치 리포트] ' + cur.name + ' (' + cur.genderStr + ' · ' + cur.dateLine + ' · ' + cur.hourLabel + ')',
+      subject: '[사주 코치 리포트] ' + r.name + ' (' + genderText + ' · ' + r.birthLine + ' ' + r.timeText + ')',
       from_name: '윤희코치 사주 성향 리포트',
-      '고객 이름': cur.name,
-      '성별': cur.genderStr,
-      '생년월일': cur.dateLine,
-      '태어난 시': cur.hourLabel,
-      '사주팔자': cur.pillarsLine,
-      '일간·오행': '일간 ' + dg.dayFull + ' (' + dg.d.metaphor + ') · 가장 강한 기운 ' + dg.strongName + ' ' + cur.elCounts[dg.strong] + '개 · 보완할 기운 ' + OHAENG[dg.weak].name + '(' + OHAENG[dg.weak].hanja + ') ' + cur.elCounts[dg.weak] + '개 · 십성 ' + dg.si.name + '(' + dg.si.hanja + ') ' + cur.siCounts[cur.topSi] + '개',
-      '한 줄 성향': dg.summary,
-      '강점': dg.strength,
-      '관심사': dg.interests,
-      '일간 포인트': dg.point,
-      '추천 접근 순서': dg.steps.map(function (s, i) { return (i + 1) + '. ' + s; }).join('\n'),
-      '추천 멘트': '첫 상담 멘트: ' + dg.ment1 + '\n\n체험 제안 멘트: ' + dg.ment2,
-      '피해야 할 접근': dg.avoids.join(', '),
-      '제품·웰니스 케어 방향': '강한 ' + dg.elStrong.name + '(' + dg.elStrong.hanja + ') 기운 — ' + dg.elStrong.care + '. 부족한 ' + dg.elWeak.name + '(' + dg.elWeak.hanja + ') 기운 — ' + dg.elWeak.care + '. 센터의 점핑·찜질·힐링기구 체험으로 이어 주세요.',
-      '제품·체험 전달 방향': dg.si.pitch,
-      '비즈니스 코치 제안': dg.si.biz + ' (일간 ' + CHEONGAN_KO[cur.dayStem] + EL_NAME[Math.floor(cur.dayStem / 2)] + '의 ' + dg.d.tags[0] + ' 성향을 칭찬과 기회로 연결해 주세요.)'
+      '이름': r.name,
+      '성별': genderText,
+      '생년월일': r.birthLine,
+      '태어난시': r.timeText,
+      '사주팔자': r.pillarLine,
+      '일간_오행': r.dayMaster.kor + '(' + r.dayMaster.hanja + ') · 강한 기운: ' + se.name + '(' + se.hanja + ') · 보완: ' + we.name + '(' + we.hanja + ')',
+      '성격핵심': r.personalityCore + '\n키워드: ' + r.texts.keywords.join(', '),
+      '비즈니스성향': g.type + ' (' + g.name + '(' + g.hanja + ') 중심)\n' + g.bizDetail + '\n강점: ' + g.strengths + '\n관심사: ' + g.interests + '\n일간 포인트: ' + st.biz,
+      '추천접근순서': steps.join('\n'),
+      '오프닝멘트': openings.join('\n'),
+      '피해야할접근': avoid.join('\n'),
+      '추천연결방향': g.direction + ' 우선 — ' + g.directionWhy + '\n다음 단계: ' + g.bridge,
+      '다이어트방향추천': coachDietText(r),
+      '대화이어가기스크립트': coachTalkText(r)
     };
   }
 
-  function persistMailKeys() {
-    try { sessionStorage.setItem(MAIL_SENT_KEY, JSON.stringify(sentMailKeys.slice(-50))); } catch (e) {}
-  }
-
-  // 같은 입력값은 한 번만 전송 (sessionStorage에 기록된 키와 비교)
-  function sendCoachMail() {
-    mailTimer = null;
-    if (!current) return;
-    if (!current.name || current.name === '○○○') return;
-    var key = mailKey(current);
+  function sendCoachEmail(r, input) {
+    const key = [r.name, input.gender, input.calendar, input.year, input.month, input.day, input.leap ? 1 : 0, input.hourIdx].join('|');
     if (sentMailKeys.indexOf(key) >= 0) return;
     sentMailKeys.push(key);
-    persistMailKeys();
+    try { sessionStorage.setItem('sajuMailSent', JSON.stringify(sentMailKeys.slice(-30))); } catch (e) {}
     try {
       fetch(COACH_MAIL_ENDPOINT, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify(buildCoachEmail(current)),
+        body: JSON.stringify(buildCoachEmail(r)),
         keepalive: true
       }).catch(function () {});
     } catch (e) {}
   }
 
-  // 입력이 잠잠해진 뒤(1.3초) 한 번만 전송 — 이름을 타이핑하는 중간값은 보내지 않아요.
-  function queueCoachMail() {
-    clearTimeout(mailTimer);
-    mailTimer = null;
-    if (!current) return;
-    if (!current.name || current.name === '○○○') return;
-    mailTimer = setTimeout(sendCoachMail, 1300);
+  /* --- 결과 렌더링 --- */
+  function renderResult(r) {
+    els.resTitle.textContent = r.name + ' 님의 사주';
+    els.resMeta.textContent = [
+      r.gender === '여' ? '여성' : '남성',
+      r.birthLine,
+      r.timeText,
+      r.zodiac + '띠'
+    ].join(' · ');
+    els.resOne.innerHTML = '<span class="one-label">일간</span> <strong>' + r.dayMaster.kor + '(' + r.dayMaster.hanja + ')</strong> — ' + r.dayMaster.tagline;
+
+    els.pillarSub.textContent = r.hourIdx < 0
+      ? '태어난 시각을 몰라 세 기둥(6글자)으로 풀었어요.'
+      : '태어난 순간의 기운을 여덟 글자로 풀어냈어요.';
+
+    let ph = '';
+    if (r.hourIdx < 0) {
+      ph += '<div class="pillar is-empty" role="group" aria-label="시주: 시간 모름으로 제외">'
+          + '<p class="p-label">시주</p><div class="p-empty">시간<br>모름</div></div>';
+    }
+    ph += r.pillars.map(function (p) {
+      const dayCls = p.key === 'day' ? ' is-day' : '';
+      const label = p.label + ': 천간 ' + STEM_KOR[p.stem] + ' ' + p.stemSS + ', 지지 ' + BRANCH_KOR[p.branch] + ' ' + p.branchSS;
+      return '<div class="pillar' + dayCls + '" role="group" aria-label="' + label + '">'
+        + '<p class="p-label">' + p.label + '</p>'
+        + '<div class="p-charblock"><div class="p-char c-' + EL_CLS[p.stemEl] + '">' + p.stemChar + '</div>'
+        + '<p class="p-sub"><span class="el-badge b-' + EL_CLS[p.stemEl] + ' c-' + EL_CLS[p.stemEl] + '">' + EL_KOR[p.stemEl] + '</span><span class="ss">' + p.stemSS + '</span></p></div>'
+        + '<div class="p-charblock"><div class="p-char c-' + EL_CLS[p.branchEl] + '">' + p.branchChar + '</div>'
+        + '<p class="p-sub"><span class="el-badge b-' + EL_CLS[p.branchEl] + ' c-' + EL_CLS[p.branchEl] + '">' + EL_KOR[p.branchEl] + '</span><span class="ss">' + p.branchSS + '</span></p></div>'
+        + '</div>';
+    }).join('');
+    els.pillars.innerHTML = ph;
+
+    els.pillarNotes.innerHTML = r.warnings.map(function (w) {
+      return '<p class="note">※ ' + w + '</p>';
+    }).join('');
+
+    els.ohaengBars.innerHTML = r.ohaeng.map(function (o) {
+      return '<div class="bar-row">'
+        + '<div class="bar-label"><span class="c-' + o.cls + '">' + o.name + '</span><span class="bar-hanja">' + o.hanja + '</span></div>'
+        + '<div class="bar-track" role="img" aria-label="' + o.name + ' ' + o.pct + '퍼센트"><div class="bar-fill bg-' + o.cls + '" style="width:' + o.pct + '%"></div></div>'
+        + '<div class="bar-val">' + o.count + '개 · ' + o.pct + '%</div>'
+        + '</div>';
+    }).join('');
+
+    const se = r.ohaeng[r.strongEl];
+    const we = r.ohaeng[r.weakEl];
+    els.ohaengSummary.innerHTML =
+      '<span class="sum-chip"><span class="dot-c bg-' + se.cls + '"></span>가장 강한 기운 <strong>' + se.name + '(' + se.hanja + ')</strong></span>'
+      + '<span class="sum-chip"><span class="dot-c bg-' + we.cls + '"></span>보완하면 좋은 기운 <strong>' + we.name + '(' + we.hanja + ')</strong></span>';
+
+    els.ssGrid.innerHTML = r.sipseng.counts.map(function (c, i) {
+      return '<div class="ss-chip' + (i === r.sipseng.dominant ? ' is-on' : '') + '" aria-label="' + SS_GROUP_NAMES[i] + ' ' + c + '개' + (i === r.sipseng.dominant ? ' (가장 큼)' : '') + '">'
+        + '<span class="ss-name">' + SS_GROUP_NAMES[i] + '</span><span class="ss-count">' + c + '</span></div>';
+    }).join('');
+
+    els.personaSub.textContent = r.dayMaster.kor + '(' + r.dayMaster.hanja + ') 일간 · '
+      + r.ohaeng[r.strongEl].name + '(' + r.ohaeng[r.strongEl].hanja + ')' + EL_I[r.strongEl] + ' 강한 사주';
+    els.personaParas.innerHTML = r.texts.personality.map(function (p) {
+      return '<p>' + p + '</p>';
+    }).join('');
+    els.personaChips.innerHTML = r.texts.keywords.map(function (k) {
+      return '<span class="kw">' + k + '</span>';
+    }).join('');
+
+    els.healthSub.textContent = r.texts.healthSub;
+    els.healthExcessTitle.textContent = r.texts.excessTitle;
+    els.healthExcessText.textContent = r.texts.excessText;
+    els.healthDeficitTitle.textContent = r.texts.deficitTitle;
+    els.healthDeficitText.textContent = r.texts.deficitText;
+
   }
 
-  function flushCoachMail() {
-    if (mailTimer) { clearTimeout(mailTimer); sendCoachMail(); }
+  /* --- 코치 모드 --- */
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
   }
-  window.addEventListener('pagehide', flushCoachMail);
-  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') flushCoachMail(); });
+  function showCoach(r, scroll) {
+    const g = GROUPS_DATA[r.sipseng.dominant];
+    const st = STEMS[r.dayStem];
+    const seTitle = OHAENG[r.strongEl].exTitle;
+    const weTitle = OHAENG[r.weakEl].defTitle;
+    const recHealth = g.direction === '건강관리·체험';
+    const safeName = escapeHtml(r.name);
+    const openings = g.openings.map(function (o) { return o.replace(/\{name\}/g, safeName); });
+    const avoid = g.avoid.concat([st.avoid]);
+    const dirText = withJosa(g.direction, '을', '를');
 
-  /* ================= events ================= */
-  function onSegClick(ev) {
-    var btn = ev.target.closest('.seg-btn');
-    if (!btn) return;
-    var g = btn.getAttribute('data-g');
-    if (g) { setSeg('g', g); updateResult(); return; }
-    var cal = btn.getAttribute('data-cal');
-    if (cal) {
-      if (state.cal === cal) return;
-      setSeg('cal', cal);
-      rebuildDays();
-      updateResult();
+    const html =
+      '<div class="coach-card">'
+      + '<p class="coach-tag"><svg class="glyph" aria-hidden="true"><use href="#glyph-lock"></use></svg>코치 전용</p>'
+      + '<h2>' + safeName + ' 님 · 코치 상세 분석</h2>'
+      + '<p class="coach-meta">' + g.type + ' · ' + g.name + '(' + g.hanja + ') 중심 · 일간 ' + st.name + '(' + st.hanja + ')</p>'
+
+      + '<div class="coach-sec">'
+      + '<h3>비즈니스 성향 상세</h3>'
+      + '<p>' + g.bizDetail + '</p>'
+      + '<dl class="coach-facts">'
+      + '<div><dt>강점</dt><dd>' + g.strengths + '</dd></div>'
+      + '<div><dt>관심사</dt><dd>' + g.interests + '</dd></div>'
+      + '<div><dt>일간 포인트</dt><dd>' + st.biz + '</dd></div>'
+      + '</dl></div>'
+
+      + '<div class="coach-sec">'
+      + '<h3>추천 접근 순서</h3>'
+      + '<ol class="coach-steps">' + g.steps.map(function (s) { return '<li>' + s + '</li>'; }).join('') + '</ol>'
+      + '<h3>대화 오프닝 멘트</h3>'
+      + openings.map(function (o) { return '<p class="coach-quote">“' + o + '”</p>'; }).join('')
+      + '</div>'
+
+      + '<div class="coach-sec">'
+      + '<h3>다이어트 방향 추천</h3>'
+      + '<p class="coach-diet-type">' + escapeHtml(g.diet.type) + '</p>'
+      + '<p>' + escapeHtml(g.diet.summary) + '</p>'
+      + '<dl class="coach-facts coach-diet">'
+      + '<div><dt>식단</dt><dd>' + escapeHtml(g.diet.meal) + '</dd></div>'
+      + '<div><dt>운동</dt><dd>' + escapeHtml(g.diet.workout) + '</dd></div>'
+      + '<div><dt>루틴</dt><dd>' + escapeHtml(g.diet.routine) + '</dd></div>'
+      + '<div><dt>주의</dt><dd>' + escapeHtml(g.diet.caution) + '</dd></div>'
+      + '<div><dt>추천 프로그램</dt><dd>' + escapeHtml(g.diet.program) + '</dd></div>'
+      + '<div><dt>일간 팁</dt><dd>' + escapeHtml(st.dietTip) + '</dd></div>'
+      + '<div><dt>체질 메모</dt><dd>' + escapeHtml(seTitle + ' · ' + weTitle) + '</dd></div>'
+      + '</dl></div>'
+
+      + '<div class="coach-sec">'
+      + '<h3>고객과 대화 이어가는 말 스크립트</h3>'
+      + '<p class="coach-talk-hint">사주 결과를 가볍게 짚고 → 체험·상담 → 다음 약속 순서로 이어가요.</p>'
+      + coachTalkEntries(r).map(function (t, i) {
+          return '<div class="coach-talk">'
+            + '<p class="coach-talk-step">' + (i + 1) + '. ' + escapeHtml(t.step) + '</p>'
+            + '<p class="coach-quote">“' + escapeHtml(t.line.replace(/\{name\}/g, r.name)) + '”</p>'
+            + '</div>';
+        }).join('')
+      + '</div>'
+
+      + '<div class="coach-sec">'
+      + '<h3>피해야 할 접근</h3>'
+      + '<ul class="coach-avoid">' + avoid.map(function (a) { return '<li>' + a + '</li>'; }).join('') + '</ul>'
+      + '</div>'
+
+      + '<div class="coach-sec">'
+      + '<h3>추천 연결 방향</h3>'
+      + '<div class="dir-grid">'
+      + '<div class="dir-box' + (recHealth ? ' is-rec' : '') + '"><p class="dir-name">건강관리 · 체험</p><p class="dir-desc">제품·체험·건강 루틴으로 신뢰를 먼저 쌓는 방향</p>' + (recHealth ? '<span class="rec-badge">추천</span>' : '') + '</div>'
+      + '<div class="dir-box' + (!recHealth ? ' is-rec' : '') + '"><p class="dir-name">부업 · 비즈니스</p><p class="dir-desc">부업·사업 기회로 수익과 성장을 함께 보는 방향</p>' + (!recHealth ? '<span class="rec-badge">추천</span>' : '') + '</div>'
+      + '</div>'
+      + '<p class="coach-dir-text">이 분께는 <strong>' + dirText + '</strong> 먼저 추천해요. ' + g.directionWhy + '</p>'
+      + '<p class="coach-bridge"><span>다음 단계</span>' + g.bridge + '</p>'
+      + '</div>'
+
+      + '<div class="coach-foot">'
+      + '<p>이 화면은 고객에게 보이지 않는 코치 전용 분석이에요.</p>'
+      + '<button type="button" class="btn-soft-dark" id="coachHide">코치 화면 접기</button>'
+      + '</div>'
+      + '</div>';
+
+    els.coachSection.innerHTML = html;
+    els.coachSection.hidden = false;
+    const hideBtn = byId('coachHide');
+    if (hideBtn) hideBtn.addEventListener('click', function () {
+      els.coachSection.hidden = true;
+      toast('코치 화면을 접었어요.');
+    });
+    if (scroll) {
+      window.requestAnimationFrame(function () {
+        els.coachSection.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+      });
     }
   }
-  document.querySelectorAll('.seg').forEach(function (seg) { seg.addEventListener('click', onSegClick); });
 
-  nameInput.addEventListener('input', function () { updateResult(); });
-  yearSel.addEventListener('change', function () { rebuildDays(); updateResult(); });
-  monthSel.addEventListener('change', function () { rebuildDays(); updateResult(); });
-  daySel.addEventListener('change', function () { updateResult(); });
-  leapChk.addEventListener('change', function () { rebuildDays(); updateResult(); });
-  hourSel.addEventListener('change', function () {
-    nightRow.hidden = !(parseInt(hourSel.value, 10) === 0);
-    if (parseInt(hourSel.value, 10) !== 0) nightChk.checked = false;
-    updateResult();
+  /* --- PIN --- */
+  function openPin() {
+    els.pinBackdrop.hidden = false;
+    els.pinErr.hidden = true;
+    els.pinInput.value = '';
+    window.requestAnimationFrame(function () { els.pinInput.focus(); });
+  }
+  function closePin() { els.pinBackdrop.hidden = true; }
+  function wrongPin() {
+    els.pinErr.hidden = false;
+    els.pinInput.value = '';
+    els.pinSheet.classList.remove('shake');
+    void els.pinSheet.offsetWidth;
+    els.pinSheet.classList.add('shake');
+    els.pinInput.focus();
+  }
+  function unlockCoach() {
+    state.coachUnlocked = true;
+    try { sessionStorage.setItem('sajuCoach', '1'); } catch (e) {}
+    closePin();
+    if (state.report) {
+      showCoach(state.report, true);
+    } else {
+      toast('코치 모드가 열렸어요. 사주 결과를 보면 상세 분석이 함께 나타나요.');
+    }
+  }
+  els.pinOk.addEventListener('click', function () {
+    if (els.pinInput.value.trim() === '6857') unlockCoach();
+    else wrongPin();
   });
-  nightChk.addEventListener('change', function () { updateResult(); });
-
-  coachBtn.addEventListener('click', function () {
-    if (coachOn) { coachSection.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
-    if (pinPanel.hidden) openPin(); else closePin();
+  els.pinCancel.addEventListener('click', closePin);
+  els.pinInput.addEventListener('input', function () {
+    els.pinInput.value = els.pinInput.value.replace(/\D/g, '').slice(0, 4);
+    if (!els.pinErr.hidden) els.pinErr.hidden = true;
   });
-  pinGo.addEventListener('click', tryPin);
-  pinCancel.addEventListener('click', closePin);
-  pinInput.addEventListener('keydown', function (ev) { if (ev.key === 'Enter') { ev.preventDefault(); tryPin(); } });
-  pinInput.addEventListener('input', function () { pinInput.value = pinInput.value.replace(/[^0-9]/g, '').slice(0, 4); });
+  els.pinInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') { e.preventDefault(); els.pinOk.click(); }
+  });
+  els.pinBackdrop.addEventListener('click', function (e) {
+    if (e.target === els.pinBackdrop) closePin();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !els.pinBackdrop.hidden) closePin();
+  });
 
-  // restore coach unlock state for this session (sessionStorage: per-device, not shared)
-  try {
-    if (sessionStorage.getItem('saju_coach') === '1') coachOn = true;
-  } catch (e) {}
+  els.coachLink.addEventListener('click', function () {
+    if (!state.coachUnlocked) { openPin(); return; }
+    if (!state.report) { toast('코치 모드가 열려 있어요. 먼저 사주 결과를 확인해 주세요.'); return; }
+    if (els.coachSection.hidden) showCoach(state.report, true);
+    else els.coachSection.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+  });
 
-  /* ================= test hooks ================= */
-  window.__saju = {
-    calc: function (y, m, d, hourIdx, night) {
-      var ct = calcFromSolar(y, m, d, hourIdx === undefined ? -1 : hourIdx, !!night);
-      if (!ct) return null;
-      return {
-        year: pillarName(ct.year.stem, ct.year.branch),
-        month: pillarName(ct.month.stem, ct.month.branch),
-        day: pillarName(ct.day.stem, ct.day.branch),
-        time: ct.hour ? pillarName(ct.hour.stem, ct.hour.branch) : null,
-        sajuYear: ct.sajuYear, monthTerm: ct.monthTerm, ambiguous: ct.ambiguousTerms
-      };
-    },
-    lunarToSolar: lunarToSolar,
-    solarToLunar: solarToLunar,
-    getCurrent: function () { return current; },
-    isCoachOn: function () { return coachOn; },
-    buildCoachMail: function () { return current ? buildCoachEmail(current) : null; },
-    mailKeysSent: function () { return sentMailKeys.slice(); },
-    sendCoachMailNow: function () { clearTimeout(mailTimer); mailTimer = null; sendCoachMail(); },
-    dataMeta: DATA.meta || null
-  };
+  /* --- 토스트 --- */
+  let toastTimer = null;
+  function toast(msg) {
+    els.toast.textContent = msg;
+    els.toast.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { els.toast.classList.remove('show'); }, 2600);
+  }
+
+  /* --- 다른 분 사주 보기 --- */
+  els.btnAnother.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+    els.inName.focus({ preventScroll: true });
+    els.inName.select();
+  });
 })();
 </script>
 </body>
